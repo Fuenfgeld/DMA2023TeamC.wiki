@@ -1,5 +1,6 @@
+# Database scheme
 
-### Table conditions 
+## Table conditions 
 | Idx | Field Name | Data Type |
 |---|---|---|
 |  | <a name='public.conditions_START'>START</a>| DATE  |
@@ -14,7 +15,7 @@
 |  | fk_conditions | ( PATIENT ) ref [public&#46;patients](#patients) (Id) |
 
 
-### Table patients 
+## Table patients 
 | Idx | Field Name | Data Type |
 |---|---|---|
 | *🔑 ⬋ | <a name='public.patients_Id'>Id</a>| VARCHAR  |
