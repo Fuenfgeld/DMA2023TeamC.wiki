@@ -1,5 +1,3 @@
-# DB Scheme
-
 ### Table conditions 
 | Idx | Field Name | Data Type |
 |---|---|---|
