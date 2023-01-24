@@ -13,7 +13,7 @@
 |  | fk_conditions | ( PATIENT ) ref [public&#46;patients](#patients) (Id) |
 
 
-## Table patients 
+## [Table patients](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/patients.csv) 
 | Idx | Field Name | Data Type |
 |---|---|---|
 | *🔑 ⬋ | <a name='public.patients_Id'>Id</a>| VARCHAR  |
