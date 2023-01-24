@@ -45,7 +45,7 @@ Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
 Forscher, | Dr. Alexandra Cieslak Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
-Datenmanager | Dr. Max Fünfgeld, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Elder, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Datenmanager | Dr. Hanna Elder, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Elder, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner | Keine |  
 
 
@@ -125,7 +125,9 @@ Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteili
 Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen. 
 
 B. Langzeitarchivierung
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt. Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt unter …. 
+
+In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisation, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfach Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in anonymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen. Die Universität unterhält gegenwärtig das HD-Datenmanagementsystem_2023, allerdings ist festgelegt das die Datenbestände migrieren wenn neue Speicher im Laufe der Mindestaufbewahrungszeit genutzt werden. 
+Aufgrund er relativ geringen Datenmengen die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, dass im Projekt entsteht nicht größer als 200GB ist. Die interne der Daten bleibt auch nach Beendigung des Projektes bestehen und die Struktur der Daten wird beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. 
+
 
 
