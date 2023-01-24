@@ -1,3 +1,3 @@
 Datamanagementplan Gruppe C_WS22/23
 
-# METAHEART- A study on the effect of Metabolic Syndrom on cardio- vascularsystem
+# METAHEART- Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
