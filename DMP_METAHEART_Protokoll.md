@@ -1,6 +1,7 @@
 #Datenmanagementplan Studie zum Metabolischen Syndrom
 
-### METAHEART - Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
+### METAHEART 
+Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
 ## Inhaltsverzeichnis
 1. Administrative Daten
