@@ -51,7 +51,7 @@ Externe Partner | Keine |  
 
 ## 3. Datenmanagement
 
-##3.1  Datenerhebung (Daten generieren und bearbeiten)
+3.1  Datenerhebung (Daten generieren und bearbeiten)
 
 A. Beschreibung der zu erhebenden Forschungsdaten
 
@@ -84,6 +84,33 @@ Die Metadaten werden unter Berücksichtigung des Standards METS (http://www.loc.
 Die Vollständigkeit der Metadaten wird als qualitätsbestimmendes Merkmal angesehen.
 
 Eine hohe Datenqualität kann generell angenommen werden, das die Erhebung der Daten auf den standardisierten Prozessen der Patientendatenaufnahme und -speicherung beruhen. Korrektheit, Konsistenz, Aktualität, Relevanz und Eindeutigkeit der Daten wird somit als gegeben angesehen. Fehlende Einträge oder Ausreißer (sehr hohe oder sehr niedrige Werte) werden identifiziert und als Missing data gekennzeichnet beziehungsweise als fehlerhafte Einträge eliminiert. Ein Screening zur Identifizierung von doppelten Dateneinträgen wird durchgeführt und Redundanzen durch löschen entfernt.
+
+  3.2 Datenspeicherung und Datenzugriff
+
+A. Datenorganisation inklusive Versionierung
+
+Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in hierarchischer Form als
+.................Die Ordnerstruktur ist hierarchisch klar organisiert.
+Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
+<Projektname>_<Datensatzname>_ID_Version
+
+Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+
+
+
+B. Datenerhaltung (inkl. Speicherung und Backup)
+Die Daten werden durch den institutionellen Speicherservice verwaltet, die Übergabe an das interne Datenverwaltungssystem im Informationssystem (FAU-Box) erfolgt jeweils nach Abschluss eines Vorgangs. Hierbei werden Metadata, Quelldatei als auch neue Analysedaten regelmässig synchronisiert und mit Hilfe der Versionenkontrolle entsteht auch ein Logging-Protokoll und den dazugehörigen Datensätzen und Kopien. 
+Nächtliche Backups auf Server der Universität dienen der Datensicherung und erfolgen nach Mindeststandards mit wenigstens 2 Kopien der Backups je Zeitperiode, um Datenverlust zu vermeiden. Ergebnisse und sensible Daten werden gesondert verschlüsselt auf Servern des DIZ gespeichert und können nur von den Projektmitarbeitern abgerufen werden. 
+
+C. Zugriffssicherheit
+
+Die Zugriffsrechte auf die Rohdaten sowie auf die Ergebnisse sind klar definiert und durch Sperren bzw. Zugangscodes implementiert. Wobei hier die anonymisierten Daten generell von Zugriff geschützt sind, aber lediglich einer einfachen Zugangsberechtigung bedürfen, wie sie alle Mitarbeiter der Projekts besitzen, um auf sie zu zugreifen. 
+Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben, in enkrypteter Form und auf speziellen Servern des DIZ gespeichert. Zugriff auf diese Daten ist streng geregelt und eine schriftliche Authorisation durch den/die Projektleiter/in ist notwendig, um einen Zugang zu diesen Daten zu bekommen. Logging-verfahren bzw. Versionen-kontrolle erlaubt zudem jegliche Transaktion der Daten zu delektieren und deren Ursache zu identifizieren. 
+Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT_Abteilung angelegt und umgesetzt worden. 
+Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschliesslich Passwordschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
+
+
+
 
 
 ## Umfang der Daten
