@@ -49,7 +49,9 @@ Datenmanager | Dr. Max Fünfgeld, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna
 Externe Partner | Keine |  
 
 
+## 3. Datenmanagement
 
+      #3.1  Datenerhebung (Daten generieren und bearbeiten)
 
 ## Umfang der Daten
 Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
