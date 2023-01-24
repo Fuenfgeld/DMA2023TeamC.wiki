@@ -37,7 +37,29 @@ Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Date
 Datum der Erstellung/Änderung DMP, Version | 2023_01_17_DMP_GroupC_META_V1
 
 
-## 2. Verantworitlichkeiten
+## 2. Verantwortlichkeiten
+
+
+
+Rolle | Name / Kontaktdaten | Kommentar
+-- | -- | --
+Forscher, | Dr. Alexandra Cieslak Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
+DIZ, optional | DIZ Universität Heidelberg |  
+Datenmanager | Dr. Max Fünfgeld, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Elder, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Externe Partner | Keine |  
+
+
+Rolle	Name / Kontaktdaten	Kommentar
+Forscher,	"Dr. Alexandra Cieslak
+Städtisches Klinikum HD
+Hauptstrasse 10
+69123 Heidelberg
+Tel.: 0152/49384392
+Email: [PS_2034@klinik-HD.de](mailto:PS_2034@klinik-HD.de)"	
+DIZ, optional	DIZ Universität Heidelberg	
+Datenmanager	"Dr. Max Fünfgeld, DIZ Heidelberg, Bereich Medizindaten
+Dr. Hanna Elder, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit"	Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Externe Partner	Keine
 
 ## Umfang der Daten
 Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
