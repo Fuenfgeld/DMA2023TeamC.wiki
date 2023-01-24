@@ -1,4 +1,4 @@
-## [Table conditions](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/conditions.csv) 
+## [Table _conditions_](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/conditions.csv) 
 | Idx | Field Name | Data Type |
 |---|---|---|
 |  | <a name='public.conditions_START'>START</a>| DATE  |
@@ -13,7 +13,7 @@
 |  | fk_conditions | ( PATIENT ) ref [public&#46;patients](#patients) (Id) |
 
 
-## [Table patients](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/patients.csv) 
+## [Table _patients_](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/patients.csv) 
 | Idx | Field Name | Data Type |
 |---|---|---|
 | *🔑 ⬋ | <a name='public.patients_Id'>Id</a>| VARCHAR  |
