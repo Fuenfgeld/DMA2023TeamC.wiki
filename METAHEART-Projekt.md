@@ -1,5 +1,7 @@
 Datamanagementplan Gruppe C_WS22/23
 
+Screenshot 2023-01-24 at 14.25.12
+
 # METAHEART
 Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit der ethnischen Zugehörigkeit
 
