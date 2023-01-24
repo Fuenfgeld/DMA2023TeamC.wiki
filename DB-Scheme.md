@@ -1,4 +1,4 @@
-## Table conditions 
+## [Table conditions](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/conditions.csv) 
 | Idx | Field Name | Data Type |
 |---|---|---|
 |  | <a name='public.conditions_START'>START</a>| DATE  |
