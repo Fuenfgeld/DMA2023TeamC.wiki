@@ -3,9 +3,8 @@
 ### METAHEART - Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
 ## Inhaltsverzeichnis
-
-1 Administrative Daten
-2 Verantwortlichkeiten
+1. Administrative Daten
+2. Verantwortlichkeiten
 1	Administrative Daten	2
 2	Verantwortlichkeiten (Kontaktdaten)	2
 3	Datenmanagement	3
