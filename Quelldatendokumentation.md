@@ -16,7 +16,7 @@ Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des In
 |encounters.csv|Patientenbezogene Ereignisse|
 |conditions.csv|Diagnosen bzw. Krankheiten|
 |devices.csv|Patientenbezogene permanente bzw. semipermanente medizinische Geräte|
-|careplans.csv|Patientenbehandlungpläne|
+||Patientenbehandlungpläne|
 |immunizations.csv|Immunisierung-, bzw. Impfdaten der Patienten|
 |medications.csv|Medikamente der Patienten|
 |observations.csv|Klinische Befunde, Beobachtungen|
