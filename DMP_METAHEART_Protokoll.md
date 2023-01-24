@@ -2,4 +2,4 @@
 
 ### METAHEART
 
-##Inhaltsverzeichnis
+#Inhaltsverzeichnis
