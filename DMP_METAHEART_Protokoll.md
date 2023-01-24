@@ -109,15 +109,27 @@ Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben
 Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT_Abteilung angelegt und umgesetzt worden. 
 Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschliesslich Passwordschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
 
+3.3 Datendokumentation und Metadaten erstellen
+
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
+Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
+Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
+Auflistung aller generierten relevanten (Roh-) Datensätze 
+Auflistung aller relevanten Methoden, Programme, log-files
+Auflistung der Ergebnisdateien
+Metadaten werden in einem XML Schema zur Verfügung gestellt.
+
+3.4 Data Sharing
+
+A. Publikation, Verfügbarmachung der Daten
+Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
+ Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
+Lizenztyp: Creative Commons CC BY Lizenz.
+Urheberrechte: ?
 
 
+B. Langzeitarchivierung
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt. Die zu erwartende Gesamtgröße beträgt maximal xx GB.
+Zusätzlich werden alle Daten intern abgelegt unter …. 
 
 
-## Umfang der Daten
-Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
-
-|Datei|Inhalt|
-|---|---|
-|patients.csv|Patientenbezogene demografische Daten|
-|organizations.csv|Unternehmen, auch Krankenhäuser|
-|payers.csv|Krankenkassendaten|
