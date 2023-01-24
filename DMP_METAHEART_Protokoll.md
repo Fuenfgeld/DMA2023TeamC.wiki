@@ -37,7 +37,7 @@ Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Date
 Datum der Erstellung/Änderung DMP, Version | 2023_01_17_DMP_GroupC_META_V1
 
 
-
+## 2. Verantworitlichkeiten
 
 ## Umfang der Daten
 Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
