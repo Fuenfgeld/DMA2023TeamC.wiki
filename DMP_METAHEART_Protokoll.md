@@ -15,7 +15,7 @@
 
    3.4 Data Sharing
 
-## Datenerhebung / Datenquelle
+## 1. Administrative Daten
 Retrospektive Daten, ggf welche KH usw.
 
 ## Umfang der Daten
