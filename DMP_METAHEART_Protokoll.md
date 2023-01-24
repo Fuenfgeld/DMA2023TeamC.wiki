@@ -17,7 +17,27 @@ Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-K
    3.4 Data Sharing
 
 ## 1. Administrative Daten
-Retrospektive Daten, ggf welche KH usw.
+
+
+
+Projekt ID | 2023_GC_DMP_METAHEART
+-- | --
+Projektname | MetaHeart
+Projekttitel | Begleiterkrankungen des Herz-Kreislaufsystems in Patienten mit Metabolic Syndrom untersucht mit besonderem Fokus auf ethnische Herkunft
+Projektbeschreibung mit Datensatzbeschreibung | Die Daten werden im Rahmen einer Studie erhoben in der medizinische Daten von Patienten, diagnostiziert mit Metabolic Syndrom, in Routineuntersuchungen hinsichtlich von Herz-Kreilauferkrankungen untersucht wurden. Die Daten enthalten neben der vollständigen Krankenakte der teilnehmenden Patienten auch die neu generierten Daten aus Herz-Kreislaufstandard-tests. Die Feststellung der jeweiligen Ethnie beruht auf Selbsteinschätzung ud ist auf vier Kategorien begrenzt (Hispanoamerikaner, Afroamerikaner, Asiat and Kaukasier)
+Projektlaufzeit (Beginn/Ende) | 5 Wochen
+Forschungsförderer und –programm bzw. Eigenfinanzierung | -Stiftung zur Förderung personalisierter medizinischer Behandlung, Bonn, Deutschland, Förderlinie: Personalisierter Medizin (2022 bis 2030), Fördernummer:SFPMB_2023_007 -BMBF, Berlin Deutschland, Förderaufruf Medizinische Datenanalyse (2020 bis 2025), Fördernummer: HM_2022_0583
+Projektleiter ICON | Dr. Maximilian Fünfgeld
+Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Hanna Elder
+Zuständige Ethikkommission, Votum | Ethikkommission der Universität Kiel, Studie als unbedenklich eingestuft
+Relevante Policies (falls vorhanden) | Datenmanagement in Übereinstimmung mit der Richtlinien der Open Data policy des Universitätsklinikums Würzburg, auf Grundlage der FAIR Standards und unter Berücksichtigung der besonderen Datenschutz-Regeln für Patientendaten.
+Zu beachtende Vorgaben von Dritten, optional | Keine
+Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Nach Anschluß des Projekts, 3/2023
+Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) | Archivierung ca. 10.000€ für 10 Jahre
+Datum der Erstellung/Änderung DMP, Version | 2023_01_17_DMP_GroupC_META_V1
+
+
+
 
 ## Umfang der Daten
 Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
