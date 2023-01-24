@@ -46,3 +46,5 @@
 | 🔎  | index&#95;patients || ON RACE&#44; ETHNICITY&#44; GENDER|
 
 ## Overview
+
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DBscheme_light.png)
