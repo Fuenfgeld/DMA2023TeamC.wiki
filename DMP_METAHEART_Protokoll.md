@@ -51,7 +51,7 @@ Externe Partner | Keine |  
 
 ## 3. Datenmanagement
 
-      ## 3.1  Datenerhebung (Daten generieren und bearbeiten)
+##3.1  Datenerhebung (Daten generieren und bearbeiten)
 
 A. Beschreibung der zu erhebenden Forschungsdaten
 
