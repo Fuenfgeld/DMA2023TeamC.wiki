@@ -4,8 +4,8 @@
 
 ## Inhaltsverzeichnis
 
-|1 Administrative Daten|
-|2 Verantwortlichkeiten|
+1 Administrative Daten
+2 Verantwortlichkeiten
 1	Administrative Daten	2
 2	Verantwortlichkeiten (Kontaktdaten)	2
 3	Datenmanagement	3
