@@ -53,7 +53,7 @@ Externe Partner | Keine |  
 
       3.1  Datenerhebung (Daten generieren und bearbeiten)
 
-Beschreibung der zu erhebenden Forschungsdaten
+A. Beschreibung der zu erhebenden Forschungsdaten
 
 Die Forschungsdaten werden aus einer existierenden Patientendatenbank des Städtischen Klinikums entnommen. Die in der Klinik verwendeten Datenbanksysteme sind zusammengefasst im Krankenhausinformationssystem der Firma “Kranksein”. In diesem System ist, die zu diesem gehörige Untereinheit für die Speicherung bzw. zur Verfügungstellung der Patientendaten im Patientendatenmanagementsystem (PDMS) vorhanden. 
 DIe Patienten werden über die Verwendungszwecke ihrer Daten und dem Umfang der Datennutzung informiert. Hierbei werden sie ebenfalls darüber in Kenntnis gesetzt, dass die Daten anoymisiert werden, um Ihre Identität zu schützen. Diese Informationen sind in der schriftlichen Vereinbarung, in der die Patienten der Datennutzung zustimmen, aufgelistet und werden in für medizinische Laien verständlicher Sprache erklärt bevor sie mit ihrer Unterschrift die Zustimmung geben. 
@@ -68,7 +68,7 @@ Die erhobenen Daten umfassen solche Informationen die die Diagnose und die Behan
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort abgerufen werden.
 Voraussetzung für die Nutzung der Patientendaten ist deren Zustimmung und die Anonymisierung der Datensätze. Die Patienten haben, wie oben beschrieben einen Einverständniserklärung unterzeichnet und die Dokumentation des Vorgangs ist Teil der Projektdaten. 
 
-Verarbeitungsschritte der Rohdaten und Datenanalyse
+B. Verarbeitungsschritte der Rohdaten und Datenanalyse
 
 Die Daten liegen alle in elektronischer Form vor und werden vom krankenhauseigenen Informationssystem nach Vorlage der Einwilligungserklärungen und Anonymisierung zugänglich gemacht. Der Zugriff ist reguliert und auf die Forschenden in der Studie beschränkt. Nach Erstellung der vollständige Dokumentation werden die Daten im etablierten Standardverfahren anonymisiert und als Forschungsdatensatz ausserhalb des Krankenhausinformationssystems abgelegt. 
 Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werden. Dieser Vorgang beschränkt sich im Falle dieses Datensatzes auf die Identifizierung von duplizierten Einträgen. 
@@ -77,8 +77,7 @@ Die Datenerhebung orientiert sich an den für die Patientenakten genutzte Codier
 
 Die statistische Datenanalyse erfolgt mit openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. 
 
-Maßnahmen zur Qualitätssicherung
-
+C. Maßnahmen zur Qualitätssicherung
 
 Die Daten werden nach den allgemeinen Standards der Forschungseinrichtung anhand von Metadaten wie unten aufgeführt beschrieben und die eindeutige Zuordnung eines Identifkationscode in Form einer DOI (ww.doi.org) sichergestellt. 
 Die Metadaten werden unter Berücksichtigung des Standards METS (http://www.loc.gov/standards/mets/) erstellt, mit weiteren fachspezifischen Metadaten nach Standards beschrieben in fairsharing.org.
