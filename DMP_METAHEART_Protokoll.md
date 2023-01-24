@@ -3,7 +3,13 @@
 ### METAHEART - Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
 ## Inhaltsverzeichnis
-Unser Projekt PROJEKTNAME basiert auf den synthetischen Daten generiert durch Synthea TM synthetic patient generator. Es werden künstliche, aber realistische Daten von Patienten und deren Krankengeschichte generiert in Form von .csv Dateien. Für die Zwecke des Projektes werden diese Daten als reale Daten behandelt.
+1	Administrative Daten	2
+2	Verantwortlichkeiten (Kontaktdaten)	2
+3	Datenmanagement	3
+3.1	Datenerhebung (Daten generieren und bearbeiten)	3
+3.2	Datenspeicherung und Datenzugriff	3
+3.3	Datendokumentation und Metadaten erstellen	3
+3.4	Data Sharing	4
 
 ## Datenerhebung / Datenquelle
 Retrospektive Daten, ggf welche KH usw.
