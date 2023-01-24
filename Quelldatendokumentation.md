@@ -9,19 +9,19 @@ Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des In
 
 |Datei|Inhalt|
 |---|---|
-|patients.csv|Patientenbezogene demografische Daten|
-|organizations.csv|Unternehmen, auch Krankenhäuser|
-|payers.csv|Krankenkassendaten|
-|providers.csv|KlinikerInnenk, die die Patienten behandeln|
-|encounters.csv|Patientenbezogene Ereignisse|
-|conditions.csv|Diagnosen bzw. Krankheiten|
-|devices.csv|Patientenbezogene permanente bzw. semipermanente medizinische Geräte|
-|careplans.csv|Patientenbehandlungpläne|
-|immunizations.csv|Immunisierung-, bzw. Impfdaten der Patienten|
-|medications.csv|Medikamente der Patienten|
-|observations.csv|Klinische Befunde, Beobachtungen|
-|payer_transitions.csv|Krankenkassenwechel|
-|procedures.csv|Medizinische Prozeduren, Operationen|
+|[patients.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/patients.csv)|Patientenbezogene demografische Daten|
+|[organizations.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/organizations.csv)|Unternehmen, auch Krankenhäuser|
+|[payers.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/payers.csv)|Krankenkassendaten|
+|[providers.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/providers.csv)|KlinikerInnenk, die die Patienten behandeln|
+|[encounters.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/encounters.csv)|Patientenbezogene Ereignisse|
+|[conditions.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/conditions.csv)|Diagnosen bzw. Krankheiten|
+|[devices.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/devices.csv)|Patientenbezogene permanente bzw. semipermanente medizinische Geräte|
+|[careplans.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/careplans.csv)|Patientenbehandlungpläne|
+|[immunizations.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/immunizations.csv)|Immunisierung-, bzw. Impfdaten der Patienten|
+|[medications.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/medications.csv)|Medikamente der Patienten|
+|[observations.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/observations.csv)|Klinische Befunde, Beobachtungen|
+|[payer_transitions.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/payer_transitions.csv)|Krankenkassenwechel|
+|[procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/procedures.csv)|Medizinische Prozeduren, Operationen|
 
 
 ## Datenbankerstellung
