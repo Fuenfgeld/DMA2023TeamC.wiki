@@ -121,12 +121,8 @@ Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 3.4 Data Sharing
 
-A. Publikation, Verfügbarmachung der Daten
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
- Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
-Lizenztyp: Creative Commons CC BY Lizenz.
-Urheberrechte: ?
-
+Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum  ist der Umgang mit Patientendaten aus Datenschutzgründen stark reglementiert und erst nach Anonymisierung werden Zugriffsrechte auch Aussenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in anonymisierter Form in einem öffentliches Repositorium gelagert und können von dort ohne weitere Restriktionen frei heruntergeladen werden.
+Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen. 
 
 B. Langzeitarchivierung
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt. Die zu erwartende Gesamtgröße beträgt maximal xx GB.
