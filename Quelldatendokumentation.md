@@ -25,7 +25,7 @@ Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des In
 
 
 ## Datenbankerstellung
-Von den oben genannten Dateien wird eine relationale Datenbank erstellt.
+Von den oben genannten Dateien wird eine relationale Datenbank erstellt. Der Code wurde in Google Colab Notebook geschrieben.
 Der vollständige Code ist als Google Colab Notebook [hier](https://github.com/Fuenfgeld/DMA2023TeamC/blob/5834191e76c498bee871512fdabe519cbe3a2d79/creating_db.ipynb) verfügbar.
 
 ## Einzelne Tabellen
