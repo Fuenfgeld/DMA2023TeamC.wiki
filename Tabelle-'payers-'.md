@@ -23,5 +23,6 @@
   | QOLS_Avg | INTEGER | Durchschnittliches Ergebnis der QOL Skala.
   | Member_Months | INTEGER | Gesamte Anzahl der Monate, die die Patienten mit der Krankenkasse verbunden waren
 
-### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/creating_db.ipynb#scrollTo=wOC7H0NSBImi&line=2&uniqifier=1)
+### SQL Code
+Die Tabelle wurde mittels SQL-Statement implementiert. Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/creating_db.ipynb#scrollTo=wOC7H0NSBImi&line=2&uniqifier=1)
   
