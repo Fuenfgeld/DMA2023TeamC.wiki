@@ -1,0 +1,18 @@
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+🔑 | Id | STRING  | Primärschlüssel, Id des Ereignisses
+  | Start | DATE | Startdatum und -zeit des Ereignisses.
+  | Stop | DATE | Enddatum und -zeit des Ereignisses.
+🗝️ | Patient | STRING | Id des Patienten, Fremdschlüssel auf Tabelle 'Patienten', Spalte 'Id'
+🗝️ | Organization | STRING | Id des Unternehmens, Fremdschlüssel auf Tabelle 'Organizations', Spalte 'Id'
+🗝️ | Provider | STRING | Id des Arztes / Ärztin, Fremdschlüssel auf Tabelle 'Provider', Spalte 'Id'
+🗝️ | Payer | STRING | Id der Krankenkasse, Fremdschlüssel auf Tabelle 'Payer', Spalte 'Id'
+  | EncounterClass | STRING | Klassifizierung des Ereignisses, zB. ambulatory, emergency, inpatient, wellness, oder urgentcare
+  | Code | STRING | Der Code des Ereignisses anhand lt. SNOMED-CT
+  | Description | STRING | Beschreibung des Ereignisses
+  | Base_Encounter_Cost | FLOAT | Kosten des Ereignisses ohne Medikation, Impfungen, Proceduren usw.
+  | Total_Claim_Cost | FLOAT | Gesamtkost des Ereignisses
+  | Payer_Coverage | FLOAT | Summe bezahlt durch die Krankenkasse.
+  | ReasonCode | STRING | Der ode der Diagnose lt. SNOMED-CT, nur wenn sich das Ereignis auf spezifische Krankheit bezieht.
+  | ReasonDescription | STRING | Beschreibung des oberen Kods
