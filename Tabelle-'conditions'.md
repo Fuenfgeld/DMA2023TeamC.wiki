@@ -6,7 +6,7 @@
 🔎 🗝️| [PATIENT](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')   | VARCHAR|Id des Patienten. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Patienten'|
  🗝️ | [ENCOUNTER](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')   | VARCHAR| Ereignis. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Encounters' |
  🔎 | CODE | VARCHAR| Der Code der Diagnose lt. SNOMED-CT|
-   | DESCRIPTION | VARCHAR| Beschreibung der Diagnose|
+  | | DESCRIPTION | VARCHAR| Beschreibung der Diagnose|
 Indexes |   |   |
 🔎 | index_conditions |   | Index auf Spalten: PATIENT, ENCOUNTER, CODE |
 
