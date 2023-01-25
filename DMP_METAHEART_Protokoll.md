@@ -49,9 +49,9 @@ Datenmanager | Dr. Hanna Edler, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna E
 Externe Partner | Keine |  
 
 
-##3. Datenmanagement
+## 3. Datenmanagement
 
-###3.1  Datenerhebung (Daten generieren und bearbeiten)
+### 3.1  Datenerhebung (Daten generieren und bearbeiten)
 
 A. Beschreibung der zu erhebenden Forschungsdaten _die Daten stammen auf verschiedenen Kliniken in MA/USA_
 
@@ -85,7 +85,7 @@ Die Vollständigkeit der Metadaten wird als qualitätsbestimmendes Merkmal anges
 
 Eine hohe Datenqualität kann generell angenommen werden, da die Erhebung der Daten auf den standardisierten Prozessen der Patientendatenaufnahme und -speicherung beruht. Korrektheit, Konsistenz, Aktualität, Relevanz und Eindeutigkeit der Daten wird somit als gegeben angesehen. Fehlende Einträge oder Ausreißer (sehr hohe oder sehr niedrige Werte) werden identifiziert und als Missing data gekennzeichnet, beziehungsweise als fehlerhafte Einträge eliminiert. Ein Screening zur Identifizierung von doppelten Dateneinträgen wird durchgeführt und Redundanzen durch Löschen entfernt.
 
-###3.2 Datenspeicherung und Datenzugriff
+### 3.2 Datenspeicherung und Datenzugriff
 
 A. Datenorganisation inklusive Versionierung
 
@@ -109,7 +109,7 @@ Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben
 Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT-Abteilung angelegt und umgesetzt worden. 
 Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließlich Passwortschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
 
-3.3 Datendokumentation und Metadaten erstellen
+### 3.3 Datendokumentation und Metadaten erstellen
 
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
