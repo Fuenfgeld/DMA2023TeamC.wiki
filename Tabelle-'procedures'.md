@@ -4,8 +4,8 @@
 |---|---|---|---|
   | Start | DATE | Datum und Zeit der Prozedur.
   | Stop | DATE | Enddatum und -zeit der Prozerur, falls zutreffend.
-🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
-🗝️ | Encounter | STRING | Id des Ereignisses, anhand dessen die Prozedur durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+🗝️ | [Patient](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients') | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | [Encounter](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters') | STRING | Id des Ereignisses, anhand dessen die Prozedur durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
   | Code | STRING | Der Code der Prozedur lt. SNOMED-CT.
   | Description | STRING | Beschreibung der Prozedur.
   | Base_Cost | FLOAT | Die Basiskosten der Prozedur.
