@@ -14,4 +14,8 @@
   | Dispenses | INTEGER | Wie viel Mal die Medikation verschrieben wurde.
   | TotalCost | FLOAT | Die Gesamtkosten der Verordnung.
   | ReasonCode | STRING | Diagnose lt. SNOMED-CT als Grund für die Medikation.
-  | ReasonDescription | STRING | Beschreibung der o.g. Diagnose.
+  | ReasonDescription | STRING | Beschreibung der o.g. Diagnose.  
+
+  
+
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=dLiuylnnfyjX&line=3&uniqifier=1)
