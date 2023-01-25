@@ -11,3 +11,6 @@
   | Base_Cost | FLOAT | Die Basiskosten der Prozedur.
   | ReasonCode | STRING | Diagnose lt. SNOMED-CT als Grund für die Prozedur.
   | ReasonDescription | STRING | Beschreibung des. o.g. Codes.
+  
+  
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=HPhmr_YSivRn&line=7&uniqifier=1)
