@@ -2,7 +2,7 @@
 |---| Field Name | Data Type | Beschreibung |
 |---|---|---|---|
 🔑 | Id | STRING | Primärschlüssel, Id des Klinikers / der Klinikerin.
-🗝️ | Organization | STRING | Unternehmen, in dem der Kliniker / die Klinikerin arbeitet.
+🗝️ | [Organization](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'organizations') | STRING | Unternehmen, in dem der Kliniker / die Klinikerin arbeitet.
 | | Name | STRING | Vor- und Nachname.
 | | Gender | STRING | Geschlecht.
 | | Speciality | STRING | Fachgebiet des Klinikers / der Klinikerin.
