@@ -92,7 +92,7 @@ Tabelle procedures
   | STOP | DATE| Wann ist der Patient genesen|
 🔎 🗝️⬈ | PATIENT | VARCHAR|Id des Patienten. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Patienten'|
  🗝️ | ENCOUNTER | VARCHAR| Ereignis. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Encounters' |
-  | CODE | VARCHAR| Kod der Diagnose lt. SNOMED-CT|
+  | CODE | VARCHAR| Der Code der Diagnose lt. SNOMED-CT|
 🔎 | DESCRIPTION | VARCHAR| Beschreibung der Diagnose|
 Indexes |   |   |
 🔎 | index_conditions |  |
@@ -188,12 +188,12 @@ Foreign Keys |   |  |
 🗝️ | Provider | STRING | Id des Arztes / Ärztin, Fremdschlüssel auf Tabelle 'Provider', Spalte 'Id'
 🗝️ | Payer | STRING | Id der Krankenkasse, Fremdschlüssel auf Tabelle 'Payer', Spalte 'Id'
   | EncounterClass | STRING | Klassifizierung des Ereignisses, zB. ambulatory, emergency, inpatient, wellness, oder urgentcare
-  | Code | STRING | Kod des Ereignisses anhand lt. SNOMED-CT
+  | Code | STRING | Der Code des Ereignisses anhand lt. SNOMED-CT
   | Description | STRING | Beschreibung des Ereignisses
   | Base_Encounter_Cost | FLOAT | Kosten des Ereignisses ohne Medikation, Impfungen, Proceduren usw.
   | Total_Claim_Cost | FLOAT | Gesamtkost des Ereignisses
   | Payer_Coverage | FLOAT | Summe bezahlt durch die Krankenkasse.
-  | ReasonCode | STRING | Kod der Diagnose lt. SNOMED-CT, nur wenn sich das Ereignis auf spezifische Krankheit bezieht.
+  | ReasonCode | STRING | Der ode der Diagnose lt. SNOMED-CT, nur wenn sich das Ereignis auf spezifische Krankheit bezieht.
   | ReasonDescription | STRING | Beschreibung des oberen Kods
 
 
@@ -234,8 +234,82 @@ Foreign Keys |   |  |
 # Tabelle immunizations  
 
 
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+  | Date | DATE | Das Datum der Durchführung der Immunisierung bzw. der Impfung.
+🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | Encounter | STRING | Id des Ereignisses, mit dem die Immunisierung verbunden ist. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+  | Code | STRING | Der Code des Impfstoffes lt. [CVX](https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=cvx).
+  | Description | STRING | Beschreibung des Impfstoffes bzw. der Immunisierung.
+  | Cost | FLOAT | Die Kosten der Immunisierung bzw. des Impfstoffes.
+
+
 
 # Tabelle medications  
-# Tabelle observations  
+
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+  | Start | DATE | Datum und Zeit der Verordnung der Medikation.
+  | Stop | DATE | Datum und Zeit der Absetzung der Medikation, falls zutreffend.
+🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | Payer | STRING | Id der Kankenkasse. Fremdschlüssel auf Tabelle 'payer', Spalte 'Id'
+🗝️ | Encounter | STRING | Id des Ereignisses, anhand dessen die Medikation verordnet wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+  | Code | STRING | Der Code der Medikation lt. [RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm/index.html).
+  | Description | STRING | Beschreibung der Medikation.
+  | Base_Cost | FLOAT | Die Kosten der Medikation.
+  | Payer_Coverage | FLOAT | Die Summe bezahlt durch die Krankenkasse.
+  | Dispenses | INTEGER | Wie viel Mal die Medikation verschrieben wurde.
+  | TotalCost | FLOAT | Die Gesamtkosten der Verordnung.
+  | ReasonCode | STRING | Diagnose lt. SNOMED-CT als Grund für die Medikation.
+  | ReasonDescription | STRING | Beschreibung der o.g. Diagnose.
+
+
+# Tabelle observations
+
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+  | Date | DATE | Datum und Zeit der Anmerkung, Messung oder Beobachtung.
+🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | Encounter | STRING | Id des Ereignisses, anhand dessen Anmerkung bzw. die Beobachtung durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+  | Category | STRING | Kategorie der Anmerkung bzw. der Beobachtung.
+  | Code | STRING | Der Code lt [LOINC](https://loinc.org)
+  | Description | STRING | Beschreibung der Anmerkung, Messung oder Beobachtung.
+  | Value | STRING | Der aufgenommene Wert.
+  | Units | STRING | Die Einheiten des Wertes.
+  | Type | STRING | Der Datentyp der Spalte 'Value'
+
+
+  
 # Tabelle payer_transitions  
+
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+🗝️ | Patient | STRING |  Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+  | Member ID | STRING | Mitglied-ID für die Versicherung.
+  | Start_Year | DATE | Beginnjahr der Versicherung.
+  | End_Year | DATE | Endjahr der Versicherung.
+🗝️ | Payer | STRING | Id der Kankenkasse. Fremdschlüssel auf Tabelle 'payer', Spalte 'Id'
+🗝️ | Secondary Payer | STRING | Vorherige Krankenkasse. Id der Kankenkasse. Fremdschlüssel auf Tabelle 'payer', Spalte 'Id'
+  | Ownership | STRING | Inhaber der Versicherung. Werte: Guardian, Self, Spouse.
+  | Owner Name | STRING | Der Name des Versicherunginhabers.
+
+
+
 # Tabelle procedures  
+
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+  | Start | DATE | Datum und Zeit der Prozedur.
+  | Stop | DATE | Enddatum und -zeit der Prozerur, falls zutreffend.
+🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | Encounter | STRING | Id des Ereignisses, anhand dessen die Prozedur durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+  | Code | STRING | Der Code der Prozedur lt. SNOMED-CT.
+  | Description | STRING | Beschreibung der Prozedur.
+  | Base_Cost | FLOAT | Die Basiskosten der Prozedur.
+  | ReasonCode | STRING | Diagnose lt. SNOMED-CT als Grund für die Prozedur.
+  | ReasonDescription | STRING | Beschreibung des. o.g. Codes.
+
