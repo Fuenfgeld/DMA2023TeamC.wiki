@@ -16,3 +16,6 @@
   | Payer_Coverage | FLOAT | Summe bezahlt durch die Krankenkasse.
   | ReasonCode | STRING | Der ode der Diagnose lt. SNOMED-CT, nur wenn sich das Ereignis auf spezifische Krankheit bezieht.
   | ReasonDescription | STRING | Beschreibung des oberen Kods
+
+
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=nAOIOqVwboYT&line=7&uniqifier=1)
