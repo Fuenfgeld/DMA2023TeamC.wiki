@@ -29,21 +29,23 @@ Von den oben genannten Dateien wird eine relationale Datenbank erstellt.
 Der vollständige Code ist als Google Colab Notebook [hier](https://github.com/Fuenfgeld/DMA2023TeamC/blob/5834191e76c498bee871512fdabe519cbe3a2d79/creating_db.ipynb) verfügbar.
 
 ## Einzelne Tabellen
-In folgenden Kapiteln werden die von den o.g. Dateien erstellte Tabellen besprochen. Anschließend wird ein grafisches Datenbankschema erstellt zur Übersicht der Daten, die für die Forschungsfrage des Projektes wesentlich sind. 
-
-# Todo: Links erstellen
+In folgenden Kapiteln werden die von den o.g. Dateien erstellte Tabellen vorgestellt mit kurzer Beschreibung der einzelnen Spalten. 
 
 [Tabelle patients](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')  
 [Tabelle organizations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'organizations')  
 [Tabelle payers](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=wOC7H0NSBImi&line=8&uniqifier=1)  
 [Tabelle providers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'providers')  
-[Tabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')   
-[Tabelle conditions
-Tabelle devices  
-Tabelle careplans  
-Tabelle immunizations  
-Tabelle medications  
-Tabelle observations  
-Tabelle payer_transitions  
-Tabelle procedures  
-
+[Tabelle encounters](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')  
+[Tabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions')  
+[Tabelle devices](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'devices')  
+[Tabelle careplans](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'careplans')  
+[Tabelle immunizations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'immunizations')  
+[Tabelle medications](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications')  
+[Tabelle observations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'observations')  
+[Tabelle payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')  
+[Tabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')  
+  
+  
+## Datenbankschema
+Hierunter ist ein graphisches Datenbankschema vorgestellt. Somit sind die einzelne Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu sehen.  
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DBscheme_light.png)
