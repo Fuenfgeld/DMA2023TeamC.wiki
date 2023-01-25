@@ -2,7 +2,7 @@
 Das METAHEART Project basiert auf den synthetischen Daten generiert durch [Synth TM synthetic patient generator](https://github.com/synthetichealth/synthea). Es werden künstliche, aber realistische Daten von Patienten und deren Krankengeschichte generiert in Form von .csv Dateien. Für die Zwecke des Projektes werden diese Daten als reale Daten behandelt.
 
 ## Datenerhebung / Datenquelle
-Retrospektive Daten, ggf welche KH usw.
+Wie oben erwähnt, die uns verfügbaren Daten sind synthetische Patiententaten, die durch Retrospektive Daten, ggf welche KH usw.
 
 ## Umfang der Daten
 Die folgenden Dateien sind verfügbar, hier mit kurzer Beschreibung bzgl. des Inhaltes. Alle sind in Form von .csv Dateien.
