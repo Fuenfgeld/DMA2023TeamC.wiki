@@ -3,8 +3,8 @@
 |---| Field Name | Data Type | Beschreibung |
 |---|---|---|---|
   | Date | DATE | Datum und Zeit der Anmerkung, Messung oder Beobachtung.
-🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
-🗝️ | Encounter | STRING | Id des Ereignisses, anhand dessen Anmerkung bzw. die Beobachtung durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+🗝️ | [Patient](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients') | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | [Encounter](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters') | STRING | Id des Ereignisses, anhand dessen Anmerkung bzw. die Beobachtung durchgeführt wurde. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
   | Category | STRING | Kategorie der Anmerkung bzw. der Beobachtung.
   | Code | STRING | Der Code lt [LOINC](https://loinc.org)
   | Description | STRING | Beschreibung der Anmerkung, Messung oder Beobachtung.
