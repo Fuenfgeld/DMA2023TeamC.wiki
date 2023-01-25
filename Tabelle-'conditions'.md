@@ -12,4 +12,4 @@ Indexes |   |   |
 Foreign Keys |   |  |
 🗝️ | fk_conditions | ( PATIENT ) ref patients (Id)|
 
-### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/creating_db.ipynb#scrollTo=Ozadfi1MdEQP&line=2&uniqifier=1)
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=Ozadfi1MdEQP&line=9&uniqifier=1)
