@@ -9,3 +9,7 @@
   | Code | STRING | Typ des Geräts lt. SNOMED-CT
   | Description | STRING | Beschreibung des Geräts.
   | UDI | STRING | [Unique Device Identifier](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics) des Geräts. 
+  
+
+  
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=nDMdREa-eU2_&line=3&uniqifier=1)
