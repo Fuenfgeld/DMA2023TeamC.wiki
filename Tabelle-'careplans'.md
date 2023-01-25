@@ -10,3 +10,6 @@
   | Description | STRING | Beschreibung des Plans.
   | ReasonCode | STRING | Diagnose lt. SNOMED-CT, die der Plan angeht.
   | ReasonDescription | STRING | Beschreibung der o.g. Diagnose.
+
+
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=3KZ98Aqa8d3l&line=8&uniqifier=1)
