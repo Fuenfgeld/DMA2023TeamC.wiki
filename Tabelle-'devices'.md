@@ -4,8 +4,8 @@
 |---|---|---|---|
   | Start | DATE | Datum und Zeit - seit wann hat der Patient das Gerät.
   | Stop | DATE | Datum und Zeit - seit wann hat der Patient das Gerät nicht mehr (falls zutreffend).
-🗝️ | Patient | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
-🗝️ | Encounter | STRING | Id des Ereignisses, mit dem die Anwendung des Geräts verbunden ist. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
+🗝️ | [Patient](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients') | STRING | Id des Patienten. Fremdschlüssel auf Tabelle 'patients', Spalte 'Id'
+🗝️ | [Encounter](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')  | STRING | Id des Ereignisses, mit dem die Anwendung des Geräts verbunden ist. Fremdschlüssel auf Tabelle 'enocunters', Spalte 'Id'
   | Code | STRING | Typ des Geräts lt. SNOMED-CT
   | Description | STRING | Beschreibung des Geräts.
   | UDI | STRING | [Unique Device Identifier](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics) des Geräts. 
