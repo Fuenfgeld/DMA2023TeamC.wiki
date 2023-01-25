@@ -47,5 +47,5 @@ In folgenden Kapiteln werden die von den o.g. Dateien erstellte Tabellen vorgest
   
   
 ## Datenbankschema
-Hierunter ist ein graphisches Datenbankschema vorgestellt. Somit sind die einzelne Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu sehen.  
+Hierunter ist ein graphisches Datenbankschema vorgestellt. Somit sind die einzelne Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu sehen.
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DBscheme_light.png)
