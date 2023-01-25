@@ -1,9 +1,9 @@
-#Datenmanagementplan Studie zum Metabolischen Syndrom
+#Datenmanagementplan METAHEART, Studie zum Metabolischen Syndrom
 
 ### METAHEART 
 Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
-## Inhaltsverzeichnis
+## Inhaltsverzeichnis _würde ich rausnehmen_
 1. Administrative Daten
 2. Verantwortlichkeiten
 3. Datenmanagement
@@ -23,11 +23,11 @@ Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-K
 Projekt ID | 2023_GC_DMP_METAHEART
 -- | --
 Projektname | MetaHeart
-Projekttitel | Begleiterkrankungen des Herz-Kreislaufsystems in Patienten mit Metabolic Syndrom untersucht mit besonderem Fokus auf ethnische Herkunft
-Projektbeschreibung mit Datensatzbeschreibung | Die Daten werden im Rahmen einer Studie erhoben in der medizinische Daten von Patienten, diagnostiziert mit Metabolic Syndrom, in Routineuntersuchungen hinsichtlich von Herz-Kreilauferkrankungen untersucht wurden. Die Daten enthalten neben der vollständigen Krankenakte der teilnehmenden Patienten auch die neu generierten Daten aus Herz-Kreislaufstandard-tests. Die Feststellung der jeweiligen Ethnie beruht auf Selbsteinschätzung ud ist auf vier Kategorien begrenzt (Hispanoamerikaner, Afroamerikaner, Asiat and Kaukasier)
+Projekttitel | Begleiterkrankungen des Herz-Kreislaufsystems in Patienten mit Metabolischem Syndrom untersucht mit besonderem Fokus auf ethnische Herkunft
+Projektbeschreibung mit Datensatzbeschreibung | Die Daten werden im Rahmen einer Studie erhoben in der medizinische Daten von Patienten, diagnostiziert mit dem Metabolischen Syndrom, in Routineuntersuchungen hinsichtlich von Herz-Kreislauferkrankungen untersucht wurden. Die Daten enthalten neben der vollständigen Krankenakte der teilnehmenden Patienten auch die neu generierten Daten aus Herz-Kreislaufstandard-tests. Die Feststellung der jeweiligen Ethnie beruht auf Selbsteinschätzung ud ist auf vier Kategorien begrenzt (Hispanoamerikaner, Afroamerikaner, Asiat and Kaukasier)
 Projektlaufzeit (Beginn/Ende) | 5 Wochen
 Forschungsförderer und –programm bzw. Eigenfinanzierung | -Stiftung zur Förderung personalisierter medizinischer Behandlung, Bonn, Deutschland, Förderlinie: Personalisierter Medizin (2022 bis 2030), Fördernummer:SFPMB_2023_007 -BMBF, Berlin Deutschland, Förderaufruf Medizinische Datenanalyse (2020 bis 2025), Fördernummer: HM_2022_0583
-Projektleiter ICON | Dr. Hanna Elder
+Projektleiter ICON | Dr. Hanna Edler
 Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Piotr Sokolowski
 Zuständige Ethikkommission, Votum | Ethikkommission der Universität Kiel, Studie als unbedenklich eingestuft
 Relevante Policies (falls vorhanden) | Datenmanagement in Übereinstimmung mit der Richtlinien der Open Data policy des Universitätsklinikums Würzburg, auf Grundlage der FAIR Standards und unter Berücksichtigung der besonderen Datenschutz-Regeln für Patientendaten.
@@ -45,47 +45,47 @@ Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
 Forscher, | Dr. Alexandra Cieslak Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
-Datenmanager | Dr. Hanna Elder, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Elder, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Datenmanager | Dr. Hanna Edler, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Edler, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner | Keine |  
 
 
-## 3. Datenmanagement
+##3. Datenmanagement
 
-3.1  Datenerhebung (Daten generieren und bearbeiten)
+###3.1  Datenerhebung (Daten generieren und bearbeiten)
 
-A. Beschreibung der zu erhebenden Forschungsdaten
+A. Beschreibung der zu erhebenden Forschungsdaten _die Daten stammen auf verschiedenen Kliniken in MA/USA_
 
 Die Forschungsdaten werden aus einer existierenden Patientendatenbank des Städtischen Klinikums entnommen. Die in der Klinik verwendeten Datenbanksysteme sind zusammengefasst im Krankenhausinformationssystem der Firma “Kranksein”. In diesem System ist, die zu diesem gehörige Untereinheit für die Speicherung bzw. zur Verfügungstellung der Patientendaten im Patientendatenmanagementsystem (PDMS) vorhanden. 
 DIe Patienten werden über die Verwendungszwecke ihrer Daten und dem Umfang der Datennutzung informiert. Hierbei werden sie ebenfalls darüber in Kenntnis gesetzt, dass die Daten anoymisiert werden, um Ihre Identität zu schützen. Diese Informationen sind in der schriftlichen Vereinbarung, in der die Patienten der Datennutzung zustimmen, aufgelistet und werden in für medizinische Laien verständlicher Sprache erklärt bevor sie mit ihrer Unterschrift die Zustimmung geben. 
 Die Auswertung der Daten wird anhand des Software.Packets SPSS statistisch ausgewertet (Lizenznr. 2022/487374/jmedk, Klinikum). Die Daten werden vor ihrer Auswertung überprüft, die Qualität der Daten wird bestimmt ihrer Vollständigkeit und Verlässlichkeit, ebenso wie ihre Repräsentativität. 
 Die Verfügbarkeit der Daten und der Informationen über die Auswertungsschritte und deren Ergebnisse wird sichergestellt durch die Deponierung in einem öffentlich zugänglichen Repositorium (safeitforlater.org unter Creative commons CC BY Lizenz: Ehdnd/2022/4hn3) zur Sekundärnutzung. Die Daten sind in Verbindung mit den zugehörigen Projektdaten gespeichert, so dass auch Auswahl und Studienplanung offengelegt werden. 
-Im und aus dem Projekt entstehende Dokumente werden also projektbezogene Dokumente zugeordnet und erhalten eine Identifikationsnummer (doi, nach ISO 25334) zur permanenten eindeutigen Zuordnung. 
+Im und aus dem Projekt entstehende Dokumente werden also projektbezogenen Dokumenten zugeordnet und erhalten eine Identifikationsnummer (doi, nach ISO 25334) zur permanenten eindeutigen Zuordnung. 
 Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben und als Projektdaten zum Projekt assoziiert. 
 
 
-Die in der Studie genutzt Daten sind Bestandsdaten, die in standardisierter Form ins Krankenhausinformationssystem eingetragen worden sind. Die Bezeichnung, Art der Daten und Codierung sind identisch und orientieren sich an den Richtlinien und SOPs des Klinikums unter Verwendung der üblichen Codierungssystem (ICD10 beispielsweise).
-Die erhobenen Daten umfassen solche Informationen die die Diagnose und die Behandlung einbeziehen sowie Daten hinsichtlich von Begleiterkrankungen des Herzens oder des Kreislaufsystems.  
+Die in der Studie genutzten Daten sind Bestandsdaten, die in standardisierter Form ins Krankenhausinformationssystem eingetragen worden sind. Die Bezeichnung, Art der Daten und Codierung sind identisch und orientieren sich an den Richtlinien und SOPs des Klinikums unter Verwendung des üblichen Codierungssystems (ICD10 beispielsweise).
+Die erhobenen Daten umfassen solche Informationen, die die Diagnose und die Behandlung einbeziehen, sowie Daten hinsichtlich von Begleiterkrankungen des Herzens oder des Kreislaufsystems.  
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort abgerufen werden.
-Voraussetzung für die Nutzung der Patientendaten ist deren Zustimmung und die Anonymisierung der Datensätze. Die Patienten haben, wie oben beschrieben einen Einverständniserklärung unterzeichnet und die Dokumentation des Vorgangs ist Teil der Projektdaten. 
+Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Die Patienten haben, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation des Vorgangs ist Teil der Projektdaten. 
 
-B. Verarbeitungsschritte der Rohdaten und Datenanalyse
+B. Verarbeitungsschritte der Rohdaten und Datenanalyse _hier muss bestimmt noch das ETL rein, oder?_
 
-Die Daten liegen alle in elektronischer Form vor und werden vom krankenhauseigenen Informationssystem nach Vorlage der Einwilligungserklärungen und Anonymisierung zugänglich gemacht. Der Zugriff ist reguliert und auf die Forschenden in der Studie beschränkt. Nach Erstellung der vollständige Dokumentation werden die Daten im etablierten Standardverfahren anonymisiert und als Forschungsdatensatz ausserhalb des Krankenhausinformationssystems abgelegt. 
+Die Daten liegen alle in elektronischer Form vor und werden vom krankenhauseigenen Informationssystem nach Vorlage der Einwilligungserklärungen und Anonymisierung zugänglich gemacht. Der Zugriff ist reguliert und auf die Forschenden in der Studie beschränkt. Nach Erstellung der vollständigen Dokumentation werden die Daten im etablierten Standardverfahren anonymisiert und als Forschungsdatensatz außerhalb des Krankenhausinformationssystems abgelegt. 
 Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werden. Dieser Vorgang beschränkt sich im Falle dieses Datensatzes auf die Identifizierung von duplizierten Einträgen. 
 
-Die Datenerhebung orientiert sich an den für die Patientenakten genutzte Codiersysteme und gegebenenfalls einer kurzen textlichen Beschreibung von Besonderheiten. Umfang und Art der Daten sind im Klinikum standardisiert und erfolge nach SOP Patientendaten/Klink.
+Die Datenerhebung orientiert sich an den für die Patientenakten genutzten Codiersystemen und gegebenenfalls einer kurzen textlichen Beschreibung von Besonderheiten. Umfang und Art der Daten sind im Klinikum standardisiert und erfolgen nach SOP Patientendaten/Klink.
 
-Die statistische Datenanalyse erfolgt mit openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. 
+Die statistische Datenanalyse erfolgt mit der openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. _wir nutzen R?_
 
 C. Maßnahmen zur Qualitätssicherung
 
-Die Daten werden nach den allgemeinen Standards der Forschungseinrichtung anhand von Metadaten wie unten aufgeführt beschrieben und die eindeutige Zuordnung eines Identifkationscode in Form einer DOI (ww.doi.org) sichergestellt. 
-Die Metadaten werden unter Berücksichtigung des Standards METS (http://www.loc.gov/standards/mets/) erstellt, mit weiteren fachspezifischen Metadaten nach Standards beschrieben in fairsharing.org.
+Die Daten werden nach den allgemeinen Standards der Forschungseinrichtung anhand von Metadaten, wie unten aufgeführt, beschrieben und die eindeutige Zuordnung durch einen Identifikationscode in Form einer DOI (ww.doi.org) sichergestellt. 
+Die Metadaten werden unter Berücksichtigung des Standards METS (http://www.loc.gov/standards/mets/) erstellt, mit weiteren fachspezifischen Metadaten nach Standards beschrieben in fairsharing.org. _fehlt hier der Link?_
 Die Vollständigkeit der Metadaten wird als qualitätsbestimmendes Merkmal angesehen.
 
-Eine hohe Datenqualität kann generell angenommen werden, das die Erhebung der Daten auf den standardisierten Prozessen der Patientendatenaufnahme und -speicherung beruhen. Korrektheit, Konsistenz, Aktualität, Relevanz und Eindeutigkeit der Daten wird somit als gegeben angesehen. Fehlende Einträge oder Ausreißer (sehr hohe oder sehr niedrige Werte) werden identifiziert und als Missing data gekennzeichnet beziehungsweise als fehlerhafte Einträge eliminiert. Ein Screening zur Identifizierung von doppelten Dateneinträgen wird durchgeführt und Redundanzen durch löschen entfernt.
+Eine hohe Datenqualität kann generell angenommen werden, da die Erhebung der Daten auf den standardisierten Prozessen der Patientendatenaufnahme und -speicherung beruht. Korrektheit, Konsistenz, Aktualität, Relevanz und Eindeutigkeit der Daten wird somit als gegeben angesehen. Fehlende Einträge oder Ausreißer (sehr hohe oder sehr niedrige Werte) werden identifiziert und als Missing data gekennzeichnet, beziehungsweise als fehlerhafte Einträge eliminiert. Ein Screening zur Identifizierung von doppelten Dateneinträgen wird durchgeführt und Redundanzen durch Löschen entfernt.
 
-  3.2 Datenspeicherung und Datenzugriff
+###3.2 Datenspeicherung und Datenzugriff
 
 A. Datenorganisation inklusive Versionierung
 
@@ -96,18 +96,18 @@ Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonventi
 
 Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
 
-
+_hier drüber fehlt noch was, oder?_
 
 B. Datenerhaltung (inkl. Speicherung und Backup)
-Die Daten werden durch den institutionellen Speicherservice verwaltet, die Übergabe an das interne Datenverwaltungssystem im Informationssystem (FAU-Box) erfolgt jeweils nach Abschluss eines Vorgangs. Hierbei werden Metadata, Quelldatei als auch neue Analysedaten regelmässig synchronisiert und mit Hilfe der Versionenkontrolle entsteht auch ein Logging-Protokoll und den dazugehörigen Datensätzen und Kopien. 
-Nächtliche Backups auf Server der Universität dienen der Datensicherung und erfolgen nach Mindeststandards mit wenigstens 2 Kopien der Backups je Zeitperiode, um Datenverlust zu vermeiden. Ergebnisse und sensible Daten werden gesondert verschlüsselt auf Servern des DIZ gespeichert und können nur von den Projektmitarbeitern abgerufen werden. 
+Die Daten werden durch den institutionellen Speicherservice verwaltet, die Übergabe an das interne Datenverwaltungssystem im Informationssystem (FAU-Box) erfolgt jeweils nach Abschluss eines Vorgangs. Hierbei werden Metadaten, Quelldateien und auch neue Analysedaten regelmäßig synchronisiert. Mit Hilfe der Versionskontrolle entsteht ein Log-Protokoll und den dazugehörigen Datensätzen und Kopien. _--> das ergibt keinen Sinn ... fehlt hier was?_
+Nächtliche Backups auf Servern der Universität dienen der Datensicherung und erfolgen nach Mindeststandards mit wenigstens 2 Kopien der Backups je Zeitperiode, um Datenverlust zu vermeiden. Ergebnisse und sensible Daten werden gesondert verschlüsselt auf Servern des DIZ gespeichert und können nur von den Projektmitarbeitern abgerufen werden. 
 
 C. Zugriffssicherheit
 
 Die Zugriffsrechte auf die Rohdaten sowie auf die Ergebnisse sind klar definiert und durch Sperren bzw. Zugangscodes implementiert. Wobei hier die anonymisierten Daten generell von Zugriff geschützt sind, aber lediglich einer einfachen Zugangsberechtigung bedürfen, wie sie alle Mitarbeiter der Projekts besitzen, um auf sie zu zugreifen. 
-Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben, in enkrypteter Form und auf speziellen Servern des DIZ gespeichert. Zugriff auf diese Daten ist streng geregelt und eine schriftliche Authorisation durch den/die Projektleiter/in ist notwendig, um einen Zugang zu diesen Daten zu bekommen. Logging-verfahren bzw. Versionen-kontrolle erlaubt zudem jegliche Transaktion der Daten zu delektieren und deren Ursache zu identifizieren. 
-Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT_Abteilung angelegt und umgesetzt worden. 
-Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschliesslich Passwordschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
+Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben, in enkrypteter Form und auf speziellen Servern des DIZ gespeichert. Zugriff auf diese Daten ist streng geregelt und eine schriftliche Authorisierung durch den/die Projektleiter/in ist notwendig, um einen Zugang zu diesen Daten zu bekommen. Logging-verfahren bzw. Versionskontrolle erlauben zudem jegliche Transaktion der Daten zu delektieren und deren Ursache zu identifizieren. _heißt das wirklich Logging?_
+Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT-Abteilung angelegt und umgesetzt worden. 
+Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließlich Passwortschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
 
 3.3 Datendokumentation und Metadaten erstellen
 
@@ -121,13 +121,13 @@ Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 3.4 Data Sharing
 
-Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum  ist der Umgang mit Patientendaten aus Datenschutzgründen stark reglementiert und erst nach Anonymisierung werden Zugriffsrechte auch Aussenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in anonymisierter Form in einem öffentliches Repositorium gelagert und können von dort ohne weitere Restriktionen frei heruntergeladen werden.
-Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen. 
+Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum ist der Umgang mit Patientendaten aus Datenschutzgründen stark reglementiert und erst nach Anonymisierung werden Zugriffsrechte auch Außenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in anonymisierter Form in einem öffentlichen Repositorium gelagert und können von dort ohne weitere Restriktionen frei heruntergeladen werden.
+Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen. _hier zum Abschnitt verlinken_
 
 B. Langzeitarchivierung
 
-In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisation, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfach Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in anonymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen. Die Universität unterhält gegenwärtig das HD-Datenmanagementsystem_2023, allerdings ist festgelegt das die Datenbestände migrieren wenn neue Speicher im Laufe der Mindestaufbewahrungszeit genutzt werden. 
-Aufgrund er relativ geringen Datenmengen die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, dass im Projekt entsteht nicht größer als 200GB ist. Die interne der Daten bleibt auch nach Beendigung des Projektes bestehen und die Struktur der Daten wird beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. 
+In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisationen, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfache Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in anonymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen werden. Die Universität unterhält gegenwärtig das HD-Datenmanagementsystem_2023, allerdings ist festgelegt das die Datenbestände migrieren, wenn neue Speicher im Laufe der Mindestaufbewahrungszeit genutzt werden. 
+Aufgrund der relativ geringen Datenmengen, die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, dass im Projekt entsteht, nicht größer als 200 GB ist. Die interne XXXX der Daten bleibt auch nach Beendigung des Projektes bestehen und die Struktur der Daten wird beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. _auch hier Link zu 3.3_
 
 
 
