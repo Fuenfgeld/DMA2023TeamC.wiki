@@ -13,4 +13,5 @@
   | Type | STRING | Der Datentyp der Spalte 'Value'
   
   
-### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=AQ9WSVgmgyQc&line=7&uniqifier=1)
+### SQL Code
+Die Tabelle wurde mittels SQL-Statement implementiert. Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=AQ9WSVgmgyQc&line=7&uniqifier=1)
