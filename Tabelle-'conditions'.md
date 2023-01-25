@@ -8,8 +8,7 @@
  🔎 | CODE | VARCHAR| Der Code der Diagnose lt. SNOMED-CT|
    | DESCRIPTION | VARCHAR| Beschreibung der Diagnose|
 Indexes |   |   |
-🔎 | index_conditions |  |
-Foreign Keys |   | Index auf Spalten: PATIENT, ENCOUNTER, CODE |
+🔎 | index_conditions |   | Index auf Spalten: PATIENT, ENCOUNTER, CODE |
 
 
 ### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=Ozadfi1MdEQP&line=9&uniqifier=1)
