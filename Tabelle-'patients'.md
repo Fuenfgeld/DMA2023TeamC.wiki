@@ -26,9 +26,10 @@
 |  | LAT| VARCHAR  | Der Breitengrad von der Patientenadresse|
 |  | LON| VARCHAR  |Der Längengrad von der Patientenadresse |
 |  | HEALTHCARE_EXPENSES| INTEGER  | Gesundheitsbezogene Ausgaben des Patienten innherhalb seines Lebens|
-|  | HEALTHCARE_COVERAGE| INTEGER  | Gesundheitsbezogene Ausgaben des Patienten innherhalb seines Lebens, die durch eine Krankenkasse übenommen wurden|
-| Indexes | |
-| 🔑 | pk&#95;patients || ON Id| |
-| 🔎  | index&#95;patients || ON RACE&#44; ETHNICITY&#44; GENDER| |
+|  | HEALTHCARE_COVERAGE| INTEGER  | Gesundheitsbezogene Ausgaben des Patienten innherhalb seines Lebens, die durch eine Krankenkasse übenommen wurden|  
 
-### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=qKAQDyd22I2H&line=1&uniqifier=1)
+### Indexes
+Zwecks Optimierung des SQL Suchalgorithmus wurde zu der Tabelle wurde zusätzlich ein Index auf Spalten RACE, ETHNICITY und GENDER erstellt. Das sind die Spalten, anhand deren eine Analyse durchgeführt wird.
+
+
+### Link zum Code zur Erstellung der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=qKAQDyd22I2H&line=1&uniqifier=1). Der Index wurde mit [folgendem Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=4_E77BbE2Uiw&line=1&uniqifier=1) erstellt.
