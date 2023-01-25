@@ -1,0 +1,34 @@
+
+
+|---| Field Name | Data Type | Beschreibung |
+|---|---|---|---|
+| *🔑 ⬋ | Id|VARCHAR| Patientenidentifikationsnummer|
+|  | BIRTHDATE|DATE|Geburtsdatum |
+|  | DEATHDATE|DATE|Todesdatum|
+|  | SSN| VARCHAR|Social Security Number - Sozialversicherungsnummer|
+|  | DRIVERS|VARCHAR|Führerscheinnummer|
+|  | PASSPORT| VARCHAR| Reisepassnummer|
+|  | PREFIX| VARCHAR| Prefix oder Titel, zB. Mr., Mrs., Dr. |
+|  | FIRST| VARCHAR | Vorname|
+|  | LAST| VARCHAR | Nachname|
+|  | SUFFIX| VARCHAR | Name suffix, such as PhD, MD, JD, etc.| |
+|  | MAIDEN| VARCHAR  | Mädchenname|
+|  | MARITAL| VARCHAR  | Familienstand|
+| 🔎 | RACE| VARCHAR  | Herkunft der Patienten im Bezug auf die Rasse|
+| 🔎 | ETHNICITY| VARCHAR |Herkunft der Patienten im Bezug auf die Ethnie |
+| 🔎 | GENDER| VARCHAR  | Geschlecht des Patienten|
+|  | BIRTHPLACE| VARCHAR | Geburtsort des Patienten|
+|  | ADDRESS| VARCHAR  | Addresse des Patienten |
+|  | CITY| VARCHAR  | Die Stadt von der Patientenadresse|
+|  | STATE| VARCHAR  | Der Staat von der Patientenadresse|
+|  | COUNTY| VARCHAR  | Der Landkreis von der Patientenadresse|
+|  | ZIP| VARCHAR  | Postleitzahl des Patienten|
+|  | LAT| VARCHAR  | Der Breitengrad von der Patientenadresse|
+|  | LON| VARCHAR  |Der Längengrad von der Patientenadresse |
+|  | HEALTHCARE_EXPENSES| INTEGER  | Gesundheitsbezogene Ausgaben des Patienten innherhalb seines Lebens|
+|  | HEALTHCARE_COVERAGE| INTEGER  | Gesundheitsbezogene Ausgaben des Patienten innherhalb seines Lebens, die durch eine Krankenkasse übenommen wurden|
+| Indexes | |
+| 🔑 | pk&#95;patients || ON Id| |
+| 🔎  | index&#95;patients || ON RACE&#44; ETHNICITY&#44; GENDER| |
+
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/creating_db.ipynb#scrollTo=qKAQDyd22I2H&line=1&uniqifier=1)
