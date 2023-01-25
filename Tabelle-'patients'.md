@@ -31,4 +31,4 @@
 | 🔑 | pk&#95;patients || ON Id| |
 | 🔎  | index&#95;patients || ON RACE&#44; ETHNICITY&#44; GENDER| |
 
-### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/creating_db.ipynb#scrollTo=qKAQDyd22I2H&line=1&uniqifier=1)
+### Link zum Code zur Erstellung  der Tabelle ist [hier](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb#scrollTo=qKAQDyd22I2H&line=1&uniqifier=1)
