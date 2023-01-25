@@ -3,8 +3,8 @@
 |---|---|---|---|
 🔑 | Id | STRING | Primärschlüssel, Id der Krankenkasse.
   | Name | STRING | Name der Krankenkasse.
-  | Address | STRING | Adresse der Krankenkasse.
-  | City | STRING | Die Stadt von der Adresse der Krankenkasse.
+  | Address | STRING | Adresse der Krankenkasse.  
+  || City | STRING | Die Stadt von der Adresse der Krankenkasse.
   | State_Headquartered | STRING | Der Staat von der Adresse der Krankenkasse.
   | Zip | STRING | Postleitzahl der Krankenhasse.
   | Phone | STRING | Telefonnummer der Krankenkasse.
