@@ -5,11 +5,11 @@
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)
 
-[MetaHeart Projektbeschreibung]
+### [MetaHeart Projektbeschreibung]
 
 > Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit des ethnischen Zugehörigkeit des Patienten.
 
-## 1. Zusammenfassung
+## ## 1. Zusammenfassung
 
 Die Studie beschäftigt sich mit der Datenauswertung von Patientendaten. Die Patienten leiden am Metabolischem Syndrom und deren Folgeerkrankungen. In der Analyse soll festgestellt werden, ob eine Korrelation mit dem Metabolischem Syndrom von gleichzeitig auftretenden Herz-Kreislauferkrankungen und der Ethnie der Patienten identifiziert werden kann. In einer statistischen Auswertung soll gezeigt werden, ob eine signifikante Häufung von schweren Verläufen einer Herz-Kreislauf Erkrakung in einer der Patientengruppen auftritt. Im Vergleich der ethnischen Gruppen und der genetischen Geschlechter werden eventuelle Unterschiede untersucht, die sich auf die Manifestation der Begleiterkrankungen des Herz-Kreislaufsystems auswirkt. Angesichts der geringen genetischen Diverstität von Menschen wird die phänotypische Ausprägung und der Umwelt ein große Bedeutung zugemessen. Die vergleichende Studie jedoch geht von variierendem genetischem Hintergrund aus, der einen Einfluss auf die Entwicklung von Krankheiten hat, die als Korrelation in der Datenanalyse sichtbar werden.
 
