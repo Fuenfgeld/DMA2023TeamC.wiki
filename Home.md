@@ -1,4 +1,4 @@
-# Welcome to the METAHEART project!
+# Willkommen zum MetaHeart Projekt!
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)
 
