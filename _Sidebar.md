@@ -15,7 +15,7 @@
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
-    3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
+*     3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
 
 
 
