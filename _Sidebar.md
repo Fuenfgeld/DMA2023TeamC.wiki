@@ -16,7 +16,7 @@
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
 *  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
-*  3.2 [Datenspreicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#32-datenspeicherung-und-datenzugriff)
+*  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#32-datenspeicherung-und-datenzugriff)
 
 
 
