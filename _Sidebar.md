@@ -4,6 +4,6 @@
 
 ## Projektdescription
 
-* [projekt plan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
-> [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-zusammenfassung)
+> [projekt plan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
+> > [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-zusammenfassung)
    
