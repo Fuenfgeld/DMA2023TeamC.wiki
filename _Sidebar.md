@@ -14,5 +14,6 @@
 > [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
 
 
