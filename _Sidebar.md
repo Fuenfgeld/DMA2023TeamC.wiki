@@ -5,7 +5,7 @@
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)
 
-### MetaHeart Projektbeschreibung
+[MetaHeart Projektbeschreibung]
 
 > Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit des ethnischen Zugehörigkeit des Patienten.
 
