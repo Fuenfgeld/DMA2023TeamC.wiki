@@ -1,4 +1,3 @@
-![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)
 
 > Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit vom ethnischen Hintergrund des Patienten.
 
