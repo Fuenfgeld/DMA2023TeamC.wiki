@@ -7,3 +7,4 @@
 > [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
 > > [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-zusammenfassung)
 * [Einleitung]
+* [Zielsetzung]
