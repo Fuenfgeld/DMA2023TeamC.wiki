@@ -2,8 +2,8 @@
 
 * [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki)
 
-## Projektdescription
+## Projektbeschreibung
 
-> [projekt plan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
+> [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
 > > [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-zusammenfassung)
    
