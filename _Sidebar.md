@@ -2,14 +2,14 @@
 
 * [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki)
 
-## **Projektbeschreibung**
+## Projektbeschreibung
 
 > [Projektplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
 * [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-zusammenfassung)
 * [Einleitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-einleitung)
 * [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#3-hypothese)
 
-## **Datenmanagemmentplan**
+## Datenmanagemmentplan
 
 > [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
