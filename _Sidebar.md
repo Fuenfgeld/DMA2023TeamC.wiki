@@ -43,6 +43,7 @@
 10. [Tabelle Payers Transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')
 11. [Tabelle Payers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payers-')
 12. [Tabelle Procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')
+13. [Tabelle Providers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'providers')
 
 * [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema-6)
 
