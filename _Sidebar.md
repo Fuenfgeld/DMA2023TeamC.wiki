@@ -19,6 +19,7 @@
 * [Einzeltabellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einzelne-tabellen)
 1. [Tabelle careplans](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'careplans')
 2. [Tabelle Conditions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions')
+3. [Tabelle Devices](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'devices')
 * [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema-6)
 
 
