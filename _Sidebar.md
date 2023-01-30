@@ -11,6 +11,17 @@
 * [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#4-ergebnisse)
 * [Schlussforlgerungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#5-schlussfolgerungen)
 
+## Datenmanagemmentplan
+
+> [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
+1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
+2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
+*  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
+*  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#32-datenspeicherung-und-datenzugriff)
+*  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#33-datendokumentation-und-metadaten-erstellen)
+
+
 > [**Quelldatendokumentation**](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
 * [Einleitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einleitung)
 * [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenerhebung--datenquelle)
@@ -32,12 +43,3 @@
 
 
 
-## Datenmanagemmentplan
-
-> [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
-1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
-2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
-3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
-*  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
-*  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#32-datenspeicherung-und-datenzugriff)
-*  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#33-datendokumentation-und-metadaten-erstellen)
