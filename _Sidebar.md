@@ -11,7 +11,7 @@
 * [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#4-ergebnisse)
 * [Schlussforlgerungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#5-schlussfolgerungen)
 
-# [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
+### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
 ## [Datenmanagemmentplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
 
