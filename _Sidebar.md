@@ -15,6 +15,7 @@
 * [Einleitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einleitung)
 * [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenerhebung--datenquelle)
 * [Datenumfang](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#umfang-der-daten)
+* [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankerstellung)
 
 
 
