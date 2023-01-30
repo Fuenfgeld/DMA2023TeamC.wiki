@@ -25,6 +25,7 @@
 6. [Tabelle Medications](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications')
 7. [Tabelle Observstions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'observations')
 8. [Tabelle Organisations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'organizations')
+9. [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')
 
 * [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema-6)
 
