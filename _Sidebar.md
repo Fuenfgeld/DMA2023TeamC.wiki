@@ -22,6 +22,7 @@
 3. [Tabelle Devices](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'devices')
 4. [Tabelle Encounters](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')
 5. [Tabelle Immunisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'immunizations')
+6. [Tabelle Medications](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications')
 * [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema-6)
 
 
