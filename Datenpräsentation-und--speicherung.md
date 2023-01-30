@@ -1,0 +1,1 @@
+Nach der Auswertung Text und Graphen die die Ergbnisse zusammenfassen
