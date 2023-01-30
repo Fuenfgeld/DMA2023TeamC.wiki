@@ -20,7 +20,7 @@
 
 ### [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenlebenszyklus)
 
-## [Datenmanagemmentplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
+## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
 
 [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
