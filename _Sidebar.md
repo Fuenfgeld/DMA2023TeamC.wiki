@@ -9,6 +9,7 @@
 * [Einleitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-einleitung)
 * [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#3-hypothese)
 * [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#4-ergebnisse)
+* [Schlussforlgerungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#5-schlussfolgerungen)
 
 ## Datenmanagemmentplan
 
