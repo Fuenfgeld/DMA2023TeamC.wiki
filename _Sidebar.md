@@ -1,6 +1,6 @@
 ### Metaheart Projekt
 
-* [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki)
+###  [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki)
 
 # [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
 
