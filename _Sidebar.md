@@ -11,7 +11,7 @@
 * [Schlussforlgerungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#5-schlussfolgerungen)
 
 ### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
-1. [ETL-Prozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL-Code)
+1. [ETL-Code Access](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL-Code)
 ### [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenlebenszyklus)
 
 ## [Datenmanagemmentplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
