@@ -41,6 +41,7 @@
 8. [Tabelle Organisations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'organizations')
 9. [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')
 10. [Tabelle Payers Transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')
+11. [Tabelle Payers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payers-')
 
 * [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema-6)
 
