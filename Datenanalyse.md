@@ -1,5 +1,5 @@
 Beschreibung Datenanalyse und Code
 
-bullet points:
+_bullet points:_
 
-data warehouse is subject-oriented, integrated, time-variant, non-volatile,...
+_data warehouse is subject-oriented, integrated, time-variant, non-volatile,..._
