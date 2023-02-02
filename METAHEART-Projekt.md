@@ -1,3 +1,5 @@
+
+
 ### Wissenschaftlicher Projektaufbau
 
 ## 0. Fragestellung
@@ -20,6 +22,8 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ## 4. Ergebnisse
 
-## 5. Datenmanagement
+## 5. Schlussfolgerungen
 
-## 6. Schlussfolgerungen
+Datenerhebung und -Prozessierung
+
+Die im Projekt verwendeten Daten sind aus dem 
