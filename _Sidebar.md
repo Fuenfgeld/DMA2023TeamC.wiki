@@ -37,7 +37,11 @@
 * [Einleitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einleitung)
 * [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenerhebung--datenquelle)
 * [Datenumfang](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#umfang-der-daten)
-* [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankerstellung)
+* [Datenwarehouseerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankerstellung)
+[Starschema Datawarehouse]
+1. [Tabelle Patientendaten Studie]
+2. [Tabelle Medication Studie]
+3. [Tabelle Encounters Studie]
 * [Einzeltabellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einzelne-tabellen)
 1. [Tabelle Careplans](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'careplans')
 2. [Tabelle Conditions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions')
