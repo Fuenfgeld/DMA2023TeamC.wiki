@@ -1,5 +1,5 @@
 # Tabelle medications_info
-Hierunter ist die modifizierte Tabelle 'patienten' zu sehen, diese wurde 'patienten_info' genannt.  
+Hierunter ist die modifizierte Tabelle 'medications' zu sehen, diese wurde 'medications_info' genannt.  
   
 
 
