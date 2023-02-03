@@ -32,14 +32,17 @@ Die folgenden Tabellen entfallen und werden ins neuerstellte DataWarehouse **nic
 In den oben genannten 3 Tabellen sind nicht alle Attribute für unsere Forschungsfrage relevant. Nach entsprechender Selektion der Attribute sind neue Tabellen entstanden, diese werden unten präsentiert. Zusätzlich wurden 2 neue Tabellen erstellt mit ausgelagerten Beschreibungen der SNOMED und RxNorm Codes - diese sind im Großteil des analytischen Prozesses irrelevant (dieser wird einfacher an numerischen Codes durchgeführt) und dienen lediglich am Ende dem entsprechenden Labeln.  
 Somit sind folgende Tabellen entstanden:
 
-Tabelle medications_info  
-Tabelle conditions_info  
-Tabelle patients_info  
-Tabelle conditions_codes  
-Tabelle med_codes  
-NOCH ZU VERLINKEN
+[Tabelle medications_info](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications_info')  
+[Tabelle conditions_info](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions_info')  
+[Tabelle patients_info](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients_info')  
+[Tabelle conditions_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions_codes')  
+[Tabelle med_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'med_codes')  
+
 
 ## Erstellung neuer Datenbank - Datawarehouse
 Es wird eine neue Datenbank erstellt, die nur diejenigen Informationen enthält, die für unsere Forschungsfrage wesentlich sind. Das sind die o.g. Tabellen, den Code zum Erstellen des Datawarehouses ist hier zu finden. (NOCH ZU VERLINKEN)
   
-Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions_info' und 'medications_info' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.
+Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions_info' und 'medications_info' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.  
+  
+  
+## Shema?
