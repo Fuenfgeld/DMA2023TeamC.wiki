@@ -45,4 +45,4 @@ Es wird eine neue Datenbank erstellt, die nur diejenigen Informationen enthält,
 Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions_info' und 'medications_info' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.  
   
   
-## Shema?
+## Schema?
