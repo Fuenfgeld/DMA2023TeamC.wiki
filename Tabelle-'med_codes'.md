@@ -1,4 +1,4 @@
-# Tabelle medications_info
+# Tabelle med_codes
 Hierunter ist die Struktur der Tabelle 'med_codes' zu sehen  
   
 
