@@ -35,4 +35,4 @@ Die Quelldaten wurden im zentralen Rechenzentrum der Krankenhäuser für die For
 
 Die Datenverarbeitungsprozesse sind in der folgenden Graphik dargestellt. 
 
-<img width="1913" alt="image" src="https://user-images.githubusercontent.com/122311423/216554997-ba7b2e05-cb1f-45ef-a998-682132480ab9.png">
+<img width="1797" alt="image" src="https://user-images.githubusercontent.com/122311423/216555337-80da2959-6558-4ffd-9bc1-485bbc744b41.png">
