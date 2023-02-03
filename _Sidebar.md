@@ -3,7 +3,7 @@
 ###  [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki)
 
 # [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
-1. [Wissenschaftlicher Ansatz]
+1. [Wissenschaftlicher Ansatz](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-wissenschaftlicher-ansatz)
 
 * [Fragestellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#11-fragestellung)
 * [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#12-zusammenfassung)
