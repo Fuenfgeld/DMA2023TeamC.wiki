@@ -1,12 +1,12 @@
 
 
-## Wissenschaftlicher Ansatz
+## 1. Wissenschaftlicher Ansatz
 
-## 1. Fragestellung
+## 1.1. Fragestellung
 
 Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit des ethnischen Zugehörigkeit des Patienten.
 
-## 2. Zusammenfassung
+## 1.2. Zusammenfassung
 
 Die Studie beschäftigt sich mit der Datenauswertung von Patientendaten, die am Metabolischem Syndrom und deren Folgeerkrankungen leiden. In der Analyse soll festgestellt werden, ob eine Korrelation mit dem Metabolischem Syndrom bei gleichzeitig auftretenden Herz-Kreislauferkrankungen und der Ethnie der Patienten identifiziert werden kann. In einer statistischen Auswertung soll gezeigt werden, ob eine signifikante Häufung von schweren Verläufen einer Herz-Kreislauf Erkrakung in einer der Patientengruppen auftritt. Im Vergleich der ethnischen Gruppen und der genetischen Geschlechter werden eventuelle Unterschiede untersucht, die sich auf die Manifestation der Begleiterkrankungen des Herz-Kreislaufsystems auswirkt. Angesichts der geringen genetischen Diverstität von Menschen ingesamt wird der individuellen phänotypischen Ausprägung und der Umwelt ein große Bedeutung zugemessen. Die vergleichende Studie jedoch geht von variierendem genetischem Hintergrund aus, der einen signifikanten Einfluss auf die Entwicklung von Krankheiten hat, die als Korrelation in der Datenanalyse sichtbar werden.
 
