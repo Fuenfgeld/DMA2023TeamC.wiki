@@ -26,7 +26,7 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ## 2. Datenerhebung und -prozessierung
 
-## 2.1 Datenquelle und Qualität
+## 2.1. Datenquelle und Qualität
 
 Die im beschriebenen Projekt verwendeten Daten entstammen Datenmanagementsystem verschiedener Krankenhäuser im Raum Massachusets (USA). Die Daten wurde im Rahmen von Untersuchungen durch behandelndes Personal aufgenommen und dokumentiert. Die Datendokumentation erfolgte nach Prozessen, die für Krankenhäuser vorgeschrieben sind, die in SOP (Standard Operation Precedures) beschriebenen Vorgänge sind bindend für alle Angestellten, die Patientendaten aufnehmen und dokumentieren. Daher sind alle Daten in standardiesierter Form erfasst und vollständig. Die Qualität der Daten ist somit sehr hoch und bedarf keiner weiteren Bereinigung oder Überprüfung. Die Daten wurden von den Patienten zur Verfügung gestellt und diese haben in einer schriftlichen Einwilligungserklärung zugestimmt, dass die Daten in anonymisierter From für die Studie verwendet werden dürfen.
 Die Quelldaten wurden im zentralen Rechenzentrum der Krankenhäuser für die Forschenden der Studie freigegeben, der Zugang zu den Daten und deren Verwendung ist entsprechend der Einwilligungserklärung in nicht anoymisierter Form lediglich für dieser Studie erlaubt. Weitere Verwendung und Speicherung beziehen sie auch prozessierte Daten, die keine Identifikation der Probanden ermöglicht.
