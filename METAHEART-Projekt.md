@@ -1,6 +1,6 @@
 
 
-### Wissenschaftlicher Ansatz
+## Wissenschaftlicher Ansatz
 
 ## 1. Fragestellung
 
@@ -26,4 +26,7 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ## Datenerhebung und -prozessierung
 
-Die im Projekt verwendeten Daten sind aus dem 
+* Datenquelle und Qualität
+Die im beschriebenen Projekt verwendeten Daten entstammen Datenmanagementsystem verschiedener Krankenhäuser im Raum Massachusets (USA). Die Daten wurde im Rahmen von Untersuchungen durch behandelndes Personal aufgenommen und dokumentiert. Die Datendokumentation erfolgte nach Prozessen, die für Krankenhäuser vorgeschrieben sind, die in SOP (Standard Operation Precedures) beschriebenen Vorgänge sind bindend für alle Angestellten, die Patientendaten aufnehmen und dokumentieren. Daher sind alle Daten in standardiesierter Form erfasst und vollständig. Die Qualität der Daten ist somit sehr hoch und bedarf keiner weiteren Bereinigung oder Überprüfung. 
+
+Die Datenverarbeitungsprozesse sind in der folgenden Graphik dargestellt
