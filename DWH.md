@@ -35,11 +35,11 @@ Somit sind folgende Tabellen entstanden:
 Tabelle medications_info  
 Tabelle conditions_info  
 Tabelle patients_info  
-Tabelle conditions_codes
-Tabelle med_codes
+Tabelle conditions_codes  
+Tabelle med_codes  
 NOCH ZU VERLINKEN
 
 ## Erstellung neuer Datenbank - Datawarehouse
 Es wird eine neue Datenbank erstellt, die nur diejenigen Informationen enthält, die für unsere Forschungsfrage wesentlich sind. Das sind die o.g. Tabellen, den Code zum Erstellen des Datawarehouses ist hier zu finden. (NOCH ZU VERLINKEN)
   
-Nach Star-Schema  wird in unserem Projekt die 'patients' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions' und 'medications' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.
+Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions_info' und 'medications_info' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.
