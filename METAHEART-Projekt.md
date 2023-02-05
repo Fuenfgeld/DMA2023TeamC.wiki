@@ -33,7 +33,7 @@ Die Datenverarbeitungsprozesse sind in der folgenden Graphik dargestellt.
 
 <img width="1797" alt="image" src="https://user-images.githubusercontent.com/122311423/216555337-80da2959-6558-4ffd-9bc1-485bbc744b41.png">
 
-#3. Analyse
+# 3. Analyse
 
 ## 3.1 Ergebnisse
 
