@@ -50,4 +50,3 @@ Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentra
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DWHscheme.png)
 
-![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DWHscheme.png)
