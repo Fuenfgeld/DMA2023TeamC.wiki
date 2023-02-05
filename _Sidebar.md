@@ -16,6 +16,7 @@
 
 * [Datenquellen und Qualität](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#21-datenquelle-und-qualit%C3%A4t)
 * [Datenprozessierungsschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#22-datenprozessierungsschema)
+* [Projektplan](2023_01_19_DmA_ProjektDesign_GroupC_2.001.png)
 
 ### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 1. [Quelldatendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
