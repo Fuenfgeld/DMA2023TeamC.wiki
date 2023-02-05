@@ -1,6 +1,6 @@
 ### Metaheart Projekt
 
-###  [Home][(https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)](https://github.com/Fuenfgeld/DMA2023TeamC/wiki#willkommen-zum-metaheart-projekt)
+###  [Home](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/METAHEART_logo.png)](https://github.com/Fuenfgeld/DMA2023TeamC/wiki#willkommen-zum-metaheart-projekt)
 
 # [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
 1. [Wissenschaftlicher Ansatz](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#1-wissenschaftlicher-ansatz)
