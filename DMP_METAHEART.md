@@ -51,7 +51,7 @@ A. Beschreibung der zu erhebenden Forschungsdaten
 
 Die Forschungsdaten werden aus einer bereits existierenden Patientendatenbank der Krankenhäuser unter Leitung des Unternehmens "Healthpay" in Massachusetts (USA) entnommen. Die in der Klinik verwendeten Datenbanksysteme sind zusammengefasst im Krankenhausinformationssystem der Firma “Kranksein”. Dieses System enthält eine Untereinheit für die Speicherung bzw. zur Verfügungstellung der Patientendaten im Patientendatenmanagementsystem (PDMS). 
 Die Patienten werden über die Verwendungszwecke ihrer Daten und über den Umfang der Datennutzung informiert. Hierbei werden sie ebenfalls darüber in Kenntnis gesetzt, dass die Daten anoymisiert werden, um ihre Identität zu schützen. Diese Informationen sind in der schriftlichen Vereinbarung, in der die Patienten der Datennutzung zustimmen, aufgelistet und werden in für medizinische Laien verständlicher Sprache erklärt. Die Zustimmung der Patienten erfolgt mit ihrer Unterschrift. 
-Die Auswertung der Daten wird anhand des Software.Pakets SPSS statistisch ausgewertet (Lizenznr. 2022/487374/jmedk, Klinikum). Die Daten werden vor ihrer Auswertung bezgl. der Qualität überprüft. Hierbei werden Vollständigkeit, Verlässlichkeit, sowie Repräsentativität berücksichtigt. 
+Die Auswertung der Daten wird anhand des Software.Pakets XXXXXXXXXXXXXX statistisch ausgewertet (Lizenznr. 2022/487374/jmedk, Klinikum). Die Daten werden vor ihrer Auswertung bezgl. der Qualität überprüft. Hierbei werden Vollständigkeit, Verlässlichkeit, sowie Repräsentativität berücksichtigt. 
 Die Verfügbarkeit der anonymisierten Daten und der Informationen über die einzelnen Schritte der Analyse und deren Ergebnisse wird sichergestellt durch die Speicherung in einem öffentlich zugänglichen Repositorium ([github.com/Fuenfgeld/DMA2023TeamC](https://github.com/Fuenfgeld/DMA2023TeamC) unter der Creative Commons CC BY Lizenz: Ehdnd/2022/4hn3). Die Daten werden damit zur Sekundärnutzung freigegeben. Selbige sind in Verbindung mit den zugehörigen Projektdaten gespeichert, so dass auch Datenselektion und Studienplanung offengelegt werden. 
 Im und aus dem Projekt entstehende Dokumente werden also projektbezogenen Dokumenten zugeordnet und erhalten eine Identifikationsnummer (doi, nach ISO 25334) zur permanenten eindeutigen Zuordnung. 
 Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben und als Projektdaten zum Projekt assoziiert. 
@@ -69,7 +69,7 @@ Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werde
 
 Die Datenanalyse orientiert sich an den für die Patientenakten genutzten Codiersystemen und gegebenenfalls einer kurzen textlichen Beschreibung von Besonderheiten. Umfang und Art der Daten sind im Klinikum standardisiert und erfolgen nach SOP Patientendaten/Klink.
 
-Die statistische Datenanalyse erfolgt mit der openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. _wir nutzen R?_
+Die statistische Datenanalyse erfolgt mit der openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. _wir nutzen R?_ XXXXXXXXXXX
 
 C. Maßnahmen zur Qualitätssicherung
 
