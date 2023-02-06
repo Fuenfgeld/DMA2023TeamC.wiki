@@ -4,7 +4,7 @@
 
 ## 1.1 Fragestellung
 
-Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem in Abhängigkeit vom ethnischen Hintergrund des Patienten.
+Identifizierung von Korrelationen zwischen dem Auftreten des Metabolischen Syndroms und Erkrankungen des Herz-Kreislaufsystems und der Medikation in Abhängigkeit von der ehtnischen Zugehörigkeit der untersuchten Patienten.
 
 ## 1.2 Zusammenfassung
 
