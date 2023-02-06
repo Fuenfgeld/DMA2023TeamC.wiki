@@ -20,7 +20,11 @@ Es werden Daten genutzt, die in eine Datenbank von Kliniken im Bundesstaat Messa
 
 Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen Syndroms auftreten, werden durch den ethnischen Hintergrund des Patienten beeinflusst, welcher außerdem Unterschiede in der medikamentösen Behandlung zur Folge hat.
 
-## 1.5 Schlussfolgerungen
+## 1.5 Ergebnisse
+
+Die Analysen der Daten haben gezeigt, dass..... In Abbildung ?? ist aufgezeigt, dass...
+
+## 1.6 Schlussfolgerungen
 
 In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformationssystemen beruht, konnte gezeigt werden, dass .....
 
