@@ -60,7 +60,7 @@ Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben
 Die in der Studie genutzten Daten sind Bestandsdaten, die in standardisierter Form ins Krankenhausinformationssystem eingetragen worden sind. Die Bezeichnung, Art der Daten und Codierung sind identisch und orientieren sich an den Richtlinien und SOPs der Kliniken unter Verwendung des üblichen Codierungssystems für Diagnostik (ICD10) und für die Behandlungsarten sind im OPS-Kode.
 Die erhobenen Daten umfassen solche Informationen, die die Diagnose und die Behandlung einbeziehen, sowie Daten hinsichtlich von Begleiterkrankungen des Herz-Kreislaufsystems.  
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort zentral abgerufen werden.
-Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist Teil der Projektdaten. 
+Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist Teil der Projektdaten. ????????????
 
 B. Verarbeitungsschritte der Rohdaten und Datenanalyse _Nach Fertigstzellung der Datanschema und der Analyse_
 
