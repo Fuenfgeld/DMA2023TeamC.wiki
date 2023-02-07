@@ -2,4 +2,4 @@
 
 Im Rahmen des MetaHeart Projekt wurden zur Vorbereitung der Datenwarehouseerstellung die Daten aus den Quelldaten **extrtahiert** und zunächst jene identifiziert, die für die Studie notwendig sind. Das reduzierte Datensatz wurde dann so verändert und angepasst, dass die im Datensatz verbleibenden Daten ausreichend umfangreich ist, um die Analyse durchzuführen. Gleichfalls sind die Daten soweit reduziert, dass nur notwendige Daten vorhanden sind, so dass Analysezeit und -komplexität reduziert werden können. Die verbleibenenden **transfomierten** Daten werden im Anschluss ins Datenwarehouse **geladen**. Die Durchführung der Schritte schloß in diesem Fall auch die Annoymisierung der Patientendaten ein, dies war in vorherigen Schritten nicht möglich, da die Datenerhebung von Dritten duchgeführt worden ist, und so lediglich die vollständigen Informationen erhältlich waren. 
 
-## [ETL]https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb
+> ### [ETL](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb)
