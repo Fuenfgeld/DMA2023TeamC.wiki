@@ -46,6 +46,7 @@
 * [Datenumfang](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#umfang-der-daten)
 * [Quelldatentabellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#quelldatentabellen)
 * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema)
+* [Studienrelevante Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#studeinrelevante-informationen)
 * [Datenwarehouseerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)
 * [Galaxy-Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#schema)
 
