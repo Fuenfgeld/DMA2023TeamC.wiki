@@ -28,7 +28,7 @@ Die folgenden .csv-Dateien stehen diesem Projekt zur Verfügung und werden im Fo
 Von den oben genannten Dateien wird eine relationale Datenbank erstellt. Der Code wurde in Google Colab Notebook geschrieben.
 Der vollständige Code ist als Google Colab Notebook [hier](https://github.com/Fuenfgeld/DMA2023TeamC/blob/5834191e76c498bee871512fdabe519cbe3a2d79/creating_db.ipynb) verfügbar.
 
-## Einzelne Tabellen
+## Quelldatentabellen
 In folgenden Kapiteln werden die aus den o.g. Dateien erstellten Tabellen vorgestellt und die einzelnen Spalten kurz beschrieben. 
 
 [Tabelle patients](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')  
