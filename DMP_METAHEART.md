@@ -115,6 +115,7 @@ Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 [Metadaten Dokumente MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#metadata-study-metaheart)
+[Metadata_MetaHeart_Study_2023_V1.xlsx](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675180/Metadata_MetaHeart_Study_2023_V1.xlsx)
 
 3.4 Data Sharing
 
