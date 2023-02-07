@@ -114,7 +114,12 @@ Auflistung aller relevanten Methoden, Programme, log-files
 Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
+Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe langzeitspeicherung unter 3.4) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hier verwendeten Daten beziehen. 
+
 [Metadaten Dokumente MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#metadata-study-metaheart)
+Neben der Bereitstellung als PDF werden die Metadaten in XML Format bereitgestellt:
+Metadata_MetaHeart_Study_2023_V1
+
 [Metadata_MetaHeart_Study_2023_V1.xlsx](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675180/Metadata_MetaHeart_Study_2023_V1.xlsx)
 
 3.4 Data Sharing
