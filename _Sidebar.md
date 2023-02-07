@@ -13,6 +13,7 @@
 * [Schlussfolgerungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#16-schlussfolgerungen)
 
 2. [Datenerhebung und -prozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-datenerhebung-und--prozessierung)
+  [Forschungsdatenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#datenlebenzyklus-von-forschungsdaten)
 
 * [Datenquellen und Qualität](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#21-datenquelle-und-qualit%C3%A4t)
 * [Datenprozessierungsschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#22-datenprozessierungsschema)
