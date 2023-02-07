@@ -120,7 +120,7 @@ Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entw
 Neben der Bereitstellung als PDF werden die Metadaten in XML Format bereitgestellt:
 [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml)
 
-[Metadata_MetaHeart_Study_2023_V1_tab](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#tabelle-metadata)
+[Metadata_MetaHeart_Study_2023_V1_tab](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#tabelle-metadata)
 
 
 
