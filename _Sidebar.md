@@ -25,8 +25,9 @@
      * [Database Code](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb)
 3. [ETL-Prozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses)
      * [ETL-Code](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb)
-4. [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenanalyse)
-5. [Datenpräsentation und -speicherung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenpr%C3%A4sentation-und--speicherung)
+4. [Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)
+5. [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenanalyse)
+6. [Datenpräsentation und -speicherung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenpr%C3%A4sentation-und--speicherung)
 
 ### [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenlebenszyklus)
 
