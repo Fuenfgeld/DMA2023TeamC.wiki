@@ -50,21 +50,3 @@
 2. [Tabelle Medication Studie]
 3. [Tabelle Encounters Studie]
 
-[Einzeltabellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einzelne-tabellen)
-1. [Tabelle Careplans](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'careplans')
-2. [Tabelle Conditions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions')
-3. [Tabelle Devices](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'devices')
-4. [Tabelle Encounters](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')
-5. [Tabelle Immunization](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'immunizations')
-6. [Tabelle Medications](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications')
-7. [Tabelle Observations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'observations')
-8. [Tabelle Organisations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'organizations')
-9. [Tabelle Patients](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')
-10. [Tabelle Payers Transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')
-11. [Tabelle Payers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payers-')
-12. [Tabelle Procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')
-13. [Tabelle Providers](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'providers')
-* [Abbildung Datentabellenschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema)
-
-
-
