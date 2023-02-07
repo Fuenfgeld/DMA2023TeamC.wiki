@@ -49,8 +49,3 @@
 * [Studienrelevante Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#studeinrelevante-informationen)
 * [Datenwarehouseerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)
 * [Galaxy-Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#schema)
-
-1. [Tabelle Patientendaten Studie]
-2. [Tabelle Medication Studie]
-3. [Tabelle Encounters Studie]
-
