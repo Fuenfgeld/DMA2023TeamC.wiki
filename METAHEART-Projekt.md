@@ -1,5 +1,4 @@
 
-
 ## 1. Wissenschaftlicher Ansatz
 
 ### 1.1 Fragestellung
