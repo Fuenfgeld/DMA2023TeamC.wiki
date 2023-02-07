@@ -3,7 +3,7 @@
 # Identifikation der für die Forschungsfrage relevanten Daten
   
   
-## Identifikation der relevanten Tabellen
+## Studeinrelevante Informationen 
 Das Projekt hat zum Ziel festzustellen, ob eine Häufung von Begleiterkrankungen bei Patienten mit methabolischem Syndrom mit der Ethnie der Patienten korreliert. Zusätzlich wird überprüft, ob eine Gesamtanzahl der Medikamente sich zwischen den Gruppen unterscheidet.  
 Somit sind für die Zwecke des Projektes die folgenden 3 Tabellen wichtig:
 
