@@ -1,5 +1,5 @@
-## Datengrundlage
-# Einleitung
+# Datengrundlage
+## Einleitung
 Das METAHEART Project basiert auf den synthetischen Daten generiert durch [Synth TM synthetic patient generator](https://github.com/synthetichealth/synthea). Es werden künstliche, aber realistische Daten von Patienten und deren Krankengeschichte generiert in Form von .csv-Dateien. Für die Zwecke des Projektes werden diese Daten als reale Daten behandelt.
 
 ## Datenerhebung / Datenquelle
@@ -23,7 +23,6 @@ Die folgenden .csv-Dateien stehen diesem Projekt zur Verfügung und werden im Fo
 |[observations.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/observations.csv)|Klinische Befunde, Beobachtungen|
 |[payer_transitions.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/payer_transitions.csv)|Krankenkassenwechsel|
 |[procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/procedures.csv)|Medizinische Prozeduren, Operationen|
-
 
 ## Datenbankerstellung
 Von den oben genannten Dateien wird eine relationale Datenbank erstellt. Der Code wurde in Google Colab Notebook geschrieben.
