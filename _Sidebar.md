@@ -46,7 +46,7 @@
 * [Quelldatentabellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#einzelne-tabellen)
 * [Datenumfang](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#umfang-der-daten)
 * [Datenwarehouseerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)
-* [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenbankschema)
+* [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#schema)
 
 > [Starschema Datawarehouse]
 1. [Tabelle Patientendaten Studie]
