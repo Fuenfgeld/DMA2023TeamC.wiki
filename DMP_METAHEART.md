@@ -69,7 +69,7 @@ Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werde
 
 Die Datenanalyse orientiert sich an den für die Patientenakten genutzten Codiersystemen und gegebenenfalls einer kurzen textlichen Beschreibung von Besonderheiten. Umfang und Art der Daten sind im Klinikum standardisiert und erfolgen nach SOP Patientendaten/Klink.
 
-Die statistische Datenanalyse erfolgt mit der openSource software “R” und der Code wird als projektbezogene Information behandelt und aufgeführt. _wir nutzen R?_ XXXXXXXXXXX
+Die Datenanalyse erfolgt mit XXXXXXXX der Code wird als projektbezogene Information behandelt und aufgeführt._ XXXXXXXXXXX
 
 C. Maßnahmen zur Qualitätssicherung
 
@@ -113,6 +113,8 @@ Auflistung aller generierten relevanten (Roh-) Datensätze
 Auflistung aller relevanten Methoden, Programme, log-files
 Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
+
+[Metadaten Dokumente MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#metadata-study-metaheart)
 
 3.4 Data Sharing
 
