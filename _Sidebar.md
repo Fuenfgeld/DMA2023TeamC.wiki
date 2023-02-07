@@ -48,7 +48,6 @@
 * [Datenwarehouseerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)
 * [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#schema)
 
-> [Starschema Datawarehouse]
 1. [Tabelle Patientendaten Studie]
 2. [Tabelle Medication Studie]
 3. [Tabelle Encounters Studie]
