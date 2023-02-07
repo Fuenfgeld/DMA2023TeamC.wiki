@@ -43,7 +43,7 @@
 *  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#33-datendokumentation-und-metadaten-erstellen)
 
 
-## [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
+## [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation)
 
 * [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#metadata-study-metaheart)
 * [Datenerhebung und -quellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#datenerhebung--datenquellen)
