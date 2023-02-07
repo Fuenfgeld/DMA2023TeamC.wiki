@@ -1,1 +1,0 @@
-## [ETL]https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb
