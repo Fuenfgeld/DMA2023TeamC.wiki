@@ -28,8 +28,8 @@ Die folgenden Tabellen entfallen und werden ins neuerstellte DataWarehouse **nic
 * [Tabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')  
   
 
-## Identifikation der relevanten Attribute  
-In den oben genannten 3 Tabellen sind nicht alle Attribute für unsere Forschungsfrage relevant. Nach entsprechender Selektion der Attribute sind neue Tabellen entstanden, diese werden unten präsentiert. Zusätzlich wurden 2 neue Tabellen erstellt mit ausgelagerten Beschreibungen der SNOMED und RxNorm Codes - diese sind im Großteil des analytischen Prozesses irrelevant (dieser wird einfacher an numerischen Codes durchgeführt) und dienen lediglich am Ende dem entsprechenden Labeln.  
+## Identifikation der für die Auswertung relevanten Informationen aus den Datenbanken 
+In den oben genannten 3 Tabellen sind nicht alle Attribute für unsere Forschungsfrage relevant. Nach entsprechender Selektion der Attribute wurden neue Tabellen generiert, diese werden unten präsentiert. Zusätzlich wurden 2 neue Tabellen erstellt um auf ausgelagerte Beschreibungen der SNOMED und RxNorm Codes zu erfassen und separiert abzulegen, da diese größtenteils für die analytischen Prozesses irrelevant sind und einfacher an numerischen Codes durchgeführt wird, diese dienen lediglich am Ende der entsprechenden Kennzeichnung.  
 Somit sind folgende Tabellen entstanden:
 
 [Tabelle medications_info](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'medications_info')  
