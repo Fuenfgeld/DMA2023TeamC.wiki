@@ -1,7 +1,4 @@
-in progress...
-  
-  
-  
+
 
 # Identifikation der für die Forschungsfrage relevanten Daten
   
