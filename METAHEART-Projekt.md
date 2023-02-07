@@ -30,8 +30,14 @@ In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformations
 
 ## 2. Datenerhebung und -prozessierung
 
-[Datenlebenszyklus]
+### Datenlebenzyklus von Forschungsdaten
+
+Forschungsdaten und Gesundheitsdaten stehen schon immer im Zentrum naturwissenschaftlicher Forschung und medizinischer Studien. Mit dem Beginn des digitalen Zeitalters sind diese Daten nicht nur einfacher zu generieren und einheilicher zu erheben, sondern erlauben auch eine Langzeitspeicherung und Zugriff weltweit, so dass Forschungsergebnisse überprüft, erweitert oder verworfen werden können durch den Zugriffe und Reanalyse durch Dritte. Generell ist ein komplexes System entstanden in dem digitale und weitere Forschungsdaten aufgezeichnet und bewahrt werden. Zudem gibt es seit Langem Bestrebungen für die weltweite Forschungsgemeinschaft die Daten zugänglich und nutzbar zu machen. 
+
+Datenlebenszyklus
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/122311423/215530614-81f0ad51-7a0a-4603-95a6-90986089c653.png">
+
+### FAIR-Prinzipien und Standards in Forschungsdatensätzen
 
 
 ### 2.1 Datenquelle und Qualität
