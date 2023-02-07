@@ -5,6 +5,7 @@ Die Metadaten der Studie sind in dem File Metadata_MetaHeart_Study_2023_V erfass
 
 ### Tabelle Metadata 
 
+[Metadata_MetaHeart_Study_2023_V1.pdf](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675181/Metadata_MetaHeart_Study_2023_V1.pdf)
 
 
 [Metadata_MetaHeart_Study_2023_V1.xlsx](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675180/Metadata_MetaHeart_Study_2023_V1.xlsx)
