@@ -15,9 +15,9 @@
 2. [Datenerhebung und -prozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-datenerhebung-und--prozessierung)
 * [Forschungsdatenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#datenlebenzyklus-von-forschungsdaten)
 * [FAIR-Prinzipien in der Forschung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#fair-prinzipien-und-standards-in-forschungsdatens%C3%A4tzen)
-2. 1 [Datenquellen und Qualität](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#21-datenquelle-und-qualit%C3%A4t) 
-2. 2 [hi]
-2. 2 [Datenprozessierungsschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#22-datenprozessierungsschema)
+2. 1. [Datenquellen und Qualität](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#21-datenquelle-und-qualit%C3%A4t) 
+2. 2. [hi]
+2. 3. [Datenprozessierungsschema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#22-datenprozessierungsschema)
 
 ### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
