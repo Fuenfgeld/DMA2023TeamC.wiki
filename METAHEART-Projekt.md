@@ -39,6 +39,12 @@ Datenlebenszyklus
 
 ### FAIR-Prinzipien und Standards in Forschungsdatensätzen
 
+In der letzten Decade gab es in Europa große Anstrenungen Forschungs- und Entwicklungsdaten nutzbar zu machen jenseits der eigentlichen Verwendungszwecke. Dieser Ansatz wurde für angewandte als auch für Grundlagenforschung weiterentwickelt und ist im Prozess der Entwicklöung von Standards und einheilicher Terminologie. Das der Prozess noch lange nicht abgeschlossen ist wird deutlich, anhand der Forderungen Daten zur Nachnutzung verfügbar zu machen und so Wirtschaft als auch Wissenschaft zu fördern, und bereits die Grundbedinungen wie in den FAIR-Prinziplien häufig noch nicht erfüllt werden können. Gegenwärtig nehmen Forschende die Entwicklung vermehrt wahr, da in zwischen Forschungsförderung und Berichtswesen auf diesen FAIR-Prinzipien bestehen und so zu einer Auseinandersetzung damit zwingen. Ungeachtet der Verbreitung und Nutzung werden in diesem Projekt diese Kriterien erfüllt. 
+Unsere Datensätze sind "findable" da wir eine umfangreiche Beschreibung der Daten durch Metadaten durchgeführt haben, so dass Suchbegriffe aus dem technischen, administrativen, operativen, strukutrellen oder auch processionellen Metadaten verfügbar sind und so eine sehr gute Beschreibung des MetaHeart-Projektes vorliegt. Im Weiteren sind die "accessible" durch die Einspeisung der Daten in öffentlich zugängliche Repositories, aus denen die Daten geladen und wieder verwendet werden können. Die vorhergegangen Annoymisierungsschritte sorgen für das Einhalten der Patientendatenschutzverordnung und somit dem gesicherten Schutz der Patientendaten insgesamt. Im Bereich der "interoperability" ist das Datenverarbeitungskonzept wie es für diese Studie genutzt wurde ebenfalls gegeben, da ausschliesslich Dokumentenformate verwendet werden, die allgemein lesbar sind und weder gesonderte Software noch Konvertierung notwendig machen. Diese Standardfielformate sind, wie im Datenmanagementplan beschrieben in Übereinstimmung mit gängigen Applikationen, in Fällen von weiteren Formaten wurden die Daten umgewandelt (leicht lesbar als .csv, .xml,.pdf u.a.). 
+
+![image](https://user-images.githubusercontent.com/122311423/217304014-e584f628-98a0-4dd5-888b-22e50f8e3a66.png)
+
+
 
 ### 2.1 Datenquelle und Qualität
 
