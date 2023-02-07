@@ -30,6 +30,9 @@ In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformations
 
 ## 2. Datenerhebung und -prozessierung
 
+[Datenlebenszyklus](<img width="852" alt="image" src="https://user-images.githubusercontent.com/122311423/215530614-81f0ad51-7a0a-4603-95a6-90986089c653.png">)
+
+
 ### 2.1 Datenquelle und Qualität
 
 Die im beschriebenen Projekt verwendeten Daten entstammen Datenmanagementsystem verschiedener Krankenhäuser im Raum Massachusets (USA). Die Daten wurde im Rahmen von Untersuchungen durch behandelndes Personal aufgenommen und dokumentiert. Die Datendokumentation erfolgte nach Prozessen, die für Krankenhäuser vorgeschrieben sind, die in SOP (Standard Operation Precedures) beschriebenen Vorgänge sind bindend für alle Angestellten, die Patientendaten aufnehmen und dokumentieren. Daher sind alle Daten in standardiesierter Form erfasst und vollständig. Die Qualität der Daten ist somit sehr hoch und bedarf keiner weiteren Bereinigung oder Überprüfung. Die Daten wurden von den Patienten zur Verfügung gestellt und diese haben in einer schriftlichen Einwilligungserklärung zugestimmt, dass die Daten in anonymisierter From für die Studie verwendet werden dürfen.
