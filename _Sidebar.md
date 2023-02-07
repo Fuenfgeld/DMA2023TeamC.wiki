@@ -30,7 +30,7 @@
 6. [Galaxy-Schema](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#schema) [und Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenanalyse)
 7. [Datenpräsentation und -speicherung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenpr%C3%A4sentation-und--speicherung)
 
-### [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenlebenszyklus)
+### [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#datenlebenzyklus-von-forschungsdaten)
 
 ## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
 
