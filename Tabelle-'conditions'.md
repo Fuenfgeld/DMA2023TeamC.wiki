@@ -5,7 +5,7 @@
   | STOP | DATE| Wann ist der Patient genesen|
 🔎 🗝️| [PATIENT](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients')   | VARCHAR|Id des Patienten. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Patienten'|
  🗝️ | [ENCOUNTER](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'encounters')   | VARCHAR| Ereignis. Ist Fremdschlüssel auf die Spalte 'Id' in der Tabelle 'Encounters' |
- 🔎 | CODE | VARCHAR| Der Code der Diagnose lt. SNOMED-CT|
+ 🔎 | CODE | VARCHAR| Der Code der Diagnose lt. [SNOMED-CT](https://www.snomed.org/snomed-ct/Use-SNOMED-CT)|
   | | DESCRIPTION | VARCHAR| Beschreibung der Diagnose|
   
 
