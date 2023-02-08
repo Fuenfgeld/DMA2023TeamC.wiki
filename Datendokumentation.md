@@ -43,7 +43,7 @@ Data volume total | 157GB | 157GB | 157GB |   |   |  
   |   |   |   |   |   |  
 
 ## Datenerhebung / Datenquellen
-Die dieser Studie zugrundeliegenden Daten sind Patientendaten, die im Rahmen von Untersuchungen in Krankenhäusern erfasst worden sind. Die Gesamtheit der Daten entstammt den Krankenhausinformationssystemen verschiedener Krankenhäuser in Massachusetts (USA) und wurden in Übereinstimmung mit denen für Kliniken vorgeschriebenen Kriterien und Prozessen erhoben. Die für diese Studie verwendeten Daten sind somit retrosprtive Bestandsdaten, die in der Studie Verwendung finden.  
+Die dieser Studie zugrundeliegenden Daten sind Patientendaten, die im Rahmen von Untersuchungen in Krankenhäusern erfasst worden sind. Die Gesamtheit der Daten entstammt den Krankenhausinformationssystemen verschiedener Krankenhäuser in Massachusetts (USA) und wurden in Übereinstimmung mit denen für Kliniken vorgeschriebenen Kriterien und Prozessen erhoben. Die für diese Studie verwendeten Daten sind somit retrospektive Bestandsdaten, die in der Studie Verwendung finden.  
 
 ## Umfang der Daten
 Die folgenden .csv-Dateien stehen diesem Projekt zur Verfügung und werden im Folgenden bzgl. ihres Inhaltes kurz beschrieben:
