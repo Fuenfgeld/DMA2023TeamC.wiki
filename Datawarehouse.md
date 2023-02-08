@@ -29,13 +29,11 @@ Somit sind folgende Tabellen entstanden:
 * [Tabelle conditions_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions_codes')  
 * [Tabelle med_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'med_codes')  
 
-## Erstellung neuer Datenbank - Datawarehouse
-Es wird eine neue Datenbank erstellt, die nur diejenigen Informationen enthält, die für unsere Forschungsfrage wesentlich sind. Das sind die o.g. Tabellen, den Code zum Erstellen des Datawarehouses ist hier zu finden. (NOCH ZU VERLINKEN)
+## Erstellung der Datawarehouse-Datenbank
+Mit [Faktentabelle](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse/_edit#faktentabelle), [Dimensionstabellen ersten Grades](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#dimensionstabellen-1-grades) und [Dimensionstabellen zweiten Grades](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse/_edit#dimensionstabellen-2-grades) wird eine neue Datenbank, das Datawarehouse erstellt, die nur diejenigen Informationen enthält, die für die Überprüfung unserer [Hypothese](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#14-hypothese) wesentlich sind. Mithilfe des _hier (Verlinkung)_ verfügbaren Codes werden diese Tabellen nach dem Prinzip eines [Snowflake-Datenbankschemas](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse/_edit#snowflake-datenbankschema) in der Datawarehouse-Datenbank zusammengefügt.
+
   
-Nach Star-Schema  wird in unserem Projekt die 'patients_info' Tabelle die zentrale Tabelle, die am häufigsten abgefragt wird. Diese wird mit der Tabelle 'conditions_info' und 'medications_info' verknüpft, diese werden hiernach mit den Tabellen 'conditions_codes' und 'med_codes' mittels Foreign Key Constraints verknüpft.  
-  
-  
-## Schema
+## Snowflake-Datenbankschema
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DWHscheme.png)
 
