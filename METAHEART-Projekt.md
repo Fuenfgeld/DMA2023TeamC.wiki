@@ -27,7 +27,7 @@ Die Analysen der Daten haben gezeigt, dass..... In Abbildung ?? ist aufgezeigt, 
 
 In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformationssystemen beruht, konnte gezeigt werden, dass .....
 
-## 2. Datenerhebung und -prozessierung
+## 2. Datenmanagement
 
 ### Datenlebenzyklus von Forschungsdaten
 
