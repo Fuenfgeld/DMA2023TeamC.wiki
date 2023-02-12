@@ -60,6 +60,7 @@ Somit entstehen die folgenden Tabellen:
 * [med_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'med_codes')  
 * [conditions_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions_codes')  
   
+Somit entsteht ein **Datawarehouse**. Mehr zu dessen Struktur auf dieser [Wiki-Seite](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-für-die-forschungsfrage-relevanten-daten)
   
 ### Pseudonymisierung der IDs der Patienten
 Selbst wenn der Name, die Adresse und Verknüpfung zur entsprechenden Krankenkasse eliminiert oder ausgeblendet werden, jede Person in der Studie kann eindeutig durch ihre Identifikationsnummer identifiziert werden. Es ist dann wichtig, dass diese IDs nicht in der Analyse gezeigt werden. Man kann sie jedoch nicht eliminieren, denn genau durch diese Identifikationsnummer sind die einzelnen Tabellen miteinander verknüpft. Es werden somit neue Identifikationsnummer vergeben in Form von zufälligen Strings.  
