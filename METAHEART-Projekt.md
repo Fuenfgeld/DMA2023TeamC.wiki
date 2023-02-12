@@ -42,12 +42,9 @@ In der letzten Decade gab es in Europa große Anstrenungen Forschungs- und Entwi
 Unsere Datensätze sind **"findable"** da wir eine umfangreiche Beschreibung der Daten durch Metadaten durchgeführt haben, so dass Suchbegriffe aus dem technischen, administrativen, operativen, strukutrellen oder auch processionellen Metadaten verfügbar sind und so eine sehr gute Beschreibung des MetaHeart-Projektes vorliegt. Im Weiteren sind die **"accessible"** durch die Einspeisung der Daten in öffentlich zugängliche Repositories, aus denen die Daten geladen und wieder verwendet werden können. Die vorhergegangen Annoymisierungsschritte sorgen für das Einhalten der Patientendatenschutzverordnung und somit dem gesicherten Schutz der Patientendaten insgesamt. Im Bereich der **"interoperability"** ist das Datenverarbeitungskonzept wie es für diese Studie genutzt wurde ebenfalls gegeben, da ausschliesslich Dokumentenformate verwendet werden, die allgemein lesbar sind und weder gesonderte Software noch Konvertierung notwendig machen. Diese Standardfielformate sind, wie im Datenmanagementplan beschrieben in Übereinstimmung mit gängigen Applikationen udn Schnittstellen, in Fällen von weiteren Formaten wurden die Daten umgewandelt (leicht lesbar als .csv, .xml,.pdf u.a.). 
 Die letzte Bedinung die eine **"reusablility"** fordert ist ebenfalls gegeben da die Daten in bereinigter Form und annotiert in öffentlich zugänglichen Repositories abgelegt werden, von wo aus sie durch Dritte für weitere Analysen als Datenfiles genutzt werden können. Die Rechte bleiben bei den Erzeugern und werden über verschiedene Modi der Datenweitergabe in creative commons https://creativecommons.org/ ![image](https://user-images.githubusercontent.com/122311423/217527542-d25dd38e-d6bb-4160-9868-385550618172.png) geregelt. Hierbei zeigen Simbole an ob eine Namensnennung erfolgen muss oder ob eine Weitergabe unter gleichen Bedinungen möglich ist. Die Bandbreite der definierten Bedinungen ist inzwischen weit und bedürfen der Beachtung. In unserem Fall handelt es sich nach Ablage um frei zugängliche Daten, die unter Namensnennung veröffentlicht und unter gleichen Bedinungen weitergegeben werden dürfen. Angezeigt wird dies über die Kombination der folgeneden Zeichen: 
 
-
 ![image](https://user-images.githubusercontent.com/122311423/218304143-1bee972f-6aa5-4bd1-bd40-d673d0f15fe9.png)
 
-
-
-![image](https://user-images.githubusercontent.com/122311423/217304014-e584f628-98a0-4dd5-888b-22e50f8e3a66.png)
+![image](https://user-images.githubusercontent.com/122311423/218304318-ca5b978f-c462-467c-b7c3-45a3386356f2.png)
 
 
 
