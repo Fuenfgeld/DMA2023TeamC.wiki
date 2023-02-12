@@ -1,5 +1,5 @@
 
-## 1. Wissenschaftlicher Ansatz
+## 1. Projektbeschreibung
 
 ### 1.1 Fragestellung
 
