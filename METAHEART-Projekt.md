@@ -43,8 +43,7 @@ Unsere Datensätze sind **"findable"** da wir eine umfangreiche Beschreibung der
 Die letzte Bedinung die eine **"reusablility"** fordert ist ebenfalls gegeben da die Daten in bereinigter Form und annotiert in öffentlich zugänglichen Repositories abgelegt werden, von wo aus sie durch Dritte für weitere Analysen als Datenfiles genutzt werden können. Die Rechte bleiben bei den Erzeugern und werden über verschiedene Modi der Datenweitergabe in creative commons https://creativecommons.org/ ![image](https://user-images.githubusercontent.com/122311423/217527542-d25dd38e-d6bb-4160-9868-385550618172.png) geregelt. Hierbei zeigen Simbole an ob eine Namensnennung erfolgen muss oder ob eine Weitergabe unter gleichen Bedinungen möglich ist. Die Bandbreite der definierten Bedinungen ist inzwischen weit und bedürfen der Beachtung. In unserem Fall handelt es sich nach Ablage um frei zugängliche Daten, die unter Namensnennung veröffentlicht und unter gleichen Bedinungen weitergegeben werden dürfen. Angezeigt wird dies über die Kombination der folgeneden Zeichen: 
 
 
-
-![image](https://user-images.githubusercontent.com/122311423/218304088-2aba5124-49e8-4a80-85ec-27af4877aba0.png)
+![image](https://user-images.githubusercontent.com/122311423/218304143-1bee972f-6aa5-4bd1-bd40-d673d0f15fe9.png)
 
 
 
