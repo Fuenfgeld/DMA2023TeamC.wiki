@@ -44,7 +44,7 @@ Die letzte Bedinung die eine **"reusablility"** fordert ist ebenfalls gegeben da
 
 
 
-![image](https://user-images.githubusercontent.com/122311423/217310997-b54e071e-7ca1-4e90-b687-ff2408f62d26.png)
+![image](https://user-images.githubusercontent.com/122311423/218304088-2aba5124-49e8-4a80-85ec-27af4877aba0.png)
 
 
 
