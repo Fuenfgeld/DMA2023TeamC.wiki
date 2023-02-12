@@ -46,7 +46,7 @@ Die letzte Bedinung die eine **"reusablility"** fordert ist ebenfalls gegeben da
 
 ![image](https://user-images.githubusercontent.com/122311423/218304318-ca5b978f-c462-467c-b7c3-45a3386356f2.png)
 
-
+Icon, das beispielhaft die in den FAIR-Prinzipien beschriebenen Vorgänge zur guten Praxis bei der Datenlagerung und -verarbeitung darstellen. 
 
 ### 2.1 Datenquelle und Qualität
 
