@@ -60,6 +60,4 @@ Die Quelldaten wurden im zentralen Rechenzentrum der Krankenhäuser für die For
 ### 2.2 Datenprozessierungsschema
 
 Die Datenverarbeitungsprozesse sind in der folgenden Graphik dargestellt. 
-
-![Datenverarbeitungsschama 001](https://user-images.githubusercontent.com/122311423/216962602-b9a23aee-f178-40a8-9d1d-5cc9f9daa7e5.png)
-
+<img width="1848" alt="image" src="https://user-images.githubusercontent.com/122311423/218303959-5bf1f6b8-495c-4921-8be0-cc7a95e666db.png">
