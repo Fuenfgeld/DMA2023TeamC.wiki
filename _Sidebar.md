@@ -20,7 +20,6 @@
 
 ### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
-[Projektplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektplan)
 1. [Quelldatendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
 2. [Metadata MetaHeart Projekt](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#metadata-study-metaheart)
 3. [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenbankerstellung)
