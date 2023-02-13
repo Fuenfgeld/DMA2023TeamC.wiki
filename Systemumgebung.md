@@ -12,13 +12,23 @@ Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https:/
 
 |Package|Version|
 |---|---|
+|csv||
+|sqlite3||
+|pandas||
 
 * ETL Skript ([ETL.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb))
 
 |Package|Version|
 |---|---|
+|sqlite3||
 
 * Analyse Skript ([EDA.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/EDA.ipynb))
 
 |Package|Version|
 |---|---|
+|pandas||
+|sqlite3||
+|seaborn||
+|matplotlib||
+|numpy||
+|pandas_profiling||
