@@ -8,6 +8,17 @@ Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https:/
 
 # Python Packages
 
+* Datenbank Skript ()
+
 |Package|Version|
 |---|---|
 
+* ETL Skript ()
+
+|Package|Version|
+|---|---|
+
+* Analyse Skript ()
+
+|Package|Version|
+|---|---|
