@@ -8,17 +8,17 @@ Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https:/
 
 # Python Packages
 
-* Datenbank Skript ()
+* Datenbank Skript ([creating_db.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb))
 
 |Package|Version|
 |---|---|
 
-* ETL Skript ()
+* ETL Skript ([ETL.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb))
 
 |Package|Version|
 |---|---|
 
-* Analyse Skript ()
+* Analyse Skript ([EDA.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/EDA.ipynb))
 
 |Package|Version|
 |---|---|
