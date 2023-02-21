@@ -5,9 +5,12 @@ Unsere Quelldaten sind in ihrer ursprünglichen Form als .csv-Files öffentlich 
 # Entwicklungsumgebung
 
 Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https://www.python.org) in [Google Colaboratory](https://colab.research.google.com) erstellt und als Google Colab Notebooks (.ipynb) gespeichert. Die Nutzung von Google Colaboratory ist nach Anmeldung im Google Account kostenlos und frei nutzbar. Die Daten können dabei im Google Drive gespeichert werden.  
-Somit gibt es keine Hardwarevoraussetzungen, denn alle Operationen werden auf der remote Google Plattform durchgeführt.
+Somit gibt es **keine Hardwarevoraussetzungen**, denn alle Operationen werden auf der remote Google Plattform durchgeführt.
   
-# Python version
+## Google Colab Version
+Google Colabs aktuellste Veröffentlichung bei Entwicklung des Projektes war [2023/2/3](https://colab.research.google.com/notebooks/relnotes.ipynb#scrollTo=BuV3igVbf8-a)
+
+## Python version
 Die Version des Python Interpreters, der im Projekt benutzt wird ist 3.8.10 
 
 # Python Packages
