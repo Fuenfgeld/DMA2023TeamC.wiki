@@ -88,7 +88,7 @@ Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Reche
 Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
 <Date>_<Projektname>_<Datensatzname>_<ID_Version>_<ID-Researcher>
 
-Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+Die Daten werden mit den Formaten xy generiert, xy aufbewahrt(? was ist hier gemeint?) und xy verfügbar gemacht.
 
 _hier drüber fehlt noch was, oder?_Ja, kommt sobald die Daten abgelegt sind-
 
@@ -107,7 +107,7 @@ Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließli
 
 ### 3.3 [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#datenerhebung--datenquellen) und [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#metadata-study-metaheart) erstellen
 
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für alle verwendeten Datensätze, die Parameter bei der Datenextraktion und Datentransformationen sowie der Ergebnisse werden zusammengestellt. Die Gesamtheit aller Dokumente ist die vollständige Dokumentation des Projekts MetaHeart. 
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für alle verwendeten Datensätze, die Parameter bei der Datenextraktion und Datentransformationen sowie der Ergebnisse werden zusammengestellt. Die Gesamtheit aller Dokumente ist die vollständige Dokumentation des Projekts MetaHeart. Fachübergreifende Metadaten beinhalten mindestens die als [Dublin Core](https://de.wikipedia.org/wiki/Dublin_Core) bezeichnet werden, zudem sind [fachspezfische Metadaten](https://www.ghga.de/news/detail/release-of-version-070-of-the-ghga-metadata-model) in Anlehung an die Ansätze im [GHGA](https://www.ghga.de/) zur Verwendung in biomedizinischen Forschungsansätzen eingeschlossen.
 Die Auflistung der Metadaten spiegelt die Struktur wieder und erlaubt das Projekt als Ganzes nachzuvollziehen und Informationen zu erhalten die ebenfalls die Reproduzierbarkeit der Analyse ermöglicht. Des Weiteren sind Daten über die Zusammenarbeit und die Mitwirkung der einzelnen Projektmitarbeiter und ermöglicht die direkte Ansprache bei Fragen oder Kommentaren auch von Aussenstehenden.
 
 Die Dokumentation der Parameter und Informationen in den Metadaten beinhaltet eine 
