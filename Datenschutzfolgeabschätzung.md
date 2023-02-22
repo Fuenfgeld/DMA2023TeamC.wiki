@@ -150,40 +150,24 @@ Zugangsregeln und Zugangsrestriktionen verhindern, dass unbeteiligte Person Zuga
 ### 3.1 Datenarten die im Projekt bearbeitet werden
 
 Patientenstammdaten
-	-Name
-	-Vorname
-	-Alter
-	-Wohnort
-	-Strasse 
-	-Hausnummer
-	-Sozialversicherungsnummer
-	-Krankenversicherungsnummer (falls vorhanden)
-	-Ethnische Zugehörigkeit
-	-Geschlecht
-	-Reglionszugrhörigkeit
-	……
+
+	![image](https://user-images.githubusercontent.com/122311423/220678782-baa704a7-509f-43c3-ba3a-7360379dc87f.png)
+
 Patientenidentifikationsdaten
+
 	-Patienten-ID (nach Vorgaben der Regulären in der KH in den USA, standardisiert)
 
 Medizinische Daten
 
-	-Grund der Vorstellung in der Klink
-	-Diagnose (internatilonales coding system)
-	-Medikation (Wirkstoffnennung und Produktname, evt. Seriennummer Medical device)
-	-Begleitkrankheiten bzw. weitere Erkrankungen (Coding wie oben angegeben)
-	-……
+![image](https://user-images.githubusercontent.com/122311423/220678469-4ffe48a6-f6e9-4a2b-9831-53d516dd7a6d.png)
 
-Personaldaten+
-	-Behandelndes Personal (Name, Vorname, Ausbildungstand, Beschäftigt als::)
-	-Angestellten ID (ID des Arbeitgebers im Personalmanagement)
-	-Dienstliche Kontaktdaten
-	-Eventuell biometrische Daten zur Zugangsberechtigung
+Daten behandelndes Personal
+	
+![image](https://user-images.githubusercontent.com/122311423/220679013-cc5ff19f-7197-41a3-b26e-95966b393b7b.png)
 
 Zugangsmonitoring
 
-	-User-ID´s der Datennutzer
-I	-P-Adresse
- 	-Recording Zugriffe (Zeittempel, Erfasste ID, An- und Abmelden aus dem System
+![image](https://user-images.githubusercontent.com/122311423/220679329-936ad7e2-373b-410c-b291-c0285241aa98.png)
 
 ### 3.2 Ort der Datenerhebung
 
