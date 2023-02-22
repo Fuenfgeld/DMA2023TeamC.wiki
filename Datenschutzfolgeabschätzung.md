@@ -74,38 +74,21 @@ Die Betreuung der datenschutzrechtlichen Vorgänge zum Projekt werden von geeign
 
 ### 1.1 Namen der Verantwortlichen Stelle
 
-Rechenzentrum der Universität Heidelberg
-Sebastian-Meier-Weg 3
-69125 Heidelberg
-Tel.: 06221- 47236439
+![image](https://user-images.githubusercontent.com/122311423/220675795-18208259-5055-40ab-892c-bd4fbb184d6f.png)
 
 ### 1.2 Persönliche Nennung der verantwortlichen Personen
 
 1.2.1. Dekanat
 
-Dekan der Medizinischen Fakultät
-Prof. Dr. med. Hans Wurst
-Schlossplatz 29
-69120 Heidelberg
-Tel: 06221- 497734 00
+![image](https://user-images.githubusercontent.com/122311423/220676019-8f5c138b-f6c0-4c59-a1f9-fe0281e06315.png)
 
 1.2.2 Leitung Datenverarbeitung
 
-Dr. rer. nat. Carsten Walther
-Rechenzentrum der Universität Heidelberg
-Sebastian-Meier-Weg 3
-69125 Heidelberg
-Tel.: 06221- 472368859
-
+![image](https://user-images.githubusercontent.com/122311423/220676273-dd6e4135-68e9-4b7d-baf2-e850b7cfc702.png)
 
 1.2.3 Datenschutzbeauftragte/r
 
-Lisa Trommel
-Rechenzentrum der Universität Heidelberg
-Sebastian-Meier-Weg 3
-69125 Heidelberg
-Tel.: 06221- 472364483
-
+![image](https://user-images.githubusercontent.com/122311423/220676457-a57f5148-54f7-471f-8836-2af9f58dfd44.png)
 
 ## 2. Datenverarbeitungsverfahren
 
