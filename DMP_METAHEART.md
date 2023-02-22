@@ -110,11 +110,15 @@ Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließli
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für alle verwendeten Datensätze, die Parameter bei der Datenextraktion und Datentransformationen sowie der Ergebnisse werden zusammengestellt. Die Gesamtheit aller Dokumente ist die vollständige Dokumentation des Projekts MetaHeart. 
 Die Auflistung der Metadaten spiegelt die Struktur wieder und erlaubt das Projekt als Ganzes nachzuvollziehen und Informationen zu erhalten die ebenfalls die Reproduzierbarkeit der Analyse ermöglicht. Des Weiteren sind Daten über die Zusammenarbeit und die Mitwirkung der einzelnen Projektmitarbeiter und ermöglicht die direkte Ansprache bei Fragen oder Kommentaren auch von Aussenstehenden.
 
-**Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:**
-**Auflistung aller generierten relevanten (Roh-) Datensätze **
-**Auflistung aller relevanten Methoden, Programme, log-files**
-**Auflistung der Ergebnisdateien**
-Metadaten werden in einem XML Schema zur Verfügung gestellt [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml).
+Die Dokumentation der Parameter und Informationen in den Metadaten beinhaltet eine 
+* Beschreibung des Projekts in Form einer Faktensammlung (Namen, Daten und auch die Definitionen der für Bezeichungen und Standards)
+* eine Liste der verarbeitenden Daten und deren Metadaten
+* Auflistung der Methoden, Software, Versionen und weitere Informationen 
+* Zusammenstellung der Informationen zur Analyse 
+* Aufstellung der Ergebnisse und der dazugehörigen Daten zu deren Generierung und Dokumentation
+
+
+Die beschriebenen Metadaten werden ebenfalls in einem XML Schema zur Verfügung gestellt [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml).
 
 Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe langzeitspeicherung unter 3.4) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hier verwendeten Daten beziehen. 
 
