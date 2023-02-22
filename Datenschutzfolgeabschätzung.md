@@ -2,9 +2,9 @@
 
 ### Inhaltsverzeichnis
 
-### 1.Informationen zur verantwortlichen Organisation
+## 1.Informationen zur verantwortlichen Organisation
 
-### 1.1 Namen der verantwortlichen Organisation
+# ### 1.1 Namen der verantwortlichen Organisation
 1.2 Persönliche Nennung der Verantwortlichen Personen
 1.2.1 Dekanat
 1.2.2 Leitung Datenverarbeitung 
