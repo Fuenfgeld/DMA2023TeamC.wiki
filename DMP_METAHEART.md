@@ -61,7 +61,7 @@ Die erhobenen Daten umfassen solche Informationen, die die Diagnose und die Beha
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort zentral abgerufen werden.
 Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist Teil der Projektdaten. **????????????**
 
-B. Verarbeitungsschritte der Rohdaten und Datenanalyse _Nach Fertigstzellung der Datanschema und der Analyse_
+B. Verarbeitungsschritte der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen) und Datenanalyse _Nach Fertigstzellung der Datanschema und der Analyse_
 
 Die Daten liegen alle in elektronischer Form vor und werden vom krankenhauseigenen Informationssystem nach Vorlage des Projektplans, der Einwilligungserklärungen und Anonymisierung zugänglich gemacht. Der Zugriff ist reguliert und auf die Forschenden in der Studie beschränkt. Nach Erstellung der vollständigen Dokumentation werden die Daten im etablierten Standardverfahren anonymisiert und als Forschungsdatensatz außerhalb des Krankenhausinformationssystems abgelegt. 
 Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werden. Dieser Vorgang beschränkt sich im Falle dieses Datensatzes auf die Identifizierung von duplizierten Einträgen. 
