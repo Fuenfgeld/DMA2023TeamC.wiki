@@ -48,12 +48,12 @@ Die letzte Bedinung die eine **"reusablility"** fordert ist ebenfalls gegeben da
 
 Icon, das beispielhaft die in den FAIR-Prinzipien beschriebenen Vorgänge zur guten Praxis bei der Datenlagerung und -verarbeitung darstellen. 
 
-### 2.1 Datenquelle und Qualität
+### Datenquelle und Qualität
 
 Die im beschriebenen Projekt verwendeten Daten entstammen Datenmanagementsystem verschiedener Krankenhäuser im Raum Massachusets (USA). Die Daten wurde im Rahmen von Untersuchungen durch behandelndes Personal aufgenommen und dokumentiert. Die Datendokumentation erfolgte nach Prozessen, die für Krankenhäuser vorgeschrieben sind, die in SOP (Standard Operation Precedures) beschriebenen Vorgänge sind bindend für alle Angestellten, die Patientendaten aufnehmen und dokumentieren. Daher sind alle Daten in standardiesierter Form erfasst und vollständig. Die Qualität der Daten ist somit sehr hoch und bedarf keiner weiteren Bereinigung oder Überprüfung. Die Daten wurden von den Patienten zur Verfügung gestellt und diese haben in einer schriftlichen Einwilligungserklärung zugestimmt, dass die Daten in anonymisierter From für die Studie verwendet werden dürfen.
 Die Quelldaten wurden im zentralen Rechenzentrum der Krankenhäuser für die Forschenden der Studie freigegeben, der Zugang zu den Daten und deren Verwendung ist entsprechend der Einwilligungserklärung in nicht anoymisierter Form lediglich für dieser Studie erlaubt. Weitere Verwendung und Speicherung beziehen sich auf prozessierte Daten, die keine Identifikation der Probanden ermöglicht.
 
-### 2.2 Datenprozessierungsschema
+### Datenprozessierungsschema
 
 Die Datenverarbeitungsprozesse sind in der folgenden Graphik dargestellt. 
 <img width="1848" alt="image" src="https://user-images.githubusercontent.com/122311423/218303959-5bf1f6b8-495c-4921-8be0-cc7a95e666db.png">
