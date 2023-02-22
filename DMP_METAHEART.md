@@ -134,6 +134,7 @@ A. Bedinungen der Zugänglichkeit der Daten durch Dritte
 
 Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum ist der Umgang mit Patientendaten aus Datenschutzgründen reglementiert und erst nach Pseudononymisierung werden Zugriffsrechte auch Außenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in pseudononymisierter Form in einem öffentlichen Repositorium gelagert und können von dort ohne weitere Restriktionen weiter genutzt werden.
 Wie bereits in [Abschnitt 3.1](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten) erwähnt werden die Daten über eine [Creative Commons Lizenz CC BY](https://creativecommons.org/) zugänglich gemacht und lassen sich somit auch zuordnen.
+Zur Vorbereitung einer Langzeitarchivierung und regelmässiger Vervollständigung der Folgeforschung werden Identifizierungscodes für die zum Projekt gehörigen Dokumente erstellt. Diese sogenannten [doi](https://de.wikipedia.org/wiki/Digital_Object_Identifier) durch die europäische Organisation [mEDRA](https://www.medra.org/en/index.htm) nach [ISO 26324](https://www.iso.org/standard/81599.html) erstellt und sind dann Teil der Dokumentation.
 
 B. Langzeitarchivierung
 
