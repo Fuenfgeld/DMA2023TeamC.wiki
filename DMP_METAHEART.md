@@ -107,8 +107,9 @@ Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließli
 
 ### 3.3 Datendokumentation und Metadaten erstellen
 
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse **wird angefertigt und gespeichert in… in Zusammenarbeit mit …**
-**Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy**
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für alle verwendeten Datensätze, die Parameter bei der Datenextraktion und Datentransformationen sowie der Ergebnisse werden zusammengestellt. Die Gesamtheit aller Dokumente ist die vollständige Dokumentation des Projekts MetaHeart. 
+Die Auflistung der Metadaten spiegelt die Struktur wieder und erlaubt das Projekt als Ganzes nachzuvollziehen und Informationen zu erhalten die ebenfalls die Reproduzierbarkeit der Analyse ermöglicht. Des Weiteren sind Daten über die Zusammenarbeit und die Mitwirkung der einzelnen Projektmitarbeiter und ermöglicht die direkte Ansprache bei Fragen oder Kommentaren auch von Aussenstehenden.
+
 **Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:**
 **Auflistung aller generierten relevanten (Roh-) Datensätze **
 **Auflistung aller relevanten Methoden, Programme, log-files**
