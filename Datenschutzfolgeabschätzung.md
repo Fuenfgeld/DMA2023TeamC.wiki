@@ -151,11 +151,11 @@ Zugangsregeln und Zugangsrestriktionen verhindern, dass unbeteiligte Person Zuga
 
 Patientenstammdaten
 
-	![image](https://user-images.githubusercontent.com/122311423/220678782-baa704a7-509f-43c3-ba3a-7360379dc87f.png)
+![image](https://user-images.githubusercontent.com/122311423/220678782-baa704a7-509f-43c3-ba3a-7360379dc87f.png)
 
 Patientenidentifikationsdaten
 
-	-Patienten-ID (nach Vorgaben der Regulären in der KH in den USA, standardisiert)
+-Patienten-ID (nach Vorgaben der Regulären in der KH in den USA, standardisiert)
 
 Medizinische Daten
 
