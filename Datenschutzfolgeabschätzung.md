@@ -58,7 +58,7 @@
 * **7.4 Gewährleistung der Sicherheit der Daten**
 
 ### 8. Abschliessende Betrachtung
-* ** 8.1 Einschätzung der Datensicherheit**
+* **8.1 Einschätzung der Datensicherheit**
 * **8.2 Angaben zur periodischen Reevaluierung**
 
 ### 9. Ergebnis Datenschutzfolge
