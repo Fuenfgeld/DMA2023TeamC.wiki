@@ -4,62 +4,62 @@
 
 ## 1.Informationen zur verantwortlichen Organisation
 ### 1.1 Namen der verantwortlichen Organisation
-* 1.2 Persönliche Nennung der Verantwortlichen Personen
+* **1.2 Persönliche Nennung der Verantwortlichen Personen**
 * 1.2.1 Dekanat
 * 1.2.2 Leitung Datenverarbeitung 
 * 1.2.3 Datenschutzbeauftragter
 
 ### 2.  Datenverarbeitungsverfahren
-2.1 Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung
-2.2 Einhaltung der datenschutzrechtlichen Bestimmungen
-2.2.1 Rechtmässigkeit, Transparenz, Verarbeitung nach Treu und Glauben
-2.2.2 Zweckbindung
-2.2.3 Datenminimierung
-2.2.4 Richtigkeit
-2.2.5 Speicherbegrenzung
-2.2.6 Vertraulichkeit
-2.2.7 Zusammenfassung
+* **2.1 Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung**
+* 2.2 Einhaltung der datenschutzrechtlichen Bestimmungen
+* 2.2.1 Rechtmässigkeit, Transparenz, Verarbeitung nach Treu und Glauben
+* 2.2.2 Zweckbindung
+* 2.2.3 Datenminimierung
+* 2.2.4 Richtigkeit
+* 2.2.5 Speicherbegrenzung
+* 2.2.6 Vertraulichkeit
+* 2.2.7 Zusammenfassung
 
 ### 3. Daten
-3.1 Datenarten die im Projekt bearbeitet werden
-3.2 Ort der Datenerhebung
-3.3 Darstellung der potentielle Risiken
+* **3.1 Datenarten die im Projekt bearbeitet werden**
+* **3.2 Ort der Datenerhebung**
+* **3.3 Darstellung der potentielle Risiken**
 
 ### 4. Mittel der Datenverarbeitung
-4.1 Begründung zur Notwendigkeit der Datenverarbeitung
-4.2 Verhältnismässigkeit der Datenverarbeitung
-4.3 Erlaubnisbestände in der DS-GVO
-4.3.1 Beschäftigungsdaten
-4.3.2 Patientendaten
-4.4 Datenspeicherdauer
-4.5 Risiko der Datenverarbeitung
+* **4.1 Begründung zur Notwendigkeit der Datenverarbeitung**
+* **4.2 Verhältnismässigkeit der Datenverarbeitung
+* **4.3 Erlaubnisbestände in der DS-GVO**
+* 4.3.1 Beschäftigungsdaten
+* 4.3.2 Patientendaten
+* **4.4 Datenspeicherdauer**
+* **4.5 Risiko der Datenverarbeitung**
 
 ### 5. Weitergabe von Daten
-5.1 Datensharing
-5.2 Datenkommunikation mit anderen Systemen
-5.3 Datenübermittlung an Drittstaaten
-5.4 Darstellung der potentielle Risiken
+* **5.1 Datensharing**
+* **5.2 Datenkommunikation mit anderen Systemen**
+* **5.3 Datenübermittlung an Drittstaaten**
+* **5.4 Darstellung der potentielle Risiken**
 
 ### 6. Wahrung der Rechte der Betroffenen
-6.1 Transparenzerfordernisse
-6.2 Informationen der Betroffenen
-6.3 Auskunftsrecht
-6.4 Widerspruchsrecht 
-6.5 Recht auf Vervollständigung und Berichtigung
-6.6 Recht auf Löschen
-6.7 Recht auf Sperrung der Daten
-6.8 Recht auf Datenübertragbarkeit
-6.9 Zusammenfassung
+* **6.1 Transparenzerfordernisse**
+* **6.2 Informationen der Betroffenen**
+* **6.3 Auskunftsrecht**
+* **6.4 Widerspruchsrecht** 
+* **6.5 Recht auf Vervollständigung und Berichtigung**
+* **6.6 Recht auf Löschen**
+* **6.7 Recht auf Sperrung der Daten**
+* **6.8 Recht auf Datenübertragbarkeit**
+* **6.9 Zusammenfassung**
 
-7. Risikoanalyse und Maßnahmen zur Eindämmung oder Vermeidung
-7.1 Risikostufen
-7.2 Festlegung Schutzbedarf
-7.3 Risikominimierung
-7.4 Gewährleistung der Sicherheit der Daten
+## 7. Risikoanalyse und Maßnahmen zur Eindämmung oder Vermeidung
+* **7.1 Risikostufen**
+* **7.2 Festlegung Schutzbedarf**
+* **7.3 Risikominimierung**
+* **7.4 Gewährleistung der Sicherheit der Daten**
 
 ### 8. Abschliessende Betrachtung
-8.1 Einschätzung der Datensicherheit 
-8.2 Angaben zur periodischen Reevaluierung
+* **8.1 Einschätzung der Datensicherheit **
+* **8.2 Angaben zur periodischen Reevaluierung**
 
 ### 9. Ergebnis Datenschutzfolge
 
