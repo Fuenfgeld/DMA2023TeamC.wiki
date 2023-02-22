@@ -155,11 +155,11 @@ Patientenstammdaten
 
 Patientenidentifikationsdaten
 
--Patienten-ID (nach Vorgaben der Regulären in der KH in den USA, standardisiert)
+![image](https://user-images.githubusercontent.com/122311423/220681419-ea36e289-f9e6-4705-aaa5-74c16c38824d.png)
 
 Medizinische Daten
 
-![image](https://user-images.githubusercontent.com/122311423/220678469-4ffe48a6-f6e9-4a2b-9831-53d516dd7a6d.png)
+![image](https://user-images.githubusercontent.com/122311423/220681667-daf61455-e88a-46a2-9ac4-2181d34eccca.png)
 
 Daten behandelndes Personal
 	
