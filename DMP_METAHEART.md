@@ -41,7 +41,7 @@ Rolle | Name / Kontaktdaten | Kommentar
 Forscher, | Dr. Alexandra Cieslak Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
 Datenmanager | Dr. Hanna Edler, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Edler, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
-Externe Partner | Keine |  
+Externe Partner | Klinkkonsortium East coast US |  
 
 ## 3. Datenmanagement
 
@@ -83,10 +83,11 @@ Eine sehr hohe Datenqualität wird als gesichert angesehen, da die Erhebung der 
 
 A. Datenorganisation inklusive Versionierung
 
-Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in hierarchischer Form als
-.................Die Ordnerstruktur ist hierarchisch klar organisiert.
+Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in Tabellen als SQL-Datenbank angelegt. Die vorliegenen Quelldaten wurden reduziert, so dass lediglich die Daten bzw. Tabellen angelegt werden, die auch in der Analyse verwendet werden. 
+Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Rechenzentrums der Universität HD gespeichert und sind für die Projektdauer den Projektmitarbeitern zur Verfügung, die über Access Kontrolle mit persönlicher Kennung als Hochschulmitarbeiter als auch in einer zweiten Kennung einer zugewiesenen PassID und Password Zugang zu den Originaldaten ermöglicht. Damit ist Zugang auch mit der Universitätszugehörigkeit verbunden und erlaubt nach dem Ausscheiden aus der Institution oder dem Projekt kein Datenzugriff erfolgen kann. 
+
 Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version
+<Date>_<Projektname>_<Datensatzname>_<ID_Version>_<ID-Researcher>
 
 Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
 
@@ -94,25 +95,26 @@ _hier drüber fehlt noch was, oder?_Ja, kommt sobald die Daten abgelegt sind-
 
 B. Datenerhaltung 
 
-Die Daten werden durch den institutionellen Speicherservice verwaltet, die Übergabe an das interne Datenverwaltungssystem im Informationssystem der studienleitenden Institution Universität Heidelberg (HD-Box) erfolgt jeweils nach Abschluss eines Vorgangs. Hierbei werden Metadaten, Quelldateien und auch neue Analysedaten regelmäßig synchronisiert. Mit Hilfe der Versionskontrolle entsteht ein Log-Protokoll und den dazugehörigen Datensätzen und Kopien, damit ist eine Versionenkontrolle implementiert, die die Sicherung der Daten und Nachverfolgung der Datenmanipulation ermöglicht.  _--> das ergibt keinen Sinn ... fehlt hier was?_>> Sowas?<<<
-Nächtliche Backups auf Servern der Universität dienen der Datensicherung und erfolgen nach Mindeststandards mit wenigstens 2 Kopien der Backups je Zeitperiode, um Datenverlust zu vermeiden. Ergebnisse und sensible Daten werden gesondert verschlüsselt auf Servern des DIZ gespeichert und können nur von den Projektmitarbeitern abgerufen werden. 
+Die Daten werden durch den institutionellen Speicherservice verwaltet, die Übergabe an das interne Datenverwaltungssystem im Informationssystem der studienleitenden Institution Universität Heidelberg (HD-Box) erfolgt jeweils nach Abschluss eines Vorgangs. Hierbei werden Metadaten, Quelldateien und auch neue Analysedaten regelmäßig wöchentlich synchronisiert. Nächtliche Backups auf Servern der Universität dienen der Datensicherung und erfolgen nach Mindeststandards mit wenigstens 2 Kopien der Backups je Zeitperiode, um Datenverlust zu vermeiden. Datensätze die nach der Datenschutzverordnung sensible Daten enthalten werden gesondert hinisichltich des Zugangs mit Access codes geschützt nach Speicherung durch das DIZ und können nur von den Projektmitarbeitern abgerufen werden (siehe auch Zugriffssicherheit). 
+Mit Hilfe der Versionskontrolle durch timestamped Log-Protokolle werden dazugehörige Datensätze und verarbeitete Daten sowie Metadaten dokumentiert und gespeichert. 
 
 C. Zugriffssicherheit
 
-Die Zugriffsrechte auf die Rohdaten sowie auf die Ergebnisse sind klar definiert und durch Sperren bzw. Zugangscodes implementiert. Wobei hier die anonymisierten Daten generell von Zugriff geschützt sind, aber lediglich einer einfachen Zugangsberechtigung bedürfen, wie sie alle Mitarbeiter der Projekts besitzen, um auf sie zu zugreifen. 
-Analytische Daten und und projektbezogene Metadaten werden, wie oben beschrieben, in enkrypteter Form und auf speziellen Servern des DIZ gespeichert. Zugriff auf diese Daten ist streng geregelt und eine schriftliche Authorisierung durch den/die Projektleiter/in ist notwendig, um einen Zugang zu diesen Daten zu bekommen. Logging-verfahren bzw. Versionskontrolle erlauben zudem jegliche Transaktion der Daten zu delektieren und deren Ursache zu identifizieren. _heißt das wirklich Logging?_
+Die Zugriffsrechte auf die Rohdaten sowie auf die Ergebnisse sind klar definiert und durch Zugangscodes implementiert. Wobei hier die Pseudononymisierten Daten durch eine einfache Zugangsberechtigung der Mitarbeiter der Projekts bedürfen und allgemein für alle zugänglich sind, da es sich nicht um sensible Daten handelt. Der allgemeine durch die Universität gewährte Zugang zu den Daten des Rechenzentrums wird durch die Zugangsdaten der einzelnen Personen geregelt und dokumentiert. 
+Rohdaten und projektbezogene Metadaten werden, wie oben beschrieben, in enkrypteter Form und auf speziellen Servern des DIZ gespeichert, auf die nur Projektleiter und wissenschaftlicher Projektmitarbeiter Zugriff durch einen zweiten Zugangscode geschützt. Die Daten sind im Sinne der DSGVO sensible weil sie personenbezogene Daten, Gesundheitsdaten und Angaben zu Enthie der Patienten enthalten. Im Vorfeld wird vor der Analyse daher eine Pseudonomysierung durchgeführt, und deren code auf dem Server mit den Rohdaten gespeichert. Zugang zum Verschlüsselunmgscode und der Rohdaten unterliegen somit besonderem Schutz und erschwertem Zugriff. Eine zeitperiodische Abschaltung der Verbindung zum zentralen Server nach 5 min. bei geringer oder keiner Aktivität verhindert den unauthorisierten Zugriff durch Dritte auch bei fehlerhafter Bedienung bzw. fahrlässigem Verhalten.
+In einem Logging-verfahren bzw. Versionskontrolle werden jegliche Transaktion der Daten dokumentiert und deren Ursache kann in der Regel identifiziert werden als auch die Person die den Datenzugriff angefordert hat.
 Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT-Abteilung angelegt und umgesetzt worden. 
-Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließlich Passwortschutz und Firewall. Separierte Lagerung von anonymisierten Patientendaten werden von der Klinik vorausgesetzt und sind daher bereits bei der Planung der Studie eingeflossen. 
+Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließlich Passwortschutz, Firewall und Zeitintervallverbindungsabschaltung. Lagerung von Pseudononymisierungcodes der Patientendaten werden von der Klinik auf Servern des Rechenzentrums ermöglicht und sind daher bereits in die Planung der Studie unter Berücksichtigung der Regularieren zum Datenschutz eingeflossen. 
 
 ### 3.3 Datendokumentation und Metadaten erstellen
 
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
-Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-Auflistung aller generierten relevanten (Roh-) Datensätze 
-Auflistung aller relevanten Methoden, Programme, log-files
-Auflistung der Ergebnisdateien
-Metadaten werden in einem XML Schema zur Verfügung gestellt.
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse **wird angefertigt und gespeichert in… in Zusammenarbeit mit …**
+**Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy**
+**Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:**
+**Auflistung aller generierten relevanten (Roh-) Datensätze **
+**Auflistung aller relevanten Methoden, Programme, log-files**
+**Auflistung der Ergebnisdateien**
+Metadaten werden in einem XML Schema zur Verfügung gestellt [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml).
 
 Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe langzeitspeicherung unter 3.4) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hier verwendeten Daten beziehen. 
 
@@ -122,17 +124,17 @@ Neben der Bereitstellung als PDF werden die Metadaten in XML Format bereitgestel
 
 [Metadata_MetaHeart_Study_2023_V1_tab](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#tabelle-metadata)
 
-
-
 3.4 Data Sharing
 
-Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum ist der Umgang mit Patientendaten aus Datenschutzgründen stark reglementiert und erst nach Anonymisierung werden Zugriffsrechte auch Außenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in anonymisierter Form in einem öffentlichen Repositorium gelagert und können von dort ohne weitere Restriktionen frei heruntergeladen werden.
-Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen. _hier zum Abschnitt verlinken_
+A. Bedinungen der Zugänglichkeit der Daten durch Dritte
+
+Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum ist der Umgang mit Patientendaten aus Datenschutzgründen reglementiert und erst nach Pseudononymisierung werden Zugriffsrechte auch Außenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in pseudononymisierter Form in einem öffentlichen Repositorium gelagert und können von dort ohne weitere Restriktionen weiter genutzt werden.
+Wie bereits in Abschnitt 3.1. erwähnt werden die Daten über eine Creative Commons Lizenz CC BY zugänglich gemacht und lassen sich somit auch zuordnen.** _hier zum Abschnitt verlinken_**** Welcher Abschnitt?**
 
 B. Langzeitarchivierung
 
-In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisationen, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfache Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in anonymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen werden. Die Universität unterhält gegenwärtig das HD-Datenmanagementsystem_2023, allerdings ist festgelegt das die Datenbestände migrieren, wenn neue Speicher im Laufe der Mindestaufbewahrungszeit genutzt werden. 
-Aufgrund der relativ geringen Datenmengen, die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, dass im Projekt entsteht, nicht größer als 200 GB ist. Die interne XXXX der Daten bleibt auch nach Beendigung des Projektes bestehen und die Struktur der Daten wird beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. _auch hier Link zu 3.3_
+In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisationen, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfache Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in pseudononymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen werden. Der Erhalt der Lesbarkeit und Nutzbarkeit über den gesamten Lagerzeitraum von 10Jahren wird von der Universität übernommen, die sich in diesem Falle auch als Besitzer der Daten sieht. Die Universität unterhält gegenwärtig das HD-DMS_2023, allerdings ist festgelegt, dass die Datenbestände migrieren, wenn neue Speichermedien oder -formate im Laufe der Mindestaufbewahrungszeit genutzt werden. 
+Aufgrund der relativ geringen Datenmengen, die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, das im Projekt entsteht, nicht größer als 200 GB ist. Die interne Struktur der Daten und deren Ablage bleibt auch nach Beendigung des Projektes beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. Veröffentlichungen und frei zugängliche Datensätze sind auch Teil der Langzeitarchivierung und geänderte Metadaten, Veröffentlichungen und daraus resultierenden veränderte Datensätze werden regelmässig abgefragt und zu den bestehenden Daten hinzugefügt.  **_auch hier Link zu 3.3_**
 
 
 
