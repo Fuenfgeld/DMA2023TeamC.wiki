@@ -45,7 +45,7 @@ Externe Partner | Klinkkonsortium East coast US |  
 
 ## 3. Datenmanagement
 
-### 3.1  Datenerhebung (Daten generieren und bearbeiten)
+### 3.1  Datenerhebung 
 
 A. Beschreibung der zu erhebenden Forschungsdaten 
 
