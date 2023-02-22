@@ -151,7 +151,7 @@ Zugangsregeln und Zugangsrestriktionen verhindern, dass unbeteiligte Person Zuga
 
 Patientenstammdaten
 
-![image](https://user-images.githubusercontent.com/122311423/220678782-baa704a7-509f-43c3-ba3a-7360379dc87f.png)
+![image](https://user-images.githubusercontent.com/122311423/220681139-5b60a47c-e090-4fff-bddb-a521ebd062ee.png)
 
 Patientenidentifikationsdaten
 
