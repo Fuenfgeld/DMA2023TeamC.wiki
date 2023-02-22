@@ -366,3 +366,4 @@ Im Abstand von zwei Jahren werden die Sicherheitsmaßnahmen zum Schutze des Date
 
 Die Daten sind schützenswert. Da personenbezogene Daten in den Datensätzen enthalten sind und Angaben zur Ethnie der Probanden Teil des Datensatzes ist. 
 Die genannten Maßnahmen sind ausreichend, um die Daten zufriedenstellend zu schützen, die Veröffentlichung der Pseudonymisierten Daten ist problemlos und zulässig. Eine Gefahr für die Patienten, die der Datenspende zustimmt haben, ist minimal und das absolute Risiko ist sehr gern. 
+***
