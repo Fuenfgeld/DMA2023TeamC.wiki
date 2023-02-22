@@ -143,6 +143,8 @@ Zugangsregeln und Zugangsrestriktionen verhindern, dass unbeteiligte Person Zuga
 
 2.2.7 Zusammenfassung
 
+![image](https://user-images.githubusercontent.com/122311423/220677280-ad9f2496-cf54-43a1-8b5e-faeac70efcfe.png)
+
 ## 3. Daten
 
 ### 3.1 Datenarten die im Projekt bearbeitet werden
@@ -272,6 +274,8 @@ Die Risiken die in diesem Bereich entstehen sind minimal, da der Datentransfer a
 Die Rechte der Betroffenen werden zu jedem Zeitpunkt gewahrt, und durch die schriftliche Zustimmung ist diesen bekannt, dass die Daten zu Studienzwecken genutzt werden. Die Wahrung der Rechte ist damit bereits im Vorfeld abgesichert.
 
 ### 6.1 Transparenzerfordernisse
+
+![image](https://user-images.githubusercontent.com/122311423/220677724-021a98c0-1ae1-495a-87e0-3bfa0b518fd7.png)
 
 Die Erfordernisse nach DSGVO sind aufgrund der standardisierten Verfahren der Datenspeicherung, dem Datentransfer und der Datenverarbeitung in Einrichtungen der öffentlichen Hand erfüllt. Die Maßnahmen entsprechen denen die in den allgemeinen Regularien benannt sind, uznd somit ausreichend um geltende Transparenzregeln voll zu erfüllen.
 
