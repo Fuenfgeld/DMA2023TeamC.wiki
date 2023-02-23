@@ -20,7 +20,7 @@
 
 ### [Datenmanagementprozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
-1. [Quelldatendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
+1. [Quelldatendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen)
 2. [Metadata MetaHeart Projekt](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata#metadata-study-metaheart)
 3. [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenbankerstellung)
      * [Database Code](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/creating_db.ipynb)
