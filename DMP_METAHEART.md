@@ -86,7 +86,7 @@ Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur a
 Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Rechenzentrums der Universität HD gespeichert und sind für die Projektdauer den Projektmitarbeitern zur Verfügung, die über Access Kontrolle mit persönlicher Kennung als Hochschulmitarbeiter als auch in einer zweiten Kennung einer zugewiesenen PassID und Password Zugang zu den Originaldaten ermöglicht. Damit ist Zugang auch mit der Universitätszugehörigkeit verbunden und erlaubt nach dem Ausscheiden aus der Institution oder dem Projekt kein Datenzugriff erfolgen kann. 
 
 Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Date>_<Projektname>_<Datensatzname>_<ID_Version>_<ID-Researcher>
+Date_Projektname_DatensatzID_ID_Version_ID-Researcher
 
 Die Daten werden mit den Formaten xy generiert, xy aufbewahrt(? was ist hier gemeint?) und xy verfügbar gemacht.
 
