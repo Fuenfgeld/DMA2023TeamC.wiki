@@ -1,5 +1,5 @@
 
-## 1. Projektbeschreibung
+## 1. Wissenschaftliche Projektbeschreibung
 
 ### Fragestellung
 
