@@ -2,15 +2,15 @@
 Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
 ## Inhaltsverzeichnis
-1. Administrative Daten
-2. Verantwortlichkeiten
-3. Datenmanagement
+1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#1-administrative-daten)
+2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#2-verantwortlichkeiten)
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#3-datenmanagement)
 
-   3.1 Datenerhebung (Daten generieren und bearbeiten)
+   3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung) (Daten generieren und bearbeiten)
 
-   3.2 Datenspeicherung und Datenzugriff
+   3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#32-datenspeicherung-und-datenzugriff)
 
-   3.3 Datendokumentation und Metadaten erstellen
+   3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen)
 
    3.4 Data Sharing
 
