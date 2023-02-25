@@ -1,7 +1,7 @@
 # [Home](https://github.com/Fuenfgeld/DMA2023TeamC/wiki#willkommen-zum-metaheart-projekt)
 
-# [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt)
-# [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-datenmanagement)
+# [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung)
+# [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagement)
 
 ## [Im Allgemeinen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#datenlebenzyklus-von-forschungsdaten)
 
