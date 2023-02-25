@@ -1,0 +1,1 @@
+Viel Spaß auf unserem Wiki!
