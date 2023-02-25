@@ -1,5 +1,3 @@
-# Datenmanagementplan METAHEART
-
 ### METAHEART 
 Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-Kreislaufsystem
 
