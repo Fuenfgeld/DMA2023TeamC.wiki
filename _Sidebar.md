@@ -13,6 +13,7 @@
 *  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
 *  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#32-datenspeicherung-und-datenzugriff)
 *  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen)
+*  3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing)
 
 ## [Datenprozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
