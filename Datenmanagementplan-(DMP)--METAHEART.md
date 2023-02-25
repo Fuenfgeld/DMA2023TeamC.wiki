@@ -126,7 +126,7 @@ Neben der Bereitstellung als PDF werden die Metadaten in XML Format bereitgestel
 
 [Metadata_MetaHeart_Study_2023_V1_tab](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#tabelle-metadata)
 
-3.4 Data Sharing
+### 3.4 Data Sharing
 
 A. Bedinungen der Zugänglichkeit der Daten durch Dritte
 
