@@ -1,1 +1,1 @@
-Viel Spaß auf unserem Wiki!
+# :heart_decoration: Viel Spaß auf unserem Wiki! :heart_decoration:
