@@ -12,7 +12,7 @@ Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-K
 
    3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen)
 
-   3.4 Data Sharing
+   3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing)
 
 ## 1. Administrative Daten
 
