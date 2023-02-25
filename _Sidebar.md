@@ -5,15 +5,15 @@
 
 ## [Im Allgemeinen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#datenlebenzyklus-von-forschungsdaten)
 
-## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART)
+## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART)
 
 [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#inhaltsverzeichnis)
-1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#1-administrative-daten)
-2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#2-verantwortlichkeiten) 
-3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#3-datenmanagement)
-*  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
-*  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#32-datenspeicherung-und-datenzugriff)
-*  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#33-datendokumentation-und-metadaten-erstellen)
+1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#1-administrative-daten)
+2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#2-verantwortlichkeiten) 
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#3-datenmanagement)
+*  3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten)
+*  3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#32-datenspeicherung-und-datenzugriff)
+*  3.3 [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen)
 
 ## [Datenprozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
