@@ -27,6 +27,7 @@
 
 1. [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata-file)
 2. [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Systemumgebung)
-3. [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Archivierung)
+3. [Archivierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Archivierung)  
+
 Datenqualität
 
