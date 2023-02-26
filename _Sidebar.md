@@ -18,7 +18,7 @@
 1. [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen)
 2. [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenbankerstellung)
 3. [ETL-Prozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses)
-4. [Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-f%C3%BCr-die-forschungsfrage-relevanten-daten)+DBSchema+Code
+4. [Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse)
 5. [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenpr%C3%A4sentation-und--speicherung)
 
 ## [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung)
