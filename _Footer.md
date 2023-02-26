@@ -1,1 +1,1 @@
-# :heart_decoration: Viel Spaß beim Stöbern! :heart_decoration:
+# :heart_decoration: Willkommen auf den MetaHeart Wiki-Pages! :heart_decoration:
