@@ -38,7 +38,7 @@ Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
 Forscher, | Dr. Alexandra Mazur Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
-Datenmanager | Dr. Hanna Edler, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Hausmmann, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Datenmanager | Dr. Hanna Hausmann, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Hausmmann, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner | Klinkkonsortium East coast US |  
 
 ## 3. Datenmanagement
