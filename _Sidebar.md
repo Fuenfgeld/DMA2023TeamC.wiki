@@ -15,7 +15,7 @@
 
 ## [Datenprozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementprozesse)
 
-1. [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen)
+1. [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation)
 2. [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenbankerstellung)
 3. [ETL-Prozesse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses)
 4. [Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse)
