@@ -83,7 +83,7 @@ A. Datenorganisation inklusive Versionierung
 Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in Tabellen als SQL-Datenbank angelegt. Die vorliegenen Quelldaten wurden reduziert, so dass lediglich die Daten bzw. Tabellen angelegt werden, die auch in der Analyse verwendet werden. 
 Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Rechenzentrums der Universität HD gespeichert und sind für die Projektdauer den Projektmitarbeitern zur Verfügung, die über Access Kontrolle mit persönlicher Kennung als Hochschulmitarbeiter als auch in einer zweiten Kennung einer zugewiesenen PassID und Password Zugang zu den Originaldaten ermöglicht. Damit ist Zugang auch mit der Universitätszugehörigkeit verbunden und erlaubt nach dem Ausscheiden aus der Institution oder dem Projekt kein Datenzugriff erfolgen kann. 
 
-Die Daten werden mit den Formaten xy generiert, xy aufbewahrt(? was ist hier gemeint?) und xy verfügbar gemacht.
+Die Daten werden im .csv Format abgelegt, deren Erhebung und Beschreiung ist im Bereich [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#datenerhebung--datenquellen) zugänglich.
 
 _hier drüber fehlt noch was, oder?_Ja, kommt sobald die Daten abgelegt sind-
 
