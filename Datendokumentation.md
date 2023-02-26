@@ -64,10 +64,6 @@ Die folgenden .csv-Dateien stehen diesem Projekt zur Verfügung und werden im Fo
 |[payer_transitions.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/payer_transitions.csv)|Krankenkassenwechsel|
 |[procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/procedures.csv)|Medizinische Prozeduren, Operationen|
 
-## Datenbankerstellung
-Von den oben genannten Dateien wird eine relationale Datenbank erstellt. Der Code wurde in Google Colab Notebook geschrieben.
-Der vollständige Code ist als Google Colab Notebook [hier](https://github.com/Fuenfgeld/DMA2023TeamC/blob/5834191e76c498bee871512fdabe519cbe3a2d79/creating_db.ipynb) verfügbar.
-
 ## Quelldatentabellen
 In folgenden Kapiteln werden die aus den o.g. Dateien erstellten Tabellen vorgestellt und die einzelnen Spalten kurz beschrieben. 
 
@@ -84,8 +80,3 @@ In folgenden Kapiteln werden die aus den o.g. Dateien erstellten Tabellen vorges
 [Tabelle observations](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'observations')  
 [Tabelle payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')  
 [Tabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')  
-  
-  
-## Datenbankschema
-Im Folgenden ist das Datenbankschema graphisch dargestellt. Somit sind die einzelne Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu erkennen.  
-![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DBscheme_light.png)
