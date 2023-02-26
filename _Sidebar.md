@@ -3,8 +3,6 @@
 # [Projektbeschreibung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung)
 # [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagement)
 
-## [Im Allgemeinen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagement#datenmanagement-und--verarbeitung)
-
 ## [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART)
 
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#1-administrative-daten)
