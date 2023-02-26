@@ -1,0 +1,3 @@
+Dieses Projekt wurde so angelegt, dass das Datenmanagement und die Analyse für jeden nachvollziehbar sind – auch ganz praktisch. Es ist unter der [MIT-Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/LICENSE) veröffentlicht, sodass die Codes reproduziert werden können. Die Nutzung, Vervielfältigung, Veränderung, Weitergabe oder Veröffentlichung des Codes und der dazugehörigen Dokumentation sind damit ausdrücklich erlaubt.
+
+Um die Reproduzierbarkeit zu ermöglichen, haben wir detaillierte Angaben zur [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Systemumgebung) und den [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata-file) auf den entsprechend verlinkten Seiten zur Verfügung gestellt.
