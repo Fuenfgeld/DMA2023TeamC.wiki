@@ -116,7 +116,7 @@ Die beschriebenen Metadaten werden ebenfalls in einem XML Schema zur Verfügung 
 Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe Langzeitarchivierung unter [3.4](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing)) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hierfür verwendeten Daten beziehen. 
 
 Neben der Bereitstellung als [PDF](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.pdf) werden die Metadaten in XML Format bereitgestellt:
-[Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.xml)
+[Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.pdf)
 
 ### 3.4 Data Sharing
 
