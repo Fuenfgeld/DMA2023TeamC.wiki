@@ -57,7 +57,7 @@ Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben
 Die in der Studie genutzten Daten sind Bestandsdaten, die in standardisierter Form ins Krankenhausinformationssystem eingetragen worden sind. Die Bezeichnung, Art der Daten und Codierung sind identisch und orientieren sich an den Richtlinien und SOPs der Kliniken unter Verwendung des üblichen Codierungssystems für Diagnostik ([ICD10](https://www.who.int/classifications/classification-of-diseases)) und für die Behandlungsarten sind im [OPS-Kode](https://www.icd-code.de/ops-suche.html).
 Die erhobenen Daten umfassen solche Informationen, die die Diagnose und die Behandlung einbeziehen, sowie Daten hinsichtlich von Begleiterkrankungen des Herz-Kreislaufsystems.  
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort zentral abgerufen werden.
-Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist Teil der Projektdaten. **????????????**
+Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist nicht Teil der Projektdaten. 
 
 B. Verarbeitungsschritte der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen) und Datenanalyse _Nach Fertigstzellung der Datanschema und der Analyse_
 
@@ -82,9 +82,6 @@ A. Datenorganisation inklusive Versionierung
 
 Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in Tabellen als SQL-Datenbank angelegt. Die vorliegenen Quelldaten wurden reduziert, so dass lediglich die Daten bzw. Tabellen angelegt werden, die auch in der Analyse verwendet werden. 
 Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Rechenzentrums der Universität HD gespeichert und sind für die Projektdauer den Projektmitarbeitern zur Verfügung, die über Access Kontrolle mit persönlicher Kennung als Hochschulmitarbeiter als auch in einer zweiten Kennung einer zugewiesenen PassID und Password Zugang zu den Originaldaten ermöglicht. Damit ist Zugang auch mit der Universitätszugehörigkeit verbunden und erlaubt nach dem Ausscheiden aus der Institution oder dem Projekt kein Datenzugriff erfolgen kann. 
-
-Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-Date_Projektname_DatensatzID_ID_Version_ID-Researcher
 
 Die Daten werden mit den Formaten xy generiert, xy aufbewahrt(? was ist hier gemeint?) und xy verfügbar gemacht.
 
