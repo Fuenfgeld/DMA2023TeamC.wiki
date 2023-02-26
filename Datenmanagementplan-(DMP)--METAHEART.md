@@ -52,26 +52,26 @@ Die Patienten werden über die Verwendungszwecke ihrer Daten und über den Umfan
 Die Auswertung der Daten wird anhand des [Codes](https://github.com/Fuenfgeld/DMA2023TeamC/blob/5834191e76c498bee871512fdabe519cbe3a2d79/creating_db.ipynb), wie unter [Datenprozessierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses) aufgrführt analysiert. Die Daten werden vor ihrer Auswertung bezgl. der Qualität überprüft. Hierbei werden Vollständigkeit, Verlässlichkeit, sowie Repräsentativität berücksichtigt. 
 Die Verfügbarkeit der anonymisierten Daten und der Informationen über die einzelnen Schritte der Analyse und deren Ergebnisse wird sichergestellt durch die Speicherung in dem öffentlich zugänglichen Repositorium [Dyard](https://datadryad.org/stash) unter dem Namen [DMA2023TeamC](https://doi.org/10.5061/dryad.1vhhmsngqtf) unter der [MIT License](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/LICENSE). Die Daten werden damit zur Sekundärnutzung freigegeben. 
 Im und aus dem Projekt entstehende Dokumente werden also projektbezogenen Dokumenten zugeordnet und erhalten eine Identifikationsnummer [doi](https://de.wikipedia.org/wiki/Digital_Object_Identifier) durch die europäische Organisation [mEDRA](https://www.medra.org/en/index.htm) nach [ISO 26324](https://www.iso.org/standard/81599.html) zur permanenten eindeutigen Zuordnung. 
-Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben und als Projektdaten zum Projekt assoziiert. Siehe [Sektion 3.3. Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#33-datendokumentation-und-metadaten-erstellen)
+Metadaten werden entsprechend zu den Rohdaten, Analysen und Verarbeitung erhoben und als Projektdaten zum Projekt assoziiert. Siehe [Sektion 3.3. Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen)
 
 Die in der Studie genutzten Daten sind Bestandsdaten, die in standardisierter Form ins Krankenhausinformationssystem eingetragen worden sind. Die Bezeichnung, Art der Daten und Codierung sind identisch und orientieren sich an den Richtlinien und SOPs der Kliniken unter Verwendung des üblichen Codierungssystems für Diagnostik ([ICD10](https://www.who.int/classifications/classification-of-diseases)) und für die Behandlungsarten sind im [OPS-Kode](https://www.icd-code.de/ops-suche.html).
 Die erhobenen Daten umfassen solche Informationen, die die Diagnose und die Behandlung einbeziehen, sowie Daten hinsichtlich von Begleiterkrankungen des Herz-Kreislaufsystems.  
 Entsprechend sind die Daten an einem Ort zusammengefasst und können von dort zentral abgerufen werden.
 Voraussetzung für die Nutzung der Patientendaten ist die Zustimmung des Patienten und die Anonymisierung der Datensätze. Dafür haben die Patienten, wie oben beschrieben, eine Einverständniserklärung unterzeichnet und die Dokumentation dieses Vorgangs ist nicht Teil der Projektdaten. 
 
-B. Verarbeitungsschritte der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#quelldatentabellen) und Datenanalyse _Nach Fertigstzellung der Datanschema und der Analyse_
+B. Verarbeitungsschritte der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation) und Datenanalyse _Nach Fertigstellung der Datanschema und der Analyse_
 
 Die Daten liegen alle in elektronischer Form vor und werden vom krankenhauseigenen Informationssystem nach Vorlage des Projektplans, der Einwilligungserklärungen und Anonymisierung zugänglich gemacht. Der Zugriff ist reguliert und auf die Forschenden in der Studie beschränkt. Nach Erstellung der vollständigen Dokumentation werden die Daten im etablierten Standardverfahren anonymisiert und als Forschungsdatensatz außerhalb des Krankenhausinformationssystems abgelegt. 
 Damit sind die Daten verfügbar und können im nächsten Schritt bereinigt werden. Dieser Vorgang beschränkt sich im Falle dieses Datensatzes auf die Identifizierung von duplizierten Einträgen. 
 
 Die Datenanalyse orientiert sich an den für die Patientenakten genutzten Codiersystemen und gegebenenfalls einer kurzen textlichen Beschreibung von Besonderheiten. Umfang und Art der Daten sind im Klinikum standardisiert und erfolgen nach SOP Patientendaten/Klink.
 
-Die Datenanalyse erfolgt im [Code](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses#etl-code-zugang-colab) wird als projektbezogene Information behandelt und abgelegt.
+Die Datenanalyse erfolgt im [Code](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb) und wird als projektbezogene Information behandelt und abgelegt.
 
 C. Maßnahmen zur Qualitätssicherung
 
 Die Daten werden nach den allgemeinen Standards der Forschungseinrichtung anhand von Metadaten, wie unten aufgeführt, beschrieben und die eindeutige Zuordnung durch einen Identifikationscode in Form einer DOI (ww.doi.org) sichergestellt. 
-Die Metadaten werden unter Berücksichtigung des [Standards METS](http://www.loc.gov/standards/mets/) erstellt, mit weiteren fachspezifischen Metadatenstandards beschrieben in [Eurostats](https://ec.europa.eu/eurostat/cros/content/data-and-metadata-exchange-standards_en). Die in tabellarischer Form angegebenen Daten sind für alle Patienten vom Klinkbetreiber zur Verfügung gestellt worden und vollständig. Die Dokumentation der Metadata ist unter der Tabelle [2022_01_Metadata_Study_MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.xlsx) der Gesamtdokumentation beigefügt.
+Die Metadaten werden unter Berücksichtigung des [Standards METS](http://www.loc.gov/standards/mets/) erstellt, mit weiteren fachspezifischen Metadatenstandards beschrieben in [Eurostats](https://ec.europa.eu/eurostat/cros/content/data-and-metadata-exchange-standards_en). Die in tabellarischer Form angegebenen Daten sind für alle Patienten vom Klinkbetreiber zur Verfügung gestellt worden und vollständig. Die Dokumentation der Metadata ist unter der Tabelle [2022_01_Metadata_Study_MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.pdf) der Gesamtdokumentation beigefügt.
 Die Vollständigkeit der Metadaten wird als qualitätsbestimmendes Merkmal angesehen.
 
 Eine sehr hohe Datenqualität wird als gesichert angesehen, da die Erhebung der Daten auf den standardisierten Prozessen der Patientendatenaufnahme und -speicherung beruht. Korrektheit, Konsistenz, Aktualität, Relevanz und Eindeutigkeit der Daten wird somit als gegeben angesehen. Fehlende Einträge oder Ausreißer (sehr hohe oder sehr niedrige Werte) werden identifiziert und als Missing data gekennzeichnet, beziehungsweise als fehlerhafte Einträge eliminiert. Ein Screening zur Identifizierung von doppelten Dateneinträgen wird durchgeführt und Redundanzen durch Löschen entfernt.
@@ -83,9 +83,7 @@ A. Datenorganisation inklusive Versionierung
 Die Daten sind in einer festgelegten Ordnerstruktur abgelegt und Datenstruktur als auch Ablagesystem sind an die Daten angepasst und dokumentiert. Die zu verwendenden Daten sind in Tabellen als SQL-Datenbank angelegt. Die vorliegenen Quelldaten wurden reduziert, so dass lediglich die Daten bzw. Tabellen angelegt werden, die auch in der Analyse verwendet werden. 
 Die Gesamtheit der Daten werden als unbearbeitete Daten auf dem Server des Rechenzentrums der Universität HD gespeichert und sind für die Projektdauer den Projektmitarbeitern zur Verfügung, die über Access Kontrolle mit persönlicher Kennung als Hochschulmitarbeiter als auch in einer zweiten Kennung einer zugewiesenen PassID und Password Zugang zu den Originaldaten ermöglicht. Damit ist Zugang auch mit der Universitätszugehörigkeit verbunden und erlaubt nach dem Ausscheiden aus der Institution oder dem Projekt kein Datenzugriff erfolgen kann. 
 
-Die Daten werden im .csv Format abgelegt, deren Erhebung und Beschreiung ist im Bereich [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#datenerhebung--datenquellen) zugänglich.
-
-_hier drüber fehlt noch was, oder?_Ja, kommt sobald die Daten abgelegt sind-
+Die Daten werden im .csv Format abgelegt, deren Erhebung und Beschreibung ist unter [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation) zugänglich.
 
 B. Datenerhaltung 
 
@@ -100,7 +98,7 @@ In einem Logging-verfahren bzw. Versionskontrolle werden jegliche Transaktion de
 Die angewendeten Prozeduren entsprechen den Schutzvorkehrungen der universitären Einrichtungen und detaillierte Informationen wurden vom Sicherheitsbeauftragten der IT-Abteilung im Vorfeld zur Verfügung gestellt. Die Möglichkeiten und notwendigen Schutzmaßnahmen sind in Zusammenarbeit mit der IT-Abteilung angelegt und umgesetzt worden. 
 Die Schutzmaßnahmen sind umgesetzt durch die üblichen Verfahren, einschließlich Passwortschutz, Firewall und Zeitintervallverbindungsabschaltung. Lagerung von Pseudononymisierungcodes der Patientendaten werden von der Klinik auf Servern des Rechenzentrums ermöglicht und sind daher bereits in die Planung der Studie unter Berücksichtigung der Regularieren zum Datenschutz eingeflossen. 
 
-### 3.3 [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#datenerhebung--datenquellen) und [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datendokumentation#metadata-study-metaheart) erstellen
+### 3.3 [Datendokumentation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation) und [Metadaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Metadata-file) erstellen
 
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für alle verwendeten Datensätze, die Parameter bei der Datenextraktion und Datentransformationen sowie der Ergebnisse werden zusammengestellt. Die Gesamtheit aller Dokumente ist die vollständige Dokumentation des Projekts MetaHeart. Fachübergreifende Metadaten beinhalten mindestens die als [Dublin Core](https://de.wikipedia.org/wiki/Dublin_Core) bezeichnet werden, zudem sind [fachspezfische Metadaten](https://www.ghga.de/news/detail/release-of-version-070-of-the-ghga-metadata-model) in Anlehung an die Ansätze im [GHGA](https://www.ghga.de/) zur Verwendung in biomedizinischen Forschungsansätzen eingeschlossen.
 Die Auflistung der Metadaten spiegelt die Struktur wieder und erlaubt das Projekt als Ganzes nachzuvollziehen und Informationen zu erhalten die ebenfalls die Reproduzierbarkeit der Analyse ermöglicht. Des Weiteren sind Daten über die Zusammenarbeit und die Mitwirkung der einzelnen Projektmitarbeiter und ermöglicht die direkte Ansprache bei Fragen oder Kommentaren auch von Aussenstehenden.
@@ -113,32 +111,29 @@ Die Dokumentation der Parameter und Informationen in den Metadaten beinhaltet ei
 * Aufstellung der Ergebnisse und der dazugehörigen Daten zu deren Generierung und Dokumentation
 
 
-Die beschriebenen Metadaten werden ebenfalls in einem XML Schema zur Verfügung gestellt [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml).
+Die beschriebenen Metadaten werden ebenfalls in einem XML Schema zur Verfügung gestellt [Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.xml).
 
-Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe langzeitspeicherung unter 3.4) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hier verwendeten Daten beziehen. 
+Die Metadaten werden regelmässig auf den neusten Stand gebracht wobei dies entweder im Rahmen des Backups (siehe Langzeitarchivierung unter [3.4](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing)) zur Langzeitspeicherung geschieht oder wenn neue oder veränderte Metadaten zur Verfügung stehen. Ebenso wenn weitere Dokumente durch Dritte entstehen, die sich auf die Studie oder die hierfür verwendeten Daten beziehen. 
 
-[Metadaten Dokumente MetaHeart als xlsx](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xlsx)
-Neben der Bereitstellung als PDF werden die Metadaten in XML Format bereitgestellt:
-[Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Metadata_MetaHeart_Study_2023_V1.xml)
-
-[Metadata_MetaHeart_Study_2023_V1_tab](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Quelldatendokumentation#tabelle-metadata)
+Neben der Bereitstellung als [PDF](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.pdf) werden die Metadaten in XML Format bereitgestellt:
+[Metadate_MetaHeart_Study_2023_V1](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/Metadata_MetaHeart_Study_2023_V1.xml)
 
 ### 3.4 Data Sharing
 
-A. Bedinungen der Zugänglichkeit der Daten durch Dritte
+A. Bedingungen der Zugänglichkeit der Daten durch Dritte
 
 Die Institutionen, die an der Erstellung der Studie und deren Auswertung beteiligt sind, befürworten generell eine OpenScience policy und damit auch eine OpenData Policy. Im Klinikum ist der Umgang mit Patientendaten aus Datenschutzgründen reglementiert und erst nach Pseudononymisierung werden Zugriffsrechte auch Außenstehenden gewährt. In diesem Fall werden die verwendeten Daten nach Abschluss der Arbeit in pseudononymisierter Form in einem öffentlichen Repositorium gelagert und können von dort ohne weitere Restriktionen weiter genutzt werden.
-Wie bereits in [Abschnitt 3.1](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/DMP_METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten) erwähnt werden die Daten wie in der [MIT License](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/LICENSE)definiert  weiterverwendet werden.
+Wie bereits in [Abschnitt 3.1](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung-daten-generieren-und-bearbeiten) erwähnt, dürfen die Daten wie in der [MIT License](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/LICENSE) definiert, weiterverwendet werden.
 Zur Vorbereitung einer Langzeitarchivierung und regelmässiger Vervollständigung der Folgeforschung werden Identifizierungscodes für die zum Projekt gehörigen Dokumente erstellt. Diese sogenannten [doi](https://de.wikipedia.org/wiki/Digital_Object_Identifier) durch die europäische Organisation [mEDRA](https://www.medra.org/en/index.htm) nach [ISO 26324](https://www.iso.org/standard/81599.html) erstellt und sind dann Teil der Dokumentation.
 
 B. Langzeitarchivierung
 
 In Übereinstimmung mit den Regularien der meisten europäischen Förderorganisationen, werden Forschungsdaten auch in diesem Fall für mindestens 10 Jahre aufbewahrt und durch mehrfache Speicherung langfristig gesichert. Das Rechenzentrum der Universität übernimmt diese Aufgabe für deren Angehörige, so dass nach Abschluss der Arbeit die Daten in pseudononymisierter Form an das Rechenzentrum zur Langzeitlagerung in die Datenbank aufgenommen werden. Der Erhalt der Lesbarkeit und Nutzbarkeit über den gesamten Lagerzeitraum von 10Jahren wird von der Universität übernommen, die sich in diesem Falle auch als Besitzer der Daten sieht. Die Universität unterhält gegenwärtig das HD-DMS_2023, allerdings ist festgelegt, dass die Datenbestände migrieren, wenn neue Speichermedien oder -formate im Laufe der Mindestaufbewahrungszeit genutzt werden. 
-Aufgrund der relativ geringen Datenmengen, die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, das im Projekt entsteht, nicht größer als 200 GB ist. Die interne Struktur der Daten und deren Ablage bleibt auch nach Beendigung des Projektes beibehalten, wie unter 3.3. beschrieben. Insgesamt wird die gesamt Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. Veröffentlichungen und frei zugängliche Datensätze sind auch Teil der Langzeitarchivierung und geänderte Metadaten, Veröffentlichungen und daraus resultierenden veränderte Datensätze werden regelmässig abgefragt und zu den bestehenden Daten hinzugefügt.  
+Aufgrund der relativ geringen Datenmengen, die zu erwarten sind, wird davon ausgegangen, dass das Gesamtdatenvolumen, das im Projekt entsteht, nicht größer als 200 GB ist. Die interne Struktur der Daten und deren Ablage bleibt auch nach Beendigung des Projektes beibehalten, wie unter [3.3.](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#33-datendokumentation-und-metadaten-erstellen) beschrieben. Insgesamt wird die gesamte Dokumentation des Projekts gesondert abgelegt und steht jeder Zeit zur Überprüfung oder Nachnutzung zur Verfügung. Veröffentlichungen und frei zugängliche Datensätze sind auch Teil der Langzeitarchivierung und geänderte Metadaten, Veröffentlichungen und daraus resultierenden veränderte Datensätze werden regelmässig abgefragt und zu den bestehenden Daten hinzugefügt.  
 
 C. Datenschutz-Folgeabschätzung
 
-In der [Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabsch%C3%A4tzung#datenschutz-folgeabsch%C3%A4tzung-projekt-metaheart) sind die relevanten Daten der Studie hinsichtlich der Bedeutung für den Datenschutz aufgeführt. In der Analyse wurde festgestellt, dass es die ergriffenen Maßnahmen ausreichend sind, um von einem sehr geringen Risiko für die Probanden auszugehen. Es bestehen in keiner Weise gesundheitliche Risiken und gesellschaftliche Risiken sind minimiert. 
+In der [Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung) sind die relevanten Daten der Studie hinsichtlich der Bedeutung für den Datenschutz aufgeführt. In der Analyse wurde festgestellt, dass die ergriffenen Maßnahmen ausreichend sind, um von einem sehr geringen Risiko für die Probanden auszugehen. Es bestehen in keiner Weise gesundheitliche Risiken und gesellschaftliche Risiken sind minimiert. 
 
 
 
