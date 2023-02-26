@@ -54,12 +54,12 @@ Eine Tabelle ['conditions_info'](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/
 ### Auslagern bestimmter Spalten
 Im Projekt wird die Frage nach **Anzahl** der Medikamente und Begleiterkrankungen gestellt. Jedes Medikament wird durch seinen Code identifiziert und dieser ist mit einer Beschreibung verknüpft, also einem String. Strings sind variablen die verhältnismäßig viel Platz im Speicher nehmen können und deren Wiederholen für jeden Eintrag in der Tabelle bringt keine Vorteile. Um gegebenenfalls auf die Medikamentennamen Zugriff zu haben, werden diese nicht gelöscht, sondern nur in eine getrennte Tabelle ausgelagert. Somit wird die Spalte 'Description' von der Tabelle medicaments_info entfernt. Es wird dann eine neue Tabelle generiert 'med_codes', die nur die entsprechenden Codes enthält zusammen mit deren Beschreibungen.  
 Dieser Schritt ähnelt der **Normalisierung** von Tabellen, ist jedoch in diesem Fall nur zwecks Optimierung der Analyse durchgeführt worden.  
-Das selbe Prozess wird an der Tabelle 'conditions_info' durchgeführt.  
+Derselbe Prozess wird an der Tabelle 'conditions_info' durchgeführt.  
 Somit entstehen die folgenden Tabellen:
 * [med_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'med_codes')  
 * [conditions_codes](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions_codes')  
   
-Somit entsteht ein **Datawarehouse**. Mehr zu dessen Struktur auf dieser [Wiki-Seite](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse#identifikation-der-für-die-forschungsfrage-relevanten-daten)
+Somit entsteht ein **Datawarehouse**. Mehr zu dessen Struktur auf dieser [Wiki-Seite](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse)
   
 ### Pseudonymisierung der IDs der Patienten
 Selbst wenn der Name, die Adresse und Verknüpfung zur entsprechenden Krankenkasse eliminiert oder ausgeblendet werden, jede Person in der Studie kann eindeutig durch ihre Identifikationsnummer identifiziert werden. Es ist dann wichtig, dass diese IDs nicht in der Analyse gezeigt werden. Man kann sie jedoch nicht eliminieren, denn genau durch diese Identifikationsnummer sind die einzelnen Tabellen miteinander verknüpft. Es werden somit neue Identifikationsnummer vergeben in Form von zufälligen Strings.  
@@ -67,7 +67,5 @@ Selbst wenn der Name, die Adresse und Verknüpfung zur entsprechenden Krankenkas
 Im Verlauf einer Studie ist es jedoch manchmal vorteilhaft, den Prozess rückgängig machen zu können, beispielweise um mit einem Studienteilnehmer Kontakt aufzunehmen. Somit wird ein Dictionary erstellt, das die IDs der Patienten zusammen mit den für jede ID vergebenen Pseudo-IDs zusammensetzt. Es wird anschließend als getrenntes .csv Datei auf dem Google Drive gespeichert:
    
 Eine Funktion wird definiert ([Link zum Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb#scrollTo=Vr6ddez3blUs&line=3&uniqifier=1)), um einen zufälligen String zu generieren. Danach werden die originalen und neuen IDs in einem Dictionary gespeichert ([Link zum Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb#scrollTo=izHtf-ZRWg-i&line=3&uniqifier=1)). Anschließend wird das Dictionary als ein .csv File auf dem Google Drive gespeichert ([Link zum Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb#scrollTo=0-t8AtVpPaTZ&line=5&uniqifier=1)).
-
-
 
 ### [ETL-Code Zugang Colab](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/ETL.ipynb)
