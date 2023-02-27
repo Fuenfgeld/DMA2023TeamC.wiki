@@ -6,8 +6,8 @@ Das Projekt MetaHeart ist im Rahmen des [Master-BIDS Studiengangs](https://www.m
 
 Im Detail, befasst sich das MetaHeart-[Projekt](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung) mit einer Analyse von (synthetischen) Patientenbestandsdaten aus Krankenhausinformationenssystemen :hospital:. In die Analyse eingeschlossen wurden alle Probanden bei denen das Metabolische Syndrom diagnostiziert worden war. Ziel der Untersuchung ist die Identifizierung von potentiellen Korrelationen der Grunderkrankung mit Erkrankungen des Herz-Kreislaufsystems :anatomical_heart:, der Medikation :syringe: und/oder der Ethinie der Patienten :busts_in_silhouette:.
 
-Die detaillierte **Projektbeschreibung** :clipboard: findet ihr _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung)_.
+Die detaillierte **Projektbeschreibung** :clipboard: findet Sie _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung)_.
 
-Den ausführlichen **Datenmanagementplan** :ledger: findet ihr _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART)_.
+Den ausführlichen **Datenmanagementplan** :ledger: findet Sie _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART)_.
 
-Hinweise zur **Reproduzierbarkeit** des Codes :recycle: findet ihr _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Reproduzierbarkeit)_.
+Hinweise zur **Reproduzierbarkeit** des Codes :recycle: findet Sie _[hier](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Reproduzierbarkeit)_.
