@@ -2,16 +2,16 @@
 
 ## Inhaltsverzeichnis
 
-## 1.[Informationen zur verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#1informationen-zur-verantwortlichen-organisation)
-### 1.1 [Namen der verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#11-namen-der-verantwortlichen-organisation)
-### 1.2 [Persönliche Nennung der Verantwortlichen Personen]()
+## 1.[Informationen zur verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#1-informationen-zur-verantwortlichen-organisation)
+### 1.1 [Namen der verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#11-namen-der-verantwortlichen-stelle)
+### 1.2 [Persönliche Nennung der Verantwortlichen Personen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#12-persönliche-nennung-der-verantwortlichen-personen-1)
 * 1.2.1 Dekanat
 * 1.2.2 Leitung Datenverarbeitung 
 * 1.2.3 Datenschutzbeauftragter
 
-## 2.  Datenverarbeitungsverfahren
-### 2.1 Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung
-### 2.2 Einhaltung der datenschutzrechtlichen Bestimmungen
+## 2.  [Datenverarbeitungsverfahren](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#2-datenverarbeitungsverfahren)
+### 2.1 [Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#21-erklärung-notwendigkeit-der-datenschutz-folgeabschätzung-1)
+### 2.2 [Einhaltung der datenschutzrechtlichen Bestimmungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#22-einhaltung-der-datenschutzrechtlichen-bestimmungen-1)
 * 2.2.1 Rechtmässigkeit, Transparenz, Verarbeitung nach Treu und Glauben
 * 2.2.2 Zweckbindung
 * 2.2.3 Datenminimierung
@@ -20,19 +20,19 @@
 * 2.2.6 Vertraulichkeit
 * 2.2.7 Zusammenfassung
 
-## 3. Daten
-### 3.1 Datenarten die im Projekt bearbeitet werden
-### 3.2 Ort der Datenerhebung
-### 3.3 Darstellung der potentielle Risiken
+## 3. [Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#3-daten-1)
+### 3.1 [Datenarten die im Projekt bearbeitet werden](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#31-datenarten-die-im-projekt-bearbeitet-werden-1)
+### 3.2 [Ort der Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#32-ort-der-datenerhebung-1)
+### 3.3 [Darstellung der potentielle Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#33-darstellung-der-potentielle-risiken-1)
 
-## 4. Mittel der Datenverarbeitung
-### 4.1 Begründung zur Notwendigkeit der Datenverarbeitung
-### 4.2 Verhältnismässigkeit der Datenverarbeitung
-### 4.3 Erlaubnisbestände in der DS-GVO
+## 4. [Mittel der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#4-mittel-der-datenverarbeitung-1)
+### 4.1 [Begründung zur Notwendigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#41-begründung-zur-notwendigkeit-der-datenverarbeitung-1)
+### 4.2 [Verhältnismässigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#42-verhältnismässigkeit-der-datenverarbeitung-1)
+### 4.3 [Erlaubnisbestände in der DS-GVO](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#43-erlaubnisbestände-in-der-ds-gvo-1)
 * 4.3.1 Beschäftigungsdaten
 * 4.3.2 Patientendaten
-### 4.4 Datenspeicherdauer
-### 4.5 Risiko der Datenverarbeitung
+### 4.4 [Datenspeicherdauer](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#44-datenspeicherdauer-1)
+### 4.5 [Risiko der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#45-risiko-der-datenverarbeitung-1)
 
 ## 5. Weitergabe von Daten
 ### 5.1 Datensharing
