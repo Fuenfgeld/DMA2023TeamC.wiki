@@ -14,7 +14,7 @@ Hierbei stellte sich heraus, dass der größte Anteil (< 1.400) der Patienten se
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/race.png)
 
-Außerdem liegen uns Angaben zur Rasse der Patienten vor. Während diese Einteilung des genetischen Hintergrunds im deutschen Sprachraum eher unüblich ist, ist es im amerikanischen Raum durchaus verbreitet. In unserem Datensatz befanden sich damit vor allem Patienten, die sich selbst als "white" beschreiben. Außerdem deutlich weniger "black" und "asian" und nahezu keine "natives" oder andere. Somit ist der Querschnitt durch verschiedene ethnische Hintergründe nicht repräsentativ für die Weltbevölkerung.
+Außerdem liegen uns Angaben zur Rasse der Patienten vor. Während diese Einteilung des genetischen Hintergrunds im deutschen Sprachraum eher unüblich ist, ist es im amerikanischen Raum durchaus verbreitet. In unserem Datensatz befanden sich damit vor allem Patienten, die sich selbst als "white" beschreiben. Außerdem deutlich weniger "black" und "asian" und nahezu keine "natives" oder andere. Somit ist der Querschnitt durch verschiedene ethnische Hintergründe nicht repräsentativ wenn an der Verteilung der Ethnien im Ursprungsland der Daten, den USA gemessen. Lediglich die gerigne Abundanz der gemischten Ethnien stimmt mit den Werten in der Bevölkerungsstatistik überein.
 
 Im Folgenden sind die Repräsentationen von "ethnicity" und "race" in unserem Datensatz zusammen in einem Diagramm dargestellt.
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/ethnic%20representation.png)
