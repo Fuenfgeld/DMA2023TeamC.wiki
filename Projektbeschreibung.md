@@ -21,7 +21,9 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ### Ergebnisse
 
-Die Analysen der Daten haben gezeigt, dass..... In Abbildung ?? ist aufgezeigt, dass...
+Die Analyse der uns zur Verfügung stehenden Daten hat gezeigt, dass die allermeisten der Patienten, die mit dem Metabolischen Syndrom diagnostiziert worden waren, keine Begleiterkrankungen auf wiesen und auch meist keine regelmässige Medikamenteneinnahme benötigten.
+
+
 
 ### Schlussfolgerungen
 
