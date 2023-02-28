@@ -24,6 +24,11 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 Die Analyse der uns zur Verfügung stehenden Daten hat gezeigt, dass die allermeisten der Patienten, die mit dem Metabolischen Syndrom diagnostiziert worden waren, keine Begleiterkrankungen auf wiesen und auch meist keine regelmässige Medikamenteneinnahme benötigten.
 
 
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20other%20conditions.png)
+
+Entfernt man die Daten der Patienten ohne Begleiterkrankungen aus der Analyse so bleibt lediglich eine kleine Gruppe von weniger als 50 Patienten an einer Begleiterkrankung leidet wobei nur 35 zwei, bzw. 20 mit drei dieser Erkrankungen hatte und sogar nur 4 Patienten mit die mehr alös drei Begleiterkrankungen aufwiesen. 
+
+
 
 ### Schlussfolgerungen
 
