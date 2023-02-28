@@ -21,34 +21,34 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ### Ergebnisse
 
-In einem ersten Schritt der Analyse haben wurde, wie die Verteilung der unterschiedlichen Ethnien ("ethnicity") und Rassen ("race") unserer Patienten untersucht. Es zeigte sich hierbei, dass die überwiegende Mehrheit der Patienten als von Kaukasicher Herunft eingestufft worden waren, damit konnten wir erwarten, dass die Ergebnisse problematisch sein werden bezüglich der statistischen Absicherung. Dies bestätigte sich im Laufe der Studie, so dass keine eindeutigen Ergebnisse mit den vorliegen Daten hinsichtlich unserer Fragestellung erzielt werden konnten. 
+In einem ersten Schritt der Analyse haben wir die Verteilung der unterschiedlichen Ethnien ("ethnicity") und Rassen ("race") unserer Patienten untersucht. Es zeigte sich hierbei, dass die überwiegende Mehrheit der Patienten in die Gruppe der Kaukasier fällt. Damit konnten wir erwarten, dass die Ergebnisse problematisch sein werden bezüglich der statistischen Absicherung. Dies bestätigte sich im Laufe der Studie, sodass keine eindeutigen Ergebnisse mit den vorliegen Daten hinsichtlich unserer Fragestellung erzielt werden konnten. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/race.png)
 
-Die Analyse der uns zur Verfügung stehenden Daten hat gezeigt, dass die allermeisten der Patienten, die mit dem Metabolischen Syndrom diagnostiziert worden waren, keine Begleiterkrankungen auf wiesen und auch meist keine regelmässige Medikamenteneinnahme benötigten.
+Die Analyse, der uns zur Verfügung stehenden Daten, hat gezeigt, dass die allermeisten der Patienten, die mit dem Metabolischen Syndrom diagnostiziert worden waren, keine Begleiterkrankungen aufwiesen und auch meist keine regelmäßige Medikamenteneinnahme benötigten.
 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20other%20conditions.png)
 
-Entfernt man die Daten der Patienten ohne Begleiterkrankungen aus der Analyse so bleibt lediglich eine kleine Gruppe von weniger als 50 Patienten an einer Begleiterkrankung leidet wobei nur 35 zwei, bzw. 20 mit drei dieser Erkrankungen hatte und sogar nur 4 Patienten mit die mehr alös drei Begleiterkrankungen aufwiesen. 
+Entfernt man die Daten der Patienten ohne Begleiterkrankungen aus der Analyse, so bleibt lediglich eine kleine Gruppe von weniger als 50 Patienten, die an einer Begleiterkrankung leiden, wobei nur 35 zwei, bzw. 20 drei dieser Erkrankungen hatten und sogar nur 4 Patienten, die mehr als drei Begleiterkrankungen aufwiesen. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20cond%20wo%20zeros.png)
 
-Wird die gleiche Analyse mit dem Folkus auf die Ethnie der Patienten durchgeführt so entsteht die Graphik wie im folgenden gezeigt. Hier scheint es ein überraschendes Ergbnis zu geben, da propotional viel mehr Ureinwohner Begleitrekrankungen aufweisen als alle anderen Ethnien. Wie dem auch sei, dieses Ergebnis wird als Artefakt angesehen, da die Anzahl der Ureinwohner im Datensatz so gering ist, dass selbst eine oder sehr wenige Patienten den prozentualen Anteil extrem ehöhen. In diesem Sinne muss hier von einem Ergbnis ausgegangen werden, dass keiner statistischen Überprüfung standhält und mehr Daten und ausgeglichenere Datensätze hinsichtlich der Ethnien bearbeitet werden müssen, um valide Ergebnisse zu erhalten. 
+Wird die gleiche Analyse mit dem Fokus auf die Ethnie der Patienten durchgeführt, so entsteht die Graphik wie im Folgenden gezeigt. Hier scheint es ein überraschendes Ergbnis zu geben, da propotional viel mehr Ureinwohner Begleiterkrankungen aufweisen als alle anderen Ethnien. Wie dem auch sei, dieses Ergebnis wird als Artefakt angesehen, da die Anzahl der Ureinwohner im Datensatz so gering ist, dass selbst eine/r oder sehr wenige Patienten den prozentualen Anteil extrem ehöhen. In diesem Sinne muss hier von einem Ergebnis ausgegangen werden, dass keiner statistischen Überprüfung standhält und mehr Daten und ausgeglichenere Datensätze hinsichtlich der Ethnien bearbeitet werden müssen, um valide Ergebnisse zu erhalten. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/additional%20conditions%20per%20ethnic.png)
 
 
-Sehr ähnlich verhält es sich mit den Daten zur Medikation der Patienten. Die meisten der Patienten nahmen nicht regelmässig Medikamente ein, auch hier ergibt sich eine sinnvolle Darstellung erst nach Entfernen der Daten dieser dominaten Gruppe ohne Medikation. In den folgenden beiden Graphiken sind die beschriebenen Analysen dargestellt. 
+Sehr ähnlich verhält es sich mit den Daten zur Medikation der Patienten. Die meisten der Patienten nahmen nicht regelmäßig Medikamente ein. Auch hier ergibt sich eine sinnvolle Darstellung erst nach Entfernen der Daten dieser dominanten Gruppe ohne Medikation. In den folgenden beiden Graphiken sind die beschriebenen Analysen dargestellt. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20medications.png)
 
-Hier das Diagramm nach Entfernung der Daten jener Patienten die keine Medikation erhalten. Hierin zeigt sich, dass die meisten der Patitenten täglich drei Medikamente zu sich nehmen müssen (25 Patienten) und jeweils 14 Patienten 2 oder vier Medikamente einnehmen. Nur jeweils zwei Patienten nahmen 9. oder 10 Medikamente täglich ein. 
+Hier ist das Diagramm nach Entfernung der Daten jener Patienten dargestellt, die keine Medikation erhalten. Hierin zeigt sich, dass die meisten der Patitenten täglich drei Medikamente zu sich nehmen müssen (25 Patienten) und jeweils 14 Patienten 2 oder vier Medikamente einnehmen. Nur jeweils zwei Patienten nahmen 9 oder 10 Medikamente täglich ein. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20med%20wo%20zeros.png)
 
 
 ### Schlussfolgerungen
 
-In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformationssystemen beruht, musste fesgestellt werden, dass die Daten die Unterschiede im Krankheitsverlauf des metabolischen Syndroms und seiner Begleiterkrankungen in verschiedenen Ethinen verschiedenartig verlaufen würde und entsprechend die Medikation ebenfalls Unterschiede aufweisen würde. Die Hypothese konnte anhand der Daten nicht bestätigt werden, da die Daten eine sehr ungleiche Verteilung der Ethnien ausweist und die überwältigende Mehrheit kaukasicher Herkunft ist, was statistische Auswertungen unmöglich machte. Eine positives Ergebnis der Studie ist, dass mur sehr wenige der mit dem Metabolischen Syndrom diagnistizierten Patienten sekundäre Erkrankungen oder Begleiterkrankungen zeigen. In gleicher Weise konnte gezeigt werden, dass nur eine sehr kleine Gruppe medikamentös behandelt wird. 
-Weitere Studien mit Datensätzen die statische Auswertungen auch von den Patienten mit einer ethnischen Herklunft anders als die kaukasische sind notwendig und könnten zu aussagefähigen Ergebnissen führen.
+In der durchgeführten Studie, die auf Bestandsdaten von Krankenhausinformationssystemen beruht, sollte festgestellt werden, ob die Krankheitsverläufe des Metabolischen Syndroms und seiner Begleiterkrankungen in verschiedenen Ethnien verschiedenartig verlaufen und entsprechend die Medikationen ebenfalls Unterschiede aufweisen. Die Hypothese konnte anhand der Daten nicht bestätigt werden, da die Daten eine sehr ungleiche Verteilung der Ethnien aufweist und die überwältigende Mehrheit kaukasicher Herkunft ist, was statistische Auswertungen unmöglich machte. Ein positives Ergebnis der Studie ist, dass nur sehr wenige, der mit dem Metabolischen Syndrom diagnostizierten Patienten sekundäre Erkrankungen oder Begleiterkrankungen zeigen. In gleicher Weise konnte gezeigt werden, dass nur eine sehr kleine Gruppe medikamentös behandelt wird. 
+Weitere Studien anhand von Datensätzen mit einem größeren Anteil an Patienten nicht-kaukasicher Herkunft sind notwendig und könnten zu aussagefähigeren Ergebnissen führen.
