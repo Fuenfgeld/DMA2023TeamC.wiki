@@ -21,6 +21,10 @@ Die Ausprägung von Herz-Kreislauferkrankungen, die als Folge des Metabolischen 
 
 ### Ergebnisse
 
+In einem ersten Schritt der Analyse haben wurde, wie die Verteilung der unterschiedlichen Ethnien ("ethnicity") und Rassen ("race") unserer Patienten untersucht. Es zeigte sich hierbei, dass die überwiegende Mehrheit der Patienten als von Kaukasicher Herunft eingestufft worden waren, damit konnten wir erwarten, dass die Ergebnisse problematisch sein werden bezüglich der statistischen Absicherung. Dies bestätigte sich im Laufe der Studie, so dass keine eindeutigen Ergebnisse mit den vorliegen Daten hinsichtlich unserer Fragestellung erzielt werden konnten. 
+
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/race.png)
+
 Die Analyse der uns zur Verfügung stehenden Daten hat gezeigt, dass die allermeisten der Patienten, die mit dem Metabolischen Syndrom diagnostiziert worden waren, keine Begleiterkrankungen auf wiesen und auch meist keine regelmässige Medikamenteneinnahme benötigten.
 
 
