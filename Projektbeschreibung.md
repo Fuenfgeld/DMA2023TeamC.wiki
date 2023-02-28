@@ -28,6 +28,21 @@ Die Analyse der uns zur Verfügung stehenden Daten hat gezeigt, dass die allerme
 
 Entfernt man die Daten der Patienten ohne Begleiterkrankungen aus der Analyse so bleibt lediglich eine kleine Gruppe von weniger als 50 Patienten an einer Begleiterkrankung leidet wobei nur 35 zwei, bzw. 20 mit drei dieser Erkrankungen hatte und sogar nur 4 Patienten mit die mehr alös drei Begleiterkrankungen aufwiesen. 
 
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20cond%20wo%20zeros.png)
+
+Wird die gleiche Analyse mit dem Folkus auf die Ethnie der Patienten durchgeführt so entsteht die Graphik wie im folgenden gezeigt. Hier scheint es ein überraschendes Ergbnis zu geben, da propotional viel mehr Ureinwohner Begleitrekrankungen aufweisen als alle anderen Ethnien. Wie dem auch sei, dieses Ergebnis wird als Artefakt angesehen, da die Anzahl der Ureinwohner im Datensatz so gering ist, dass selbst eine oder sehr wenige Patienten den prozentualen Anteil extrem ehöhen. In diesem Sinne muss hier von einem Ergbnis ausgegangen werden, dass keiner statistischen Überprüfung standhält und mehr Daten und ausgeglichenere Datensätze hinsichtlich der Ethnien bearbeitet werden müssen, um valide Ergebnisse zu erhalten. 
+
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/additional%20conditions%20per%20ethnic.png)
+
+
+Ein ähnliches Bild ergab sich bei der näheren Betrachtung der verabreichten Medikamente. Die meisten Patienten haben kein einziges Medikament bekommen.
+
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20medications.png)
+
+Entnimmt man diese dem Diagramm, erkennt man deutlicher, dass die meisten Patienten die medikamentös behandelt wurden, 3 Medikamente bekamen (25). 14 Patienten haben 2 oder 4 Medikamente eingenommen. Nur 2 Patienten haben 9 oder 10 Präparate bekommen.
+
+![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20med%20wo%20zeros.png)
+
 
 
 ### Schlussfolgerungen
