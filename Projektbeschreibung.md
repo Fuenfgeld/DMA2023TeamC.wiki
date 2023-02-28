@@ -35,14 +35,13 @@ Wird die gleiche Analyse mit dem Folkus auf die Ethnie der Patienten durchgefüh
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/additional%20conditions%20per%20ethnic.png)
 
 
-Ein ähnliches Bild ergab sich bei der näheren Betrachtung der verabreichten Medikamente. Die meisten Patienten haben kein einziges Medikament bekommen.
+Sehr ähnlich verhält es sich mit den Daten zur Medikation der Patienten. Die meisten der Patienten nahmen nicht regelmässig Medikamente ein, auch hier ergibt sich eine sinnvolle Darstellung erst nach Entfernen der Daten dieser dominaten Gruppe ohne Medikation. In den folgenden beiden Graphiken sind die beschriebenen Analysen dargestellt. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20medications.png)
 
-Entnimmt man diese dem Diagramm, erkennt man deutlicher, dass die meisten Patienten die medikamentös behandelt wurden, 3 Medikamente bekamen (25). 14 Patienten haben 2 oder 4 Medikamente eingenommen. Nur 2 Patienten haben 9 oder 10 Präparate bekommen.
+Hier das Diagramm nach Entfernung der Daten jener Patienten die keine Medikation erhalten. Hierin zeigt sich, dass die meisten der Patitenten täglich drei Medikamente zu sich nehmen müssen (25 Patienten) und jeweils 14 Patienten 2 oder vier Medikamente einnehmen. Nur jeweils zwei Patienten nahmen 9. oder 10 Medikamente täglich ein. 
 
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/how%20many%20med%20wo%20zeros.png)
-
 
 
 ### Schlussfolgerungen
