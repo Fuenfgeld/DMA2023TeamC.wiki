@@ -1,12 +1,14 @@
 
 # Datengrundlage
 ## Einleitung
-Das METAHEART Project basiert auf den synthetischen Daten generiert durch [Synth TM synthetic patient generator](https://github.com/synthetichealth/synthea). Es werden künstliche, aber realistische Daten von Patienten und deren Krankengeschichte generiert in Form von .csv-Dateien. Für die Zwecke des Projektes werden diese Daten als reale Daten behandelt.
+Das METAHEART Project basiert auf den synthetischen Daten generiert durch [Synth TM synthetic patient generator](https://github.com/synthetichealth/synthea). Es werden künstliche, aber realistische Daten von Patienten und deren Krankengeschichte generiert in Form von `.csv`-Dateien. Für die Zwecke des Projektes werden diese Daten als reale Daten behandelt.
 
 ## Datenerhebung / Datenquelle
-Wie oben erwähnt sind die dieser Studie zugrundeliegenden Daten synthetische Patiententaten, die strukturell realen Daten entsprechen. Zum Zwecke dieses Projektes werden sie als reale retrospektive Daten, entnommen aus den Datenbanken verschiedener Krankenhäuser in Massachusetts(USA), verwendet, um die Forschungsfrage zu beantworten.
+Wie oben erwähnt sind die dieser Studie zugrundeliegenden Daten synthetische Patientendaten, die strukturell realen Daten entsprechen. Zum Zwecke dieses Projektes werden sie als reale retrospektive Daten, entnommen aus den Datenbanken verschiedener Krankenhäuser in Massachusetts (USA), verwendet, um die Forschungsfrage zu beantworten.
+
 ## Umfang der Daten
-Die folgenden .csv-Dateien stehen diesem Projekt zur Verfügung und werden im Folgenden bzgl. ihres Inhaltes kurz beschrieben:
+Die folgenden `.csv`-Dateien stehen diesem Projekt zur Verfügung und werden im Folgenden bzgl. ihres Inhaltes kurz beschrieben:
+
 |Datei|Inhalt|
 |---|---|
 |[patients.csv](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Quelldaten/patients.csv)|Patientenbezogene demografische Daten|
@@ -39,8 +41,8 @@ In folgenden Kapiteln werden die aus den o.g. Dateien erstellten Tabellen vorges
 [Tabelle payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'payer_transitions')  
 [Tabelle procedures](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'procedures')
 
-## Metadaten _Abschnitt noch mal überarbeiten?_ 
+## Metadaten
 
-Die Metadaten der Studie sind in dem File Metadata_MetaHeart_Study_2023_V erfasst, die Versionen werden mit dem Backup upgedated und erhalten werden als solche gekennzeichnet. Jede Version ist durch eine doi eindeutig zu identifizieren. Die gegenwärtig aktuelle Version kann unter doi: [20394.dat.MetHea23_HD_Data_V2.2](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675102/20394.dat.MetHea23_HD_Data_V2.2.pdf) abgerufen werden.
+Die Metadaten der Studie sind in dem File Metadata_MetaHeart_Study_2023_V erfasst, die Versionen werden mit dem Backup aktualisiert und werden als solche gekennzeichnet. Jede Version ist durch eine doi eindeutig zu identifizieren. Die gegenwärtig aktuelle Version kann unter doi: [20394.dat.MetHea23_HD_Data_V2.2](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675102/20394.dat.MetHea23_HD_Data_V2.2.pdf) abgerufen werden.
 
 [Metadata_MetaHeart_Study_2023_V1.pdf](https://github.com/Fuenfgeld/DMA2023TeamC/files/10675181/Metadata_MetaHeart_Study_2023_V1.pdf)
