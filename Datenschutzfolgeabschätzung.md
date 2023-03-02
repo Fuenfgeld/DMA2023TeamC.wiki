@@ -95,15 +95,36 @@ Dienststelle	Dekanatsbüro Medizinische Fakultät
 
 1.2.1. Dekanat
 
-![image](https://user-images.githubusercontent.com/122311423/220676019-8f5c138b-f6c0-4c59-a1f9-fe0281e06315.png)
+
+Vollständiger Name | Professor Dr. Med. Hildegard von Bingen
+-- | --
+Telefon | +49 (0) 6521 476349 - 8736
+email-Adresse | dekant.Rohr@uni-rohrbach.de
+
+
+Vollständiger Name	Professor Dr. Med. Hildegard von Bingen
+Telefon	+49 (0) 6521 476349 - 8736
+email-Adresse		[dekant.Rohr@uni-rohrbach.de](mailto:dekant.Rohr@uni-rohrbach.de)
 
 1.2.2 Leitung Datenverarbeitung
 
-![image](https://user-images.githubusercontent.com/122311423/220676273-dd6e4135-68e9-4b7d-baf2-e850b7cfc702.png)
+Vollständiger Name | Dr. Rer. Nat. Hans Rechner
+-- | --
+Telefon | +49 (0) 6521 476349 - 746453
+email-Adresse | H:Rechner@uni-rohrbach.de
 
 1.2.3 Datenschutzbeauftragte/r
 
-![image](https://user-images.githubusercontent.com/122311423/220676457-a57f5148-54f7-471f-8836-2af9f58dfd44.png)
+
+Vollständiger Name | Christian Polterer
+-- | --
+Telefon | +49 (0) 6521 476349 - 8743
+email-Adresse | C.Polterer@uni-rohrblick.de
+
+
+Vollständiger Name	Christian Polterer
+Telefon	+49 (0) 6521 476349 - 8743
+email-Adresse		[C.Polterer@uni-rohrblick.de](mailto:C.Polterer@uni-rohrblick.de)
 
 ## 2. Datenverarbeitungsverfahren
 
