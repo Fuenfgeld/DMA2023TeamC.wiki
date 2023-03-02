@@ -74,7 +74,22 @@ Die Betreuung der datenschutzrechtlichen Vorgänge zum Projekt werden von geeign
 
 ### 1.1 Namen der Verantwortlichen Stelle
 
-![image](https://user-images.githubusercontent.com/122311423/220675795-18208259-5055-40ab-892c-bd4fbb184d6f.png)
+
+Name der datenverarbeitenden Stelle | Universität Heidelberg Medizinische Fakultät
+-- | --
+Strasse und Hausnummer | Am Berge 2
+PLZ/Ort | 69133 Rohrblick
+Telefon | +49 (0) 6521 476349 - 8736
+email-Adresse | dekant.Rohr@uni-rohrbach.de
+Dienststelle | Dekanatsbüro Medizinische Fakultät
+
+
+Name der datenverarbeitenden Stelle	Universität Heidelberg Medizinische Fakultät
+Strasse und Hausnummer	Am Berge 2
+PLZ/Ort	69133 Rohrblick
+Telefon	+49 (0) 6521 476349 - 8736
+email-Adresse	[dekant.Rohr@uni-rohrbach.de](mailto:dekanat.Med@uni-heidelberg.de)
+Dienststelle	Dekanatsbüro Medizinische Fakultät
 
 ### 1.2 Persönliche Nennung der verantwortlichen Personen
 
