@@ -2,7 +2,7 @@
 
 ## Inhaltsverzeichnis
 
-## 1.[Informationen zur verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#1-informationen-zur-verantwortlichen-organisation)
+# 1.[Informationen zur verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#1-informationen-zur-verantwortlichen-organisation)
 ### 1.1 [Namen der verantwortlichen Organisation](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#11-namen-der-verantwortlichen-stelle)
 ### 1.2 [Persönliche Nennung der Verantwortlichen Personen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#12-persönliche-nennung-der-verantwortlichen-personen-1)
 * 1.2.1 Dekanat
