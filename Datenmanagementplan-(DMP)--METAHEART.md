@@ -25,7 +25,7 @@ Projektlaufzeit (Beginn/Ende) | 5 Wochen
 Forschungsförderer und –programm bzw. Eigenfinanzierung | -Stiftung zur Förderung personalisierter medizinischer Behandlung, Bonn, Deutschland, Förderlinie: Personalisierte Medizin (2022 bis 2030), Fördernummer:SFPMB_2023_007 -BMBF, Berlin Deutschland, Förderaufruf Medizinische Datenanalyse (2020 bis 2025), Fördernummer: HM_2022_0583
 Projektleiter ICON | Dr. Hanna Hausmann
 Studienleiter (Principal Investigator), falls bekannt ORCID | Dr. Piotr Nowak
-Zuständige Ethikkommission, Votum | Ethikkommission der Universität Kiel, Studie als unbedenklich eingestuft
+Zuständige Ethikkommission, Votum | Ethikkommission der Universität Rohrblick, Studie als unbedenklich eingestuft
 Relevante Policies (falls vorhanden) | Datenmanagement in Übereinstimmung mit den Richtlinien der Open Data Policy des Universitätsklinikums Würzburg, auf Grundlage der FAIR Standards und unter Berücksichtigung der besonderen Datenschutz-Regeln für Patientendaten
 Zu beachtende Vorgaben von Dritten, optional | Keine
 Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Nach Abschluß des Projekts, 3/2023
@@ -36,9 +36,9 @@ Datum der Erstellung/Änderung DMP, Version | 2023_01_17_DMP_GroupC_META_V1
 
 Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
-Forscher, | Dr. Alexandra Mazur Städtisches Klinikum HD Hauptstrasse 10 69123 Heidelberg Tel.: 0152/49384392 Email: PS_2034@klinik-HD.de |  
+Forscher, | Dr. Alexandra Mazur Städtisches Klinikum Rohrblick Hauptstrasse 10 69133 Rohrblick Tel.: 0152/49384392 Email: PS_2034@clinic-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
-Datenmanager | Dr. Hanna Hausmann, DIZ Heidelberg, Bereich Medizindaten Dr. Hanna Hausmann, IT-Unit Klinikum Heidelberg, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+Datenmanager | Dr. Hanna Hausmann, DIZ Rohrblick, Bereich Medizindaten Dr. Hanna Hausmann, IT-Unit Klinikum Rohrblick, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner | Klinkkonsortium East Coast US |  
 
 ## 3. Datenmanagement
