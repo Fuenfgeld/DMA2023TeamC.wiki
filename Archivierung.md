@@ -15,8 +15,8 @@ Accessible (**Zugänglich**):
 * Sowohl Rohdaten als auch Metadaten sind durch deren DOI verfügbar zum Herunterladen.
 * Alle Daten und Dokumentation des Projektes ist frei zugänglich als GitHub Repository und bei Dryad
 * Die Metadaten der Studie werden für mindestens 10 Jahren aufbewahrt
-* Wiederbenutzung der Daten und des Projektdokumentation unterliegt einer [creative Commons Lizenz](https://creativecommons.org/)
-![image](https://user-images.githubusercontent.com/122311423/223392776-a77cee38-c3f6-4f15-9b81-382265248590.png)
+* Wiederbenutzung der Daten und des Projektdokumentation unterliegt einer [Creative Commons Lizenz 4.0](https://creativecommons.org/)
+![image](https://user-images.githubusercontent.com/122311423/223393555-ebcd489e-ca28-4222-bbac-fa6629f015e3.png)
 und zur Regelung der Nutzungrechte der codes in [MIT Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing).
 
 Interoperable (**Kompatibel**):  
