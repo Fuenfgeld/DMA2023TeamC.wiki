@@ -43,15 +43,15 @@
 4.5 [Risiko der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#45-risiko-der-datenverarbeitung)
 
 ### 5. [Weitergabe von Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#5-weitergabe-von-daten-1)
-5.1 [Datensharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#51-datensharing-1)
+5.1 [Datensharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#51-datensharing)
 
-5.2 [Datenkommunikation mit anderen Systemen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#52-datenkommunikation-mit-anderen-systemen-1)
+5.2 [Datenkommunikation mit anderen Systemen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#52-datenkommunikation-mit-anderen-systemen)
 
-5.3 [Datenübermittlung an Drittstaaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#53-datenübermittlung-an-drittstaaten-1)
+5.3 [Datenübermittlung an Drittstaaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#53-datenübermittlung-an-drittstaaten)
 
-5.4 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#54-darstellung-der-potentielle-risiken-1)
+5.4 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#54-darstellung-der-potentielle-risiken)
 
-### 6. [Wahrung der Rechte der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#6-wahrung-der-rechte-der-betroffenen-1)
+### 6. [Wahrung der Rechte der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#6-wahrung-der-rechte-der-betroffenen)
 6.1 [Transparenzerfordernisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#61-transparenzerfordernisse-1)
 
 6.2 [Informationen der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#62-informationen-der-betroffenen-1)
