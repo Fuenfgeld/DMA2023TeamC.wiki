@@ -6,7 +6,7 @@ Eine Studie über das Metabolische Syndrom und seine Auswirkungen auf das Herz-K
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#2-verantwortlichkeiten)
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#3-datenmanagement)
 
-   3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung) (Daten generieren und bearbeiten)
+   3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#31--datenerhebung-und--prozessierung) (Daten generieren und bearbeiten)
 
    3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#32-datenspeicherung-und-datenzugriff)
 
