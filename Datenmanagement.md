@@ -4,7 +4,8 @@
 
 Forschungsdaten und Gesundheitsdaten stehen schon immer im Zentrum naturwissenschaftlicher Forschung und medizinischer Studien. Mit dem Beginn des digitalen Zeitalters sind diese Daten nicht nur einfacher zu generieren und einheitlicher zu erheben, sondern erlauben auch eine Langzeitspeicherung und Zugriff weltweit, sodass Forschungsergebnisse überprüft, erweitert oder verworfen werden können, indem Dritte zugreifen und re-analysieren. Generell ist ein komplexes System entstanden, in dem digitale und weitere Forschungsdaten aufgezeichnet und aufbewahrt werden. Zudem gibt es seit Langem Bestrebungen, für die weltweite Forschungsgemeinschaft die Daten zugänglich und nutzbar zu machen. 
 
-Datenlebenszyklus
+[Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/2023_01_17_Datalife_AC_V2.pptx)
+
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/122311423/215530614-81f0ad51-7a0a-4603-95a6-90986089c653.png">
 
 ### FAIR-Prinzipien und Standards in Forschungsdatensätzen
