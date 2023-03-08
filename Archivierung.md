@@ -17,7 +17,7 @@ Accessible (**Zugänglich**):
 * Die Metadaten der Studie werden für mindestens 10 Jahren aufbewahrt
 * Wiederbenutzung der Daten und des Projektdokumentation unterliegt einer [Creative Commons Lizenz 4.0](https://creativecommons.org/)
 ![image](https://user-images.githubusercontent.com/122311423/223393555-ebcd489e-ca28-4222-bbac-fa6629f015e3.png)
-und zur Regelung der Nutzungrechte der codes in [MIT Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing).
+und zur Regelung der Nutzungrechte der codes in [MIT Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/LICENSE).
 
 Interoperable (**Kompatibel**):  
 * Das Projekt wird in deutscher Sprache geführt und dokumentiert. Die Metadaten sind auf Englisch, die übliche lingua franca der Wissenschaft dokumentiert.
@@ -25,7 +25,7 @@ Interoperable (**Kompatibel**):
 * Die benötigten Libraries und Programmiersprache ist auf der [Wiki Seite der Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Systemumgebung) dokumentiert
 
 Re-usable (**Nachnutzbar**):  
-* Wiederbenutzung der Daten und des Projektdokumentation unterliegt einer [MIT Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagementplan-(DMP)--METAHEART#34-data-sharing).
+* Wiederbenutzung der Daten und des Projektdokumentation unterliegt einer [MIT Lizenz](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/LICENSE).
 * Die Daten und Metadaten sind genau beschrieben
 
   
