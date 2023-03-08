@@ -11,7 +11,7 @@ Die entsprechenden Versionen findet ihr _[hier](https://github.com/Fuenfgeld/DMA
 
 ## Aufräumen des Datensatzes
 
-Das sogenannte "cleaning" des Datensatzes beinhaltet normalerweise allen voran das Entfernen von Dopplungen ("Duplicated rows") und leeren Werten ("Missing values"). Bei guter Datenqualität ist das Erste nicht vorgekommen. Letzteres haben wir auf unsere Daten nicht angewendet, wie im [Code](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/EDA.ipynb) erklärt.
+Das sogenannte "cleaning" des Datensatzes beinhaltet normalerweise allen voran das Entfernen von Dopplungen ("Duplicated rows") und leeren Werten ("Missing values"). Bei guter Datenqualität ist das Erste nicht vorgekommen. Letzteres haben wir auf unsere Daten nicht angewendet, wie im [Code](https://colab.research.google.com/github/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/EDA.ipynb#scrollTo=fS7vS7udggra) erklärt.
 
 ## Verteilung der Patientengruppen
 
