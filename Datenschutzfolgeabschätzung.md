@@ -52,23 +52,23 @@
 5.4 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#54-darstellung-der-potentielle-risiken-1)
 
 ### 6. [Wahrung der Rechte der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#6-wahrung-der-rechte-der-betroffenen-1)
-6.1 [Transparenzerfordernisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#61-transparenzerfordernisse-1)
+6.1 [Transparenzerfordernisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#61-transparenzerfordernisse)
 
-6.2 [Informationen der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#62-informationen-der-betroffenen-1)
+6.2 [Informationen der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#62-informationen-der-betroffenen)
 
-6.3 [Auskunftsrecht](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#63-auskunftsrecht-1)
+6.3 [Auskunftsrecht](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#63-auskunftsrecht)
 
-6.4 [Widerspruchsrecht](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#64-widerspruchsrecht-1)
+6.4 [Widerspruchsrecht](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#64-widerspruchsrecht)
 
-6.5 [Recht auf Vervollständigung und Berichtigung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#65-recht-auf-vervollständigung-und-berichtigung-1)
+6.5 [Recht auf Vervollständigung und Berichtigung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#65-recht-auf-vervollständigung-und-berichtigung)
 
-6.6 [Recht auf Löschen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#66-recht-auf-löschen-1)
+6.6 [Recht auf Löschen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#66-recht-auf-löschen)
 
-6.7 [Recht auf Sperrung der Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#67-recht-auf-sperrung-der-daten-1)
+6.7 [Recht auf Sperrung der Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#67-recht-auf-sperrung-der-daten)
 
-6.8 [Recht auf Datenübertragbarkeit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#68-recht-auf-datenübertragbarkeit-1)
+6.8 [Recht auf Datenübertragbarkeit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#68-recht-auf-datenübertragbarkeit)
 
-6.9 [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#69-zusammenfassung-1)
+6.9 [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#69-zusammenfassung)
 
 ### 7. [Risikoanalyse und Maßnahmen zur Eindämmung oder Vermeidung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#7-risikoanalyse-und-maßnahmen-zur-eindämmung-oder-vermeidung-1)
 7.1 [Risikostufen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#71-risikostufen-1)
