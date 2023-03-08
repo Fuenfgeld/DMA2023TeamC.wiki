@@ -33,7 +33,7 @@ In unserem Projekt werden die unten genannt Packages in Anspruch genommen. Daneb
 
 Im Skript werden auch 'string' und 'random' Libraries importiert. Diese Packages sind ein Bestandteil der Standardbibliothek von Python und haben somit keine eigene Version.
 
-## Analyse Skript ([EDA.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/EDA.ipynb))
+## Analyse Skript ([EDA.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/EDA.ipynb))
 
 |Package|Version|
 |---|---|
