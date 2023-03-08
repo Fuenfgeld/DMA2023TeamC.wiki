@@ -6,7 +6,8 @@ Forschungsdaten und Gesundheitsdaten stehen schon immer im Zentrum naturwissensc
 
 [Datenlebenszyklus](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Dokumentation/2023_01_17_Datalife_AC_V2.pptx)
 
-<img width="852" alt="image" src="https://user-images.githubusercontent.com/122311423/215530614-81f0ad51-7a0a-4603-95a6-90986089c653.png">
+![image](https://user-images.githubusercontent.com/122311423/223703411-186741e6-d764-4737-ad0c-a9a472e22ffe.png)
+
 
 ### FAIR-Prinzipien und Standards in Forschungsdatensätzen
 
