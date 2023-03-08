@@ -71,18 +71,18 @@
 6.9 [Zusammenfassung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#69-zusammenfassung)
 
 ### 7. [Risikoanalyse und Maßnahmen zur Eindämmung oder Vermeidung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#7-risikoanalyse-und-maßnahmen-zur-eindämmung-oder-vermeidung-1)
-7.1 [Risikostufen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#71-risikostufen-1)
+7.1 [Risikostufen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#71-risikostufen)
 
-7.2 [Festlegung Schutzbedarf](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#72-festlegung-schutzbedarf-1)
+7.2 [Festlegung Schutzbedarf](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#72-festlegung-schutzbedarf)
 
-7.3 [Risikominimierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#73-risikominimierung-1)
+7.3 [Risikominimierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#73-risikominimierung)
 
-7.4 [Gewährleistung der Sicherheit der Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#74-gewährleistung-der-sicherheit-der-daten-1)
+7.4 [Gewährleistung der Sicherheit der Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#74-gewährleistung-der-sicherheit-der-daten)
 
-### 8. [Abschliessende Betrachtung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#8-abschliessende-betrachtung-1)
-8.1 [Einschätzung der Datensicherheit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#81-einschätzung-der-datensicherheit-1)
+### 8. [Abschliessende Betrachtung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#8-abschliessende-betrachtung)
+8.1 [Einschätzung der Datensicherheit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#81-einschätzung-der-datensicherheit)
 
-8.2 [Angaben zur periodischen Reevaluierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#82-angaben-zur-periodischen-reevaluierung-1)
+8.2 [Angaben zur periodischen Reevaluierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#82-angaben-zur-periodischen-reevaluierung)
 
 ### 9. [Ergebnis Datenschutzfolge](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#9-ergebnis-datenschutz-folgeabschätzung)
 
