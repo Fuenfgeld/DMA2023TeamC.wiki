@@ -1,5 +1,5 @@
 # Teil des Datenlebenszyklus 
-Wie bereits im Datenmanagementplan [beschrieben](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/METAHEART-Projekt#2-datenmanagement), die erhobenen Daten werden nicht gelöscht nach Beendigung des Projektes. Das Ziel ist, die Daten weiter verfügbar zu machen, um die weitere Forschung und Aufarbeitung der Daten zu ermöglichen.  
+Wie bereits unter [Datenmanagement beschrieben](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenmanagement), die erhobenen Daten werden nicht gelöscht nach Beendigung des Projektes. Das Ziel ist, die Daten weiter verfügbar zu machen, um die weitere Forschung und Aufarbeitung der Daten zu ermöglichen.  
   
 Im weit verbreiteten und anerkannten Datenmanagementkonzept nach Briney nach Analyse der Daten kommt deren Veröffentlichung und Aufbewahrung, dann die eventuelle Wiederverwendung. Das Ziel ist, die Daten so zu veröffentlichen, dass sie **Auffindbar** (Findable), **Zugänglich** (Accessible), **Kompatibel** (Interoperable) und **Nachnutzbar** (Reusable) sind. Das sind die [FAIR-Kriterien](https://force11.org/info/the-fair-data-principles/), also Grundsätze für nachhaltige, nachnutzbare Forschungsdaten.  
 Die genauere Auflistung der FAIR-Prinzipien lautet ([Quelle: Force11 Community](https://force11.org/info/the-fair-data-principles/)):
