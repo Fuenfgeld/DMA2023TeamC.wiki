@@ -1,6 +1,6 @@
 ## Einleitung 
 
-Im Rahmen des MetaHeart Projekt wurden zur Vorbereitung der Datenwarehouseerstellung die Daten aus den Quelldaten **extrahiert** (**E**XTRACT) und zunächst jene identifiziert, die für die Studie notwendig sind. Das reduzierte Datensatz wurde dann so verändert und angepasst, dass die im Datensatz verbleibenden Daten ausreichend umfangreich sind, um die Analyse durchzuführen. Gleichfalls sind die Daten soweit reduziert, dass nur notwendige Daten vorhanden sind, so dass Analysezeit und -komplexität reduziert werden können. Die verbleibenenden **transfomierten** (**T**RANSFORM) Daten werden im Anschluss ins [Datenwarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse) **geladen** (**L**OAD). Die Durchführung der Schritte schloss in diesem Fall auch die Pseudonymisierung der Patientendaten ein, dies war in vorherigen Schritten nicht möglich, da die Datenerhebung von Dritten durchgeführt worden ist, und so lediglich die vollständigen Informationen erhältlich waren. 
+Im Rahmen des [MetaHeart Projekt](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung) wurden zur Vorbereitung der Datenwarehouseerstellung die Daten aus den Quelldaten **extrahiert** (**E**XTRACT) und zunächst jene identifiziert, die für die Studie notwendig sind. Der reduzierte Datensatz wurde dann so verändert und angepasst, dass die im Datensatz verbleibenden Daten ausreichend umfangreich sind, um die Analyse durchzuführen. Gleichfalls sind die Daten soweit reduziert, dass nur notwendige Daten vorhanden sind, so dass Analysezeit und -komplexität reduziert werden können. Die verbleibenenden **transfomierten** (**T**RANSFORM) Daten werden im Anschluss ins [Datenwarehouse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datawarehouse) **geladen** (**L**OAD). Die Durchführung der Schritte schloss in diesem Fall auch die Pseudonymisierung der Patientendaten ein, dies war in vorherigen Schritten nicht möglich, da die Datenerhebung von Dritten durchgeführt worden ist, und so lediglich die vollständigen Informationen erhältlich waren. 
 
 ## Dokumentation der einzelnen Schritte
 
@@ -11,7 +11,7 @@ Nicht alle Daten, die in unserer Datenbank enthalten sind, sind für unsere Fors
 * [Tabelle conditions](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'conditions')
   
 ### Reduktion der Spalten
-Des weiteren, nicht alle Spalten in den einzelnen Tabellen sind relevant. Die **Reduktion der Spaltenanzahl** dient nicht lediglich der **Optimierung**, sondern auch dem **Schutz der vulnerablen Daten**, durch welche Personen identifiziert werden können. Somit entfallen in den o.g. Tabellen mehrere Spalten, wie folgt:
+Nicht alle Spalten in den einzelnen Tabellen sind relevant. Die **Reduktion der Spaltenanzahl** dient nicht nur der **Optimierung** des Prozesses (Analysezeit), sondern auch dem **Schutz der vulnerablen Daten**, durch welche Personen identifiziert werden können. Somit entfallen in den o.g. Tabellen mehrere Spalten, wie folgt:
   
 Eine Tabelle ['patients_info'](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients_info') entsteht aus ['patients'](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Tabelle-'patients'). Es entfallen:
 * SSN 
@@ -52,7 +52,7 @@ Eine Tabelle ['conditions_info'](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/
 * Description
 
 ### Auslagern bestimmter Spalten
-Im Projekt wird die Frage nach **Anzahl** der Medikamente und Begleiterkrankungen gestellt. Jedes Medikament wird durch seinen Code identifiziert und dieser ist mit einer Beschreibung verknüpft, also einem String. Strings sind Variablen die verhältnismäßig viel Platz im Speicher einnehmen können und deren Wiederholen für jeden Eintrag in der Tabelle bringt keine Vorteile. Um gegebenenfalls auf die Medikamentennamen Zugriff zu haben, werden diese nicht gelöscht, sondern nur in eine getrennte Tabelle ausgelagert. Somit wird die Spalte 'Description' von der Tabelle medications_info entfernt. Es wird dann eine neue Tabelle generiert 'med_codes', die nur die entsprechenden Codes enthält zusammen mit deren Beschreibungen.  
+Im Projekt wird die Frage nach der **Anzahl** der Medikamente und Begleiterkrankungen gestellt. Jedes Medikament wird durch seinen Code identifiziert und dieser ist mit einer Beschreibung verknüpft, also einem `string`. Strings sind Variablen die verhältnismäßig viel Platz im Speicher einnehmen können und deren Wiederholen für jeden Eintrag in der Tabelle keine Vorteile bringt. Um gegebenenfalls rückwirkend auf die Medikamentennamen Zugriff zu haben, werden diese allerdings nicht gelöscht, sondern nur in eine getrennte Tabelle ausgelagert. Somit wird die Spalte 'Description' von der Tabelle medications_info entfernt. Es wird dann eine neue Tabelle generiert 'med_codes', die nur die entsprechenden Codes enthält, zusammen mit deren Beschreibungen.  
 Dieser Schritt ähnelt der **Normalisierung** von Tabellen, ist jedoch in diesem Fall nur zwecks Optimierung der Analyse durchgeführt worden.  
 Derselbe Prozess wird an der Tabelle 'conditions_info' durchgeführt.  
 Somit entstehen die folgenden Tabellen:
