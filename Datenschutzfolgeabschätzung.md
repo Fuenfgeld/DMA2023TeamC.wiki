@@ -11,9 +11,9 @@
 * 1.2.3 Datenschutzbeauftragter
 
 ### 2.  [Datenverarbeitungsverfahren](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#2-datenverarbeitungsverfahren)
-2.1 [Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#21-erklärung-notwendigkeit-der-datenschutz-folgeabschätzung)
+2.1 [Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#21-erklärung-notwendigkeit-der-datenschutz-folgeabschätzung-1)
 
-2.2 [Einhaltung der datenschutzrechtlichen Bestimmungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#22-einhaltung-der-datenschutzrechtlichen-bestimmungen)
+2.2 [Einhaltung der datenschutzrechtlichen Bestimmungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#22-einhaltung-der-datenschutzrechtlichen-bestimmungen-1)
 * 2.2.1 Rechtmässigkeit, Transparenz, Verarbeitung nach Treu und Glauben
 * 2.2.2 Zweckbindung
 * 2.2.3 Datenminimierung
@@ -23,35 +23,35 @@
 * 2.2.7 Zusammenfassung
 
 ### 3. [Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#3-daten-1)
-3.1 [Datenarten die im Projekt bearbeitet werden](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#31-datenarten-die-im-projekt-bearbeitet-werden)
+3.1 [Datenarten die im Projekt bearbeitet werden](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#31-datenarten-die-im-projekt-bearbeitet-werden-1)
 
-3.2 [Ort der Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#32-ort-der-datenerhebung)
+3.2 [Ort der Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#32-ort-der-datenerhebung-1)
 
-3.3 [Darstellung der potentielle Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#33-darstellung-der-potentielle-risiken)
+3.3 [Darstellung der potentielle Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#33-darstellung-der-potentielle-risiken-1)
 
 ### 4. [Mittel der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#4-mittel-der-datenverarbeitung-1)
-4.1 [Begründung zur Notwendigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#41-begründung-zur-notwendigkeit-der-datenverarbeitung)
+4.1 [Begründung zur Notwendigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#41-begründung-zur-notwendigkeit-der-datenverarbeitung-1)
 
-4.2 [Verhältnismässigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#42-verhältnismässigkeit-der-datenverarbeitung)
+4.2 [Verhältnismässigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#42-verhältnismässigkeit-der-datenverarbeitung-1)
 
-4.3 [Erlaubnisbestände in der DS-GVO](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#43-erlaubnisbestände-in-der-ds-gvo)
+4.3 [Erlaubnisbestände in der DS-GVO](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#43-erlaubnisbestände-in-der-ds-gvo-1)
 * 4.3.1 Beschäftigungsdaten
 * 4.3.2 Patientendaten
 
-4.4 [Datenspeicherdauer](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#44-datenspeicherdauer)
+4.4 [Datenspeicherdauer](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#44-datenspeicherdauer-1)
 
-4.5 [Risiko der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#45-risiko-der-datenverarbeitung)
+4.5 [Risiko der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#45-risiko-der-datenverarbeitung-1)
 
 ### 5. [Weitergabe von Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#5-weitergabe-von-daten-1)
-5.1 [Datensharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#51-datensharing)
+5.1 [Datensharing](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#51-datensharing-1)
 
-5.2 [Datenkommunikation mit anderen Systemen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#52-datenkommunikation-mit-anderen-systemen)
+5.2 [Datenkommunikation mit anderen Systemen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#52-datenkommunikation-mit-anderen-systemen-1)
 
-5.3 [Datenübermittlung an Drittstaaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#53-datenübermittlung-an-drittstaaten)
+5.3 [Datenübermittlung an Drittstaaten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#53-datenübermittlung-an-drittstaaten-1)
 
-5.4 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#54-darstellung-der-potentielle-risiken)
+5.4 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#54-darstellung-der-potentielle-risiken-1)
 
-### 6. [Wahrung der Rechte der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#6-wahrung-der-rechte-der-betroffenen)
+### 6. [Wahrung der Rechte der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#6-wahrung-der-rechte-der-betroffenen-1)
 6.1 [Transparenzerfordernisse](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#61-transparenzerfordernisse-1)
 
 6.2 [Informationen der Betroffenen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#62-informationen-der-betroffenen-1)
@@ -91,7 +91,7 @@
 
 Die Gesamtverantwortung des Projekts MetaHeart liegt bei der Medizinischen Fakultät der Universität Heidelberg, die verantwortlichen Personen sind die Leiter der Fakultät. 
 
-Die Institution hat eine Organisationsstruktur so dass es keine Interessenkonflikte im Bereich der Datensicherheit entstehen. So sind der Datenschutz und die IT-Abteilung getrennten Bereichen zugeordnet sind. Eine unabhängige Stellen ist eingebunden, um die Begutachtung der ethischen Vertretbarkeit zu prüfen.
+Die Institution hat eine Organisationsstruktur so dass keine Interessenkonflikte im Bereich der Datensicherheit entstehen. So sind der Datenschutz und die IT-Abteilung getrennten Bereichen zugeordnet. Eine unabhängige Stelle ist eingebunden, um die Begutachtung der ethischen Vertretbarkeit zu prüfen.
 Die Betreuung der datenschutzrechtlichen Vorgänge zum Projekt werden von geeigneten Personen durchgeführt, die nach Ausbildung und Verantwortlichkeit hierzu befugt sind. 
 
 ### 1.1 Namen der Verantwortlichen Stelle
@@ -102,16 +102,9 @@ Name der datenverarbeitenden Stelle | Universität Heidelberg Medizinische Fakul
 Strasse und Hausnummer | Am Berge 2
 PLZ/Ort | 69133 Rohrblick
 Telefon | +49 (0) 6521 476349 - 8736
-email-Adresse | dekant.Rohr@uni-rohrbach.de
+email-Adresse | dekant.rohr@uni-rohrbach.de
 Dienststelle | Dekanatsbüro Medizinische Fakultät
 
-
-Name der datenverarbeitenden Stelle	Universität Heidelberg Medizinische Fakultät
-Strasse und Hausnummer	Am Berge 2
-PLZ/Ort	69133 Rohrblick
-Telefon	+49 (0) 6521 476349 - 8736
-email-Adresse	[dekant.Rohr@uni-rohrbach.de](mailto:dekanat.Med@uni-heidelberg.de)
-Dienststelle	Dekanatsbüro Medizinische Fakultät
 
 ### 1.2 Persönliche Nennung der verantwortlichen Personen
 
@@ -121,19 +114,15 @@ Dienststelle	Dekanatsbüro Medizinische Fakultät
 Vollständiger Name | Professor Dr. Med. Hildegard von Bingen
 -- | --
 Telefon | +49 (0) 6521 476349 - 8736
-email-Adresse | dekant.Rohr@uni-rohrbach.de
+email-Adresse | [dekant.Rohr@uni-rohrbach.de](mailto:dekant.Rohr@uni-rohrbach.de)
 
-
-Vollständiger Name	Professor Dr. Med. Hildegard von Bingen
-Telefon	+49 (0) 6521 476349 - 8736
-email-Adresse		[dekant.Rohr@uni-rohrbach.de](mailto:dekant.Rohr@uni-rohrbach.de)
 
 1.2.2 Leitung Datenverarbeitung
 
-Vollständiger Name | Dr. Rer. Nat. Hans Rechner
+Vollständiger Name | Dr. rer. nat. Hans Rechner
 -- | --
 Telefon | +49 (0) 6521 476349 - 746453
-email-Adresse | H:Rechner@uni-rohrbach.de
+email-Adresse | h.rechner@uni-rohrbach.de
 
 1.2.3 Datenschutzbeauftragte/r
 
@@ -141,22 +130,12 @@ email-Adresse | H:Rechner@uni-rohrbach.de
 Vollständiger Name | Christian Polterer
 -- | --
 Telefon | +49 (0) 6521 476349 - 8743
-email-Adresse | C.Polterer@uni-rohrblick.de
+email-Adresse | c.polterer@uni-rohrblick.de
 
-
-Vollständiger Name	Christian Polterer
-Telefon	+49 (0) 6521 476349 - 8743
-email-Adresse		[C.Polterer@uni-rohrblick.de](mailto:C.Polterer@uni-rohrblick.de)
 
 ## 2. Datenverarbeitungsverfahren
 
-Die im Projekt verarbeiteten Daten sind Patientendaten, die Diagnosen als auch weitere personenbezogene Daten enthalten. Diese Daten sind zur Aufnahmen bzw, zu Zwecken der Behandlung aufgenommen und gespeichert worden. Der Ort der Datensammlung sind Krankenhausinformationssysteme verschiedener KH in den USA, so dass es sich größtenteils um einen standardisierten Datenerhebungsprozess handelt, um die
-Personebezogenen Daten 
-Versichertendaten
-Diagnose
-Medikation
-Die Dokumentation der behandlungsbedingten Vorgänge 
-Die Dokumentation der administrativen Prozesse
+Die im Projekt verarbeiteten Daten sind Patientendaten, die Diagnosen als auch weitere personenbezogene Daten enthalten. Diese Daten sind zur stationären Aufnahme bzw, zu Zwecken der Behandlung aufgenommen und gespeichert worden. Orte der Datensammlung sind Krankenhausinformationssysteme verschiedener KH in den USA, so dass es sich größtenteils um einen standardisierten Datenerhebungsprozess handelt, um die Personenbezogenen Daten, Versichertendaten, sowie die Daten zur Diagnose und Medikation sicher abzulegen (Dokumentation der behandlungsbedingten Vorgänge, Dokumentation der administrativen Prozesse).
 
 Die nach §35 DS-GVO in der Datenschutz-Folgeabschätzung wird die Verarbeitung der Daten bewertet jedoch nicht das dieser zugrundeliegenden IT.-Systeme. In diesem Fall beschränken sich die Gefahren für die Probanden auf Fehler in der Zuordnung, die jedoch gering sind.
 
