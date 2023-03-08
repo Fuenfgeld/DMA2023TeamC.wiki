@@ -7,6 +7,8 @@ Forschungsdaten und Gesundheitsdaten stehen schon immer im Zentrum naturwissensc
 Datenlebenszyklus
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/122311423/215530614-81f0ad51-7a0a-4603-95a6-90986089c653.png">
 
+2023_01_17_Datalife_AC_V2.pptx
+
 ### FAIR-Prinzipien und Standards in Forschungsdatensätzen
 
 In der letzten Decade gab es in Europa große Anstrengungen Forschungs- und Entwicklungsdaten nutzbar zu machen, jenseits der eigentlichen Verwendungszwecke. Dieser Ansatz wurde für angewandte als auch für Grundlagenforschung weiterentwickelt und ist im Prozess der Entwicklung von Standards und einheitlicher Terminologie. Dass der Prozess noch lange nicht abgeschlossen ist, wird deutlich anhand der Forderungen, Daten zur Nachnutzung verfügbar zu machen und so Wirtschaft, als auch Wissenschaft, zu fördern. Oft sind auch  die Grundbedingungen, wie in den FAIR-Prinzipien verankert, häufig noch nicht erfüllt. Gegenwärtig nehmen Forschende diese Entwicklung verstärkt wahr, da inzwischen Forschungsförderung und Berichtswesen auf diesen FAIR-Prinzipien bestehen und so zu einer Auseinandersetzung damit zwingen. Ungeachtet der Verbreitung und Nutzung werden in diesem Projekt diese Kriterien erfüllt. 
