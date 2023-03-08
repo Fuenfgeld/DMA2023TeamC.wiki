@@ -5,5 +5,5 @@ Der vollständige Code ist als Google Colab Notebook [hier](https://github.com/F
 
 ## Datenbankschema
 
-Im Folgenden ist das Datenbankschema graphisch dargestellt. Somit sind die einzelne Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu erkennen.  
+Im Folgenden ist das Datenbankschema graphisch dargestellt. Somit sind die einzelnen Abhängigkeiten zwischen den Tabellen, inklusive Fremdschlüssel, übersichtlicher zu erkennen.  
 ![](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Datenbank/DBscheme_light.png)
