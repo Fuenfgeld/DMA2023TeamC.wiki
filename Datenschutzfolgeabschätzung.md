@@ -14,7 +14,7 @@
 2.1 [Erklärung Notwendigkeit der Datenschutz-Folgeabschätzung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#21-erklärung-notwendigkeit-der-datenschutz-folgeabschätzung-1)
 
 2.2 [Einhaltung der datenschutzrechtlichen Bestimmungen](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#22-einhaltung-der-datenschutzrechtlichen-bestimmungen-1)
-* 2.2.1 Rechtmässigkeit, Transparenz, Verarbeitung nach Treu und Glauben
+* 2.2.1 Rechtmäßigkeit, Transparenz, Verarbeitung nach Treu und Glauben
 * 2.2.2 Zweckbindung
 * 2.2.3 Datenminimierung
 * 2.2.4 Richtigkeit
@@ -27,14 +27,14 @@
 
 3.2 [Ort der Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#32-ort-der-datenerhebung-1)
 
-3.3 [Darstellung der potentielle Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#33-darstellung-der-potentielle-risiken-1)
+3.3 [Darstellung der potentiellen Risiken](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#33-darstellung-der-potentiellen-risiken-1)
 
 ### 4. [Mittel der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#4-mittel-der-datenverarbeitung-1)
 4.1 [Begründung zur Notwendigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#41-begründung-zur-notwendigkeit-der-datenverarbeitung-1)
 
-4.2 [Verhältnismäßigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#42-verhältnismässigkeit-der-datenverarbeitung-1)
+4.2 [Verhältnismäßigkeit der Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#42-verhältnismäßigkeit-der-datenverarbeitung-1)
 
-4.3 [Erlaubnisbestände in der DS-GVO](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#43-erlaubnisbestände-in-der-ds-gvo-1)
+4.3 [Erlaubnisbestände in der DSGVO](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#43-erlaubnisbestände-in-der-ds-gvo-1)
 * 4.3.1 Beschäftigungsdaten
 * 4.3.2 Patientendaten
 
@@ -219,7 +219,7 @@ Bei
 
 registriert und aufgezeichtet.
 
-### 3.3 Darstellung der potentielle Risiken
+### 3.3 Darstellung der potentiellen Risiken
 
 Die zu erwartenden Risiken für die Patienten sind in Europa gering, da nach der Pseudonymsierung eine Rückverfolgung sehr unwahrscheinlich ist. 
 
@@ -236,41 +236,41 @@ Somit ist der mögliche Zugriff auf die Daten für die Patienten potentiell eine
 
 ### 4.1 Begründung zur Notwendigkeit der Datenverarbeitung
 
-Die im Forschungsprojekt gesteckten Ziele beziehen sich auf die Untersuchung von Begleiterkrankungen des Herz- Kreislaufsystems bei Patienten mit dem Metabolischem Syndrom in Abhängigkeit von der ethnischen Zugehörigkeit. Die zur Verfügung gestellten Daten aus den Hospitälern in den USA weisen bezüglich dieser Fragestellung große Vorteile und die Existenz der Datensätze ermöglicht eine Studie ohne weitere Datenerhebung. Die Zustimmung der Patientinnen in schriftlicher Form erlaubt zudem, dass die Daten rechtlich abgesichert auch in Europa verwendet werden können. 
+Die im Forschungsprojekt gesteckten Ziele beziehen sich auf die Untersuchung von Begleiterkrankungen des Herz- Kreislaufsystems bei Patienten mit dem Metabolischem Syndrom in Abhängigkeit von der ethnischen Zugehörigkeit. Die zur Verfügung gestellten Daten aus den Hospitälern in den USA weisen bezüglich dieser Fragestellung große Vorteile auf und die retrospektive Nutzung existierender Datensätze ermöglicht eine Studie ohne weitere Datenerhebung. Die Zustimmung der PatientInnen in schriftlicher Form und die Pseudonymisierung der persönlichen Daten erlaubt zudem, dass die Daten rechtlich abgesichert auch in Europa verwendet werden können. 
 Das Weiteren wurde die Ethikkommission der Universität damit betraut die Studie bezüglich der ethischen Aspekte zu begutachten.
-Die Zugangsrecht zu den Quelldaten, wie von den Klinken zur Verfügung gestellt, sind in Abhängigkeit vom Aufgabenbereich begrenzt oder erweitert, mit umfassendem Zugang für die Forschenden die die Datenanalyse und Pseudonymisierung vorbereiten und durchführen.
+Das Zugangsrecht zu den Quelldaten, wie von den Klinken zur Verfügung gestellt wurden, sind in Abhängigkeit vom Aufgabenbereich begrenzt oder erweitert, mit umfassendem Zugang für die Forschenden, die die Datenanalyse und Pseudonymisierung vorbereiten und durchführen.
 
-### 4.2 Verhältnismässigkeit der Datenverarbeitung
+### 4.2 Verhältnismäßigkeit der Datenverarbeitung
 
 Die im Forschungsvorhaben bearbeitete Aufgabenstellung ist an einer übergreifenden Identifikation von Korrelationen zwischen Erkrankungen und genetischem Hintergrund interessiert. Hierbei wird jedoch der problematische Teil der Untersuchung zunächst ausgelassen und keine genetischen Daten involviert, zudem ist die Einstufung der ethnischen Zugehörigkeit von den Patienten selbst vorgegeben. 
-Die Einfachheit der Fragestellung und die damit verbundene Nutzung nur sehr reduzierter Datensätze limitiert die Verarbeitung die ein individuelle Erkennbarkeit. Die Nutzung der Bestandsdaten von großem Interesse da hiermit Kosten gespart werden können, zudem ist davon auszugehen, dass es sich um sehr zuverlässige Daten handelt, die unter standardisierten Bedingungen aufgenommen wurden.
+Die Einfachheit der Fragestellung und die damit verbundene Nutzung nur sehr reduzierter Datensätze limitiert die Verarbeitung die eine individuelle Erkennbarkeit ermöglichen könnten. Die Nutzung der Bestandsdaten ist von großem Interesse, da hiermit Kosten gespart werden können. Zudem ist davon auszugehen, dass es sich um sehr zuverlässige Daten handelt, die unter standardisierten Bedingungen aufgenommen wurden.
 
-### 4.3 Erlaubnisbestände in der DS-GVO
+### 4.3 Erlaubnisbestände in der DSGVO
 
-In Deutschland werden erlaubte Vorgänge bezüglich des Datenschutzes über § 6 Abs. 1 DS-GVO geregelt.
+In Deutschland werden erlaubte Vorgänge bezüglich des Datenschutzes über § 6 Abs. 1 DSGVO geregelt.
 
 4.3.1 Beschäftigungsdaten
 
-Die Daten über die Beschäftigten die in die Studien mitarbeiten können gemäss § 26 Abs. 1 BDSG erhoben werden, da die Tätigkeit im Rahmen ihrer Anstellung durchgeführt wird. 
+Die Daten über die Beschäftigten, die in den Studien mitarbeiten, können gemäss § 26 Abs. 1 BDSG erhoben werden, da die Tätigkeit im Rahmen ihrer Anstellung durchgeführt wird. 
 
 4.3.2 Patientendaten
 
-Die Daten der Patienten dürfen für die Studie verwendet werde, da von jedem Patienten eine schriftliche Bestätigung vorliegt, der die Nutzung befürhwortet. Zudem wurde in der Ethikommission festgestellt, dass die Untersuchung den ethischen Standards in der medizinischen Forschung in Deutschland entspricht. 
+Die Daten der Patienten dürfen für die Studie verwendet werde, da von jedem Patienten eine schriftliche Bestätigung vorliegt, der der Nutzung für die entsprechenden Zwecke zustimmt. Zudem wurde in der Ethikommission festgestellt, dass die Untersuchung den ethischen Standards in der medizinischen Forschung in Deutschland entspricht. 
 
 ### 4.4 Datenspeicherdauer
 
-Die Dauer der Datenspeicherung ist wie in § 630f BGB, die Daten werden entsprechende der standardisierten Vorgehensweise gelagert, regelmässig ein Backup durchgeführt und eine dauerhafte Zugangsbeschränkung eingerichtet. 
+Die Dauer der Datenspeicherung wird, wie in § 630f BGB festgelegt, durchgeführt. Die Daten werden entsprechend der standardisierten Vorgehensweise gelagert, regelmäßig ein Backup durchgeführt und eine dauerhafte Zugangsbeschränkung eingerichtet. 
 
 ### 4.5 Risiko der Datenverarbeitung
 
-Die Potentiellen Risiken sind unter Punkt 2.1 dieses Dokuments dargelegt.
+Die potentiellen Risiken sind unter [Punkt 2.1](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#21-erklärung-notwendigkeit-der-datenschutz-folgeabschätzung) dieses Dokuments dargelegt.
 
 ## 5. Weitergabe von Daten
 
 ### 5.1 Datensharing 
 
-Die Daten die als Quelldaten aus den Krankenhäusern in der USA erhalten wurden werden nicht geteilt, sie werden lediglich zur Verarbeitung durch die Forschenden genutzt und auf ein Mindestmaß reduziert. 
-Im Anschluss an die Datenanalyse werden die zur Analyse verwandten Daten zusammengestellt und im Rahmen der Veröffentlichung der Ergebnisse in einem öffentlich zugänglichem Repository abgelegt und sind dort frei verfügbar. Die als Begleitmaterial verbreiteten Daten sind Pseudonymisierung und können durch Dritte nicht entschlüsselt werden.
+Die Daten die als Quelldaten aus den Krankenhäusern in den USA erhalten wurden, werden nicht geteilt, sie werden lediglich zur Verarbeitung durch die Forschenden der Universität Heidelberg genutzt und auf ein Mindestmaß reduziert werden. 
+Im Anschluss an die Datenanalyse werden die zur Analyse verwendeten Daten zusammengestellt und im Rahmen der Veröffentlichung der Ergebnisse in einem öffentlich zugänglichen Repositorium abgelegt und sind dort frei verfügbar. Die als Begleitmaterial verbreiteten Daten sind pseudonymisiert und können durch Dritte nicht entschlüsselt werden.
 
 Daten können bei Bedarf mit Behörden (Polizei, Kriminalämter) oder anderen Stellen (Einwohnermeldeämter) ausgetauscht werden. Grundlage hierfür sind die Paragraphen:
 
@@ -284,25 +284,25 @@ Allerdings ist eine Weitergabe weder wahrscheinlich noch sinnvoll, da es sich au
 
 ### 5.2 Datenkommunikation mit anderen Systemen
 
-Die in der Universität vorhandenen Systeme zur Datenverarbeitung und -speicherung sind in der Lage Daten auszutauschen. Im Falle des MetaHeart Projektes ist dies nur in geringem Umfang notwendig. Die erhaltenen Quelldaten werden auf dem Server Med3_grFett gespeichert und dort nach Bearbeitung, Pseudonymisieung und Transformation auf einen weiteren Server verschoben zur Analyse der verbleibenden Daten die zur Bearbeitung der Fragestellung dienen. Die Daten werden über physikalische Kabelverbindungen auf den Server des Rechenzentrums der Medizinischen Fakultät übertragen. 
+Die in der Universität vorhandenen Systeme zur Datenverarbeitung und -speicherung sind in der Lage, Daten auszutauschen. Im Falle des MetaHeart Projektes ist dies nur in geringem Umfang notwendig. Die erhaltenen Quelldaten werden auf dem Server Med3_grFett gespeichert und dort nach Bearbeitung, Pseudonymisieung und Transformation auf einen weiteren Server verschoben zur Analyse der verbleibenden Daten, die zur Bearbeitung der Fragestellung dienen. Die Daten werden über physikalische Kabelverbindungen auf den Server des Rechenzentrums der Medizinischen Fakultät übertragen. 
 
 ### 5.3 Datenübermittlung an Drittstaaten
 
-Eine Übermittlung der Daten an Drittstaaten findet von der Universität aus nicht statt. Der Zugang zu den bearbeiteten und pseudonymisierten Daten wird über die Auslagerung und Speicherung der prozessierten Daten auf Repositories ermöglicht. Eine direkte Weitergabe ist aufgrund er Vorgaben der Eigentümer der Daten in den Krankenhäusern in den USA nicht möglich.
+Eine Übermittlung der Daten an Drittstaaten findet von der Universität aus nicht statt. Der Zugang zu den bearbeiteten und pseudonymisierten Daten wird über die Auslagerung und Speicherung der prozessierten Daten auf Repositorien ermöglicht. Eine direkte Weitergabe ist aufgrund der Vorgaben der Eigentümer der Daten in den Krankenhäusern in den USA nicht möglich.
 
-### 5.4 Darstellung der potentielle Risiken
+### 5.4 Darstellung der potentiellen Risiken
 
-Die Risiken die in diesem Bereich entstehen sind minimal, da der Datentransfer auf die prozessierten Daten begrenzt ist und somit selbst eine Funktionsstörung kein kritischer Datenverlust zu befürchten ist. 
+Die Risiken, die in diesem Bereich entstehen, sind minimal, da der Datentransfer auf die prozessierten Daten begrenzt ist und somit selbst durch eine Funktionsstörung kein kritischer Datenverlust zu befürchten ist. 
 
 ## 6. Wahrung der Rechte der Betroffenen
 
-Die Rechte der Betroffenen werden zu jedem Zeitpunkt gewahrt, und durch die schriftliche Zustimmung ist diesen bekannt, dass die Daten zu Studienzwecken genutzt werden. Die Wahrung der Rechte ist damit bereits im Vorfeld abgesichert.
+Die Rechte der Betroffenen werden zu jedem Zeitpunkt gewahrt, und durch die schriftliche Zustimmung ist diesen bekannt, dass die Daten zu Studienzwecken genutzt werden. Die Wahrung der Rechte ist damit bereits im Vorfeld abgesichert worden.
 
 ### 6.1 Transparenzerfordernisse
 
 ![image](https://user-images.githubusercontent.com/122311423/220677724-021a98c0-1ae1-495a-87e0-3bfa0b518fd7.png)
 
-Die Erfordernisse nach DSGVO sind aufgrund der standardisierten Verfahren der Datenspeicherung, dem Datentransfer und der Datenverarbeitung in Einrichtungen der öffentlichen Hand erfüllt. Die Maßnahmen entsprechen denen die in den allgemeinen Regularien benannt sind, uznd somit ausreichend um geltende Transparenzregeln voll zu erfüllen.
+Die Erfordernisse nach DSGVO sind aufgrund der standardisierten Verfahren der Datenspeicherung, des Datentransfers und der Datenverarbeitung in Einrichtungen der öffentlichen Hand erfüllt. Die Maßnahmen entsprechen denen, die in den allgemeinen Regularien benannt sind, und somit ausreichend um geltende Transparenzregeln voll zu erfüllen.
 
 ### 6.2 Informationen der Betroffenen
 
@@ -310,27 +310,27 @@ Da die Daten aus Krankenhausinformationssystemen in den USA erhalten wurden, sin
 
 ### 6.3 Auskunftsrecht
 
-Die Patienten die die Daten für die beschriebene Studie gespendet haben wurden im Vorfeld über deren Nutzung informiert und habe anhand einer schriftlichen Erklärung bestätigt, dass sie mit der Nutzung einverstanden sind. 
+Die Patienten, die die Daten für die beschriebene Studie freigegeben haben, wurden im Vorfeld über deren Nutzung informiert und haben durch eine schriftliche Erklärung bestätigt, das sie mit der Nutzung einverstanden sind. 
 
 ### 6.4 Widerspruchsrecht
 
-Die in schriftlicher Form festgehaltene Zustimmung zur Nutzung der Patientendaten durch die Forschungsgruppe kann jeder Zeit Widerrufen werden. Sollte dies der Fall sein, wird der Patienten erneut informiert in welcher Form (pseudonymisert) die Daten verwendet worden sind. 
+Die in schriftlicher Form festgehaltene Zustimmung zur Nutzung der Patientendaten durch die Forschungsgruppe kann jeder Zeit widerrufen werden. Sollte dies der Fall sein, wird der betroffene Patient erneut informiert, in welcher Form die (pseudonymisierten) Daten verwendet worden sind. 
 
 ### 6.5 Recht auf Vervollständigung und Berichtigung
 
-Den Patienten steht es frei auf einer Änderung ihrer Daten zu bestehen sollten diese Unvollständig oder falsch sein. In diesem Falle werden jedoch nur einige wenige Angaben überhaupt verwendet, so dass eine Berichtigung oder Vervollständigung keine Einfluss auf die Ergebnisse der Study haben werden.
+Den Patienten steht es frei auf eine Änderung ihrer Daten zu bestehen, sollten diese unvollständig oder falsch sein. In dieser Studie werden jedoch nur einige wenige Angaben überhaupt verwendet, sodass eine Berichtigung oder Vervollständigung keinen Einfluss auf die Ergebnisse der Studie haben werden.
 
 ### 6.6 Recht auf Löschen
 
-Die Patienten können verlangen, dass Ihre Daten aus dem Datensatz ganz gelöscht wird. Der Einfluss einzelner Datensatzlöschung ist in der Studie gering, da es eine auf Korrelationen angelegten Studie durch einzelne Datenpunkte nur marginal beeinflusst wird. 
+Die Patienten können verlangen, dass ihre Daten aus dem Datensatz ganz gelöscht werden. Der Einfluss von Löschungen einzelner Datensätze ist in der Studie gering, da es eine auf Korrelationen angelegte Studie durch einzelne Datenpunkte nur marginal beeinflusst. 
 
 ### 6.7 Recht auf Sperrung der Daten
 
-Wie unter 6.6 angegeben ist auch die Sperrung von Datensätzen durch die Patienten der Studie möglich, jedoch bei einzelnen Datensätzen mit sehr begrenzten Auswirkungen. Das Recht dazu haben die Patienten jeder Zeit indem sie ihre Zustimmung zurückziehen.
+Wie unter [6.6](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#66-recht-auf-löschen) angegeben, ist auch die Sperrung von Datensätzen durch die Patienten der Studie möglich, jedoch bei einzelnen Datensätzen mit sehr begrenzten Auswirkungen. Das Recht dazu haben die Patienten jederzeit, indem sie ihre Zustimmung zurückziehen.
 
 ### 6.8 Recht auf Datenübertragbarkeit 
 
-Nach deutschem Recht haben die Patienten das Recht ihre Daten in einem geeigneten Format (maschinenlesbar, gängig und strukturiert), dass allgemein lesbar ist, zu erhalten. Dies ist grundsätzlich für Patienten aus Drittstaaten auch möglich jedoch vermutlich nicht praktikabel, da sie die Daten auch vor Ort in ihren Kliniken erfragen können. 
+Nach deutschem Recht haben die Patienten das Recht, ihre Daten in einem geeigneten Format (maschinenlesbar, gängig und strukturiert), das allgemein lesbar ist, zu erhalten oder einzusehen. Dies ist grundsätzlich für Patienten aus Drittstaaten auch möglich, jedoch vermutlich nicht praktikabel, da sie die Daten auch vor Ort in ihren Kliniken erfragen können. 
 
 ### 6.9 Zusammenfassung 
 
@@ -340,32 +340,31 @@ Die Rechte der Betroffenen werden seitens der Verantwortlichen gewährleistet.
 
 ### 7.1 Risikostufen
 
-Im Rahmen der in. Der Risikobewertung üblichen Bewertungsstufen kann das Risiko in Falle des MetaHeart Projekts als gering einzustufen. Zwar sind die Charakteristika für ein Normales Risiko gegeben, da die Daten jedoch aus einem Drittstaat übermittelt worden sind und alle Probanden nicht dem deutschen Recht unterliegen, sondern lediglich deren Daten in diesem Rahmen geschützt werden müssen, ist die Gefährdung gering, trotz der Untersuchung von Korrelationen mit der Ethnie der Probanden.
+Im Rahmen der in der Risikobewertung üblichen Bewertungsstufen ist das Risiko im Falle des MetaHeart Projekts als gering einzustufen. Zwar sind die Charakteristika für ein normales Risiko gegeben, da die Daten jedoch aus einem Drittstaat übermittelt worden sind und damit nicht dem deutschen Recht unterliegen, sondern lediglich deren Daten in diesem Rahmen geschützt werden müssen, ist die Gefährdung gering, trotz der Untersuchung von Korrelationen mit der Ethnie der Probanden.
 
 ### 7.2 Festlegung Schutzbedarf
 
-Wie unter 7.1 beschrieben wird davon ausgegangen, dass kein besonderer Schtuzbedarf vorhanden ist, obgleich die Studie eine Untersuchung anhand der ethnischen Zugehörigkeit der Probanden einschliesst. Ziel ist es eine eventuell erhöhte Anfälligkeit für Begleiterkrankungen zu untersuchen. Die Untersuchung dient der Identifizierung eventueller unbekannter Faktoren die eine Anfälligkeit aufgrund eines angenommenen genetischen Hintergrundes aufzeigen. Metabolischen Stoffwechselwege die in genetischen Unterschieden eine verschiedenartige Reaktion auf energiereiche Ernährung in westlichen Staaten werden als möglich angesehen, da besondere evolutionäre Anpassungen in bestimmten Gruppen nachgewiesen sind. Ob die eventuell identifizierten Unterschiede genetischer Natur sind lässt sich in der Studie jedoch nicht nachweisen, da keine genetischen Daten Verwendung finden. 
+Wie unter [7.1](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#71-risikostufen) beschrieben, wird davon ausgegangen, dass kein besonderer Schutzbedarf vorhanden ist, obgleich die Studie eine Untersuchung anhand der ethnischen Zugehörigkeit der Probanden einschließt. Ziel ist es, eine eventuell erhöhte Anfälligkeit für Begleiterkrankungen zu untersuchen. Die Untersuchung dient der Identifizierung eventueller unbekannter Faktoren, die eine Anfälligkeit aufgrund eines angenommenen genetischen Hintergrundes aufzeigen. Metabolische Stoffwechselwege, die bei genetischen Unterschieden eine verschiedenartige Reaktion auf energiereiche Ernährung in westlichen Staaten zeigen, werden als möglich angesehen, da besondere evolutionäre Anpassungen in bestimmten Gruppen nachgewiesen sind. Ob die eventuell identifizierten Unterschiede genetischer Natur sind, lässt sich in der Studie jedoch nicht nachweisen, da keine genetischen Daten Verwendung finden. 
 
 ### 7.3 Risikominimierung
 
-Eine Risikominimierung wird durch Zugangsprotokolle angestrebt. Dies bezieht sich auf den Schutz der Zugangsdaten als auch auf den Umgang mit Zugangsdaten. Die Integrität der Mitarbeiter wird vorausgesetzt und das Verhalten im Umgang mit sensiblen Daten wird in Trainingsprogrammen vermittelt, ebenso deren rechtlichen Grundlagen.
-Zudem wird der Zugang durch ein automatisches Logout nach 5 min ohne Aktivität ausgeführt. Jeder Nutzer muss sich also nicht nur über die Rechnerkennung als Mitglied der Universität ausweisen und über persönliche Zugangsdaten verfügen, um auf die Datensätze zugreifen zu können, sondern es ist auch eine automatisiertes Logout, im Fall einer Unvorsichtigkeit oder eines Notfalls.
+Eine Risikominimierung wird durch Zugangsprotokolle angestrebt. Dies bezieht sich auf den Schutz der Zugangsdaten, als auch auf den Umgang mit Zugangsdaten. Die Integrität der Mitarbeiter wird vorausgesetzt und das Verhalten im Umgang mit sensiblen Daten wird in Trainingsprogrammen vermittelt, ebenso deren rechtliche Grundlagen.
+Zudem wird der Zugang durch ein automatisches Logout nach 5 min ohne Aktivität ausgeführt. Jeder Nutzer muss sich also nicht nur über die Rechnerkennung als Mitglied der Universität ausweisen und über persönliche Zugangsdaten verfügen, um auf die Datensätze zugreifen zu können, sondern es ist auch ein automatisiertes Logout vorhanden, was im Falle einer Unvorsichtigkeit oder eines Notfalls greift und den Zugang für Dritte beschränkt.
 
 ### 7.4 Gewährleistung der Sicherheit der Daten 
 
-Die Sicherheit der Daten ist gewährleistet, da die technischen Voraussetzungen und auch die regelmässige Überprüfung der Zugangsrechte einen Zugang nur mit gültigen Zugangsdaten gegeben ist. Die automatisierte Sperre nach 5min ohne Aktivität 
-Führt zudem zu einer hohen Wahrscheinlichkeit, dass selbst bei korrektem Login ein unauthorisiereer Zugriff auf die Daten erfolgen kann. 
+Die Sicherheit der Daten ist gewährleistet, da die technischen Voraussetzungen und auch die regelmäßige Überprüfung der Zugangsrechte einen Zugang nur mit gültigen Zugangsdaten erlaubt. Die automatisierte Sperre nach 5 min Inaktivität führt zudem zu einer hohen Wahrscheinlichkeit, dass selbst bei korrektem Login ein unauthorisierter Zugriff auf die Daten erfolgen kann. 
 Die Mechanismen zum Schutz der Daten werden angeglichen und Veränderungen werden als neue Zugangswege den Nutzern mitgeteilt. Eine zu erwartende Verbesserung der technischen Möglichkeiten zum Schutz von Daten wird dokumentiert und ist den Nutzern zugänglich.
 
 
-## 8. Abschliessende Betrachtung
+## 8. Abschließende Betrachtung
 
-Die Betrachtung des Projekts MetaHearet bezüglich des Datenschutzes und der langfristigen Datensicherheit nach DSGVO weist darauf hin, dass sensible Daten verarbeitet werden, jedoch genügend strikte Maßnahmen getroffen werden, so dass eine ernsthafte Gefährdung der Probanden fast vollständig ausgeschlossen werden kann. Das Risiko ist gering und die Folgen für die Probanden bei einem Datenleak sehr wahrscheinlich unbedeutend, da es sich ausschliessliche um Patienten mit US-amerikanischer Staatsangehörigkeit deren Daten in Europa so gut wie keinen Schaden anrichten können. 
+Die Betrachtung des Projekts MetaHeart bezüglich des Datenschutzes und der langfristigen Datensicherheit nach DSGVO weist darauf hin, dass sensible Daten verarbeitet werden, jedoch genügend strikte Maßnahmen getroffen werden, sodass eine ernsthafte Gefährdung der Probanden fast vollständig ausgeschlossen werden kann. Das Risiko ist gering und die Folgen für die Probanden bei einem Datenleak sehr wahrscheinlich unbedeutend, da es sich ausschließlich um Patienten mit US-amerikanischer Staatsangehörigkeit handelt, deren Daten in Europa so gut wie keinen Schaden anrichten können. 
 
 
 ### 8.1 Einschätzung der Datensicherheit 
 
-Die in dem Projekt MetaHeart verwendeten Daten sind vor Ihrer Peusodonymisierung zu schützen, da die Daten Informationen zu den Personen und deren Ethnie enthalten. Die Patienten haben der Nutzung Ihrer Daten zugestimmt und auch deren Nutzung zu Studien über Ethnien. Nichtsdestotrotz werden nach deutschem Recht diese Informationen als schutzwürdig eingestuft, so dass schon aus diesem Grunde eine Einstufung als sensible Daten vorgenommen werden muss. Der Vorgang der Pseudonymisierung durch die Methode “???” Ermöglicht eine hohe Datensicherheit, da die Decodierung der Daten Zugang zum zentralen Rechner der Universität erfordert mit eine zweifachen Zugangskontrolle.
+Die in dem Projekt MetaHeart verwendeten Daten sind vor Ihrer Pseudonymisierung zu schützen, da die Daten Informationen zu den Personen und deren Ethnie enthalten. Die Patienten haben der Nutzung Ihrer Daten zugestimmt und auch deren Nutzung zu Studien über Ethnien. Nichtsdestotrotz werden nach deutschem Recht diese Informationen als schutzwürdig eingestuft, so dass schon aus diesem Grunde eine Einstufung als sensible Daten vorgenommen werden muss. Der Vorgang der Pseudonymisierung, wie unter [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/ETL--Prozesses) beschrieben, ermöglicht eine hohe Datensicherheit, da die Decodierung der Daten, Zugang zum zentralen Rechner der Universität erfordert und dieser eine zweifache Zugangskontrolle besitzt.
 
 ### 8.2 Angaben zur periodischen Reevaluierung
 
@@ -373,6 +372,6 @@ Im Abstand von zwei Jahren werden die Sicherheitsmaßnahmen zum Schutze des Date
 
 ## 9. Ergebnis Datenschutz-Folgeabschätzung
 
-Die Daten sind schützenswert. Da personenbezogene Daten in den Datensätzen enthalten sind und Angaben zur Ethnie der Probanden Teil des Datensatzes ist. 
-Die genannten Maßnahmen sind ausreichend, um die Daten zufriedenstellend zu schützen, die Veröffentlichung der Pseudonymisierten Daten ist problemlos und zulässig. Eine Gefahr für die Patienten, die der Datenspende zustimmt haben, ist minimal und das absolute Risiko ist sehr gern. 
+Die Daten sind schützenswert, da personenbezogene Daten in den Datensätzen enthalten sind und Angaben zur Ethnie der Probanden Teil des Datensatzes sind. 
+Die genannten Maßnahmen sind ausreichend, um die Daten zufriedenstellend zu schützen, die Veröffentlichung der pseudonymisierten Daten ist problemlos und zulässig. Eine Gefahr für die Patienten, die der Datennutzung zustimmt haben, ist minimal und das absolute Risiko ist sehr gering. 
 ***
