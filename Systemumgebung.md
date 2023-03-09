@@ -1,17 +1,17 @@
 # (Quell-)Datenverwaltung
 
-Unsere Quelldaten sind in ihrer ursprünglichen Form als .csv-Files öffentlich zugänglich [hier](https://github.com/Fuenfgeld/DMA2023TeamC/tree/main/Quelldaten) im Git Repository hinterlegt. Diese können heruntergeladen werden um sie in einem Google Colaboratory zu speichern.
+Unsere Quelldaten sind in ihrer ursprünglichen Form als `.csv`-Files öffentlich zugänglich [hier](https://github.com/Fuenfgeld/DMA2023TeamC/tree/main/Quelldaten) im Git Repository hinterlegt. Diese können heruntergeladen werden um sie in einem Google Colaboratory zu speichern.
 
 # Entwicklungsumgebung
 
-Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https://www.python.org) in [Google Colaboratory](https://colab.research.google.com) erstellt und als Google Colab Notebooks (.ipynb) gespeichert. Die Nutzung von Google Colaboratory ist nach Anmeldung im Google Account kostenlos und frei nutzbar. Die Daten können dabei im Google Drive gespeichert werden.  
-Somit gibt es **keine Hardwarevoraussetzungen**, denn alle Operationen werden auf der remote Google Plattform durchgeführt.
+Alle Skripte dieses Projektes wurden mit der Programmiersprache [Python](https://www.python.org) in [Google Colaboratory](https://colab.research.google.com) erstellt und als Google Colab Notebooks (`.ipynb`) gespeichert. Die Nutzung von Google Colaboratory ist nach Anmeldung im Google Account kostenlos und frei nutzbar. Die Daten können dabei im Google Drive gespeichert werden.  
+Somit gibt es **keine Hardwarevoraussetzungen**, denn alle Operationen werden Cloud-basiert auf der Google Plattform durchgeführt.
   
 ## Google Colab Version
 Google Colabs aktuellste Veröffentlichung bei Entwicklung des Projektes war [2023/2/3](https://colab.research.google.com/notebooks/relnotes.ipynb#scrollTo=BuV3igVbf8-a)
 
 ## Python version
-Die Version des Python Interpreters, der im Projekt benutzt wird ist 3.8.10 
+Die Version des Python Interpreters, der im Projekt benutzt wird ist 3.8.10.
 
 # Python Packages
 In unserem Projekt werden die unten genannt Packages in Anspruch genommen. Daneben sind auch deren Versionen aufgelistet, die in unserem Projekt benutzt wurden, aufgeteilt nach Skript.
@@ -31,7 +31,7 @@ In unserem Projekt werden die unten genannt Packages in Anspruch genommen. Daneb
 |sqlite3| 3.31.1 |
 |csv| 1.0 |
 
-Im Skript werden auch 'string' und 'random' Libraries importiert. Diese Packages sind ein Bestandteil der Standardbibliothek von Python und haben somit keine eigene Version.
+Im Skript werden auch `string` und `random` Libraries importiert. Diese Packages sind ein Bestandteil der Standardbibliothek von Python und haben somit keine eigene Version.
 
 ## Analyse Skript ([EDA.ipynb](https://github.com/Fuenfgeld/DMA2023TeamC/blob/main/Ergebnisse/EDA.ipynb))
 
