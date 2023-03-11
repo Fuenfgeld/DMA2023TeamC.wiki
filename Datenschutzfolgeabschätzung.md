@@ -77,7 +77,7 @@
 
 7.3 [Risikominimierung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#73-risikominimierung)
 
-7.4 [Gewährleistung der Sicherheit der Daten](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#74-gewährleistung-der-sicherheit-der-daten)
+7.4 [Gewährleistung Datensicherheit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#74-gewährleistung-der-sicherheit-der-daten)
 
 ### 8. [Abschließende Betrachtung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#8-abschließende-betrachtung-1)
 8.1 [Einschätzung der Datensicherheit](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#81-einschätzung-der-datensicherheit)
@@ -89,7 +89,7 @@
 
 ## 1. Informationen zur verantwortlichen Organisation 
 
-Die Gesamtverantwortung des [Projekts MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung) liegt bei der Medizinischen Fakultät der Universität Heidelberg, die verantwortlichen Personen sind die Leiter der Fakultät. 
+Die Gesamtverantwortung des [Projekts MetaHeart](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Projektbeschreibung) liegt bei der Medizinischen Fakultät der Universität Rohrblick, die verantwortlichen Personen sind die Leiter der Fakultät. 
 
 Die Institution hat eine Organisationsstruktur, sodass keine Interessenkonflikte im Bereich der Datensicherheit entstehen. So sind der Datenschutz und die IT-Abteilung getrennten Bereichen zugeordnet. Eine unabhängige Stelle ist eingebunden, um die Begutachtung der ethischen Vertretbarkeit zu prüfen.
 Die Betreuung der datenschutzrechtlichen Vorgänge zum Projekt werden von geeigneten Personen durchgeführt, die nach Ausbildung und Verantwortlichkeit hierzu befugt sind. 
@@ -114,7 +114,7 @@ Dienststelle | Dekanatsbüro Medizinische Fakultät
 Vollständiger Name | Professor Dr. Med. Hildegard von Bingen
 -- | --
 Telefon | +49 (0) 6521 476349 - 8736
-email-Adresse | [dekant.rohr@uni-rohrbach.de]
+email-Adresse | dekant.rohr@uni-rohrbach.de
 
 
 1.2.2 Leitung Datenverarbeitung
