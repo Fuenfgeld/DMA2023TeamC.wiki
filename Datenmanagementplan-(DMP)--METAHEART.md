@@ -36,7 +36,7 @@ Datum der Erstellung/Änderung DMP, Version | 2023_01_17_DMP_GroupC_META_V1
 
 Rolle | Name / Kontaktdaten | Kommentar
 -- | -- | --
-Forscher, | Dr. Alexandra Mazur Städtisches Klinikum Rohrblick Hauptstrasse 10 69133 Rohrblick Tel.: 0152/49384392 Email: PS_2034@clinic-HD.de |  
+Forscher, | Dr. Alexandra Mazur Städtisches Klinikum Rohrblick Hauptstrasse 10 69133 Rohrblick Tel.: 0152/49384392 Email: PS_2034(at)clinic-HD.de |  
 DIZ, optional | DIZ Universität Heidelberg |  
 Datenmanager | Dr. Hanna Hausmann, DIZ Rohrblick, Bereich Medizindaten Dr. Hanna Hausmann, IT-Unit Klinikum Rohrblick, Bereich Datensicherheit | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner | Klinkkonsortium East Coast US |  
