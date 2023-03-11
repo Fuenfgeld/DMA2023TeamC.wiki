@@ -160,7 +160,7 @@ Die Nutzung der Patientendaten zum Zwecke der Behandlung wird bei Bedarf den Pat
 
 2.2.2 Zweckbindung
 
-Die Daten werden lediglich zu dem unter [Punkt 4](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#4-mittel-der-datenverarbeitung-1) angegebenen Zwecke verwendet.
+Die Daten werden ausschliesslich zu den Datenverarbeitungszwecken verwendet die unter Punkt 4 [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamC/wiki/Datenschutzfolgeabschätzung#4-mittel-der-datenverarbeitung-1) angegeben sind.
 
 2.2.3 Datenminimierung
 
